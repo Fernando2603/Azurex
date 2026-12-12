@@ -303,6 +303,9 @@ class PaintingMap:
   def get_dependencies(self, filepath: str, download: bool = True) -> dict[str, set[str]]:
     dependencies: dict[str, set[str]] = {}
 
+    if filepath in IGNORE_DEPENDENCIES:
+      return dependencies
+
     if filepath not in self.linker:
       if filepath not in ASSET_EXCEPTION:
         raise ValueError(f"{filepath} not found in linker. perhaps dependency outdated?")
