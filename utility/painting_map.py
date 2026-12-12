@@ -265,15 +265,20 @@ class PaintingMap:
     missing: dict[str, HashRow] = {}
 
     for filepath in filepaths:
-      if filepath not in self.linker:
-        if filepath in ASSET_EXCEPTION:
-          continue
+      if filepath in ASSET_EXCEPTION or filepath in IGNORE_DEPENDENCIES:
+        continue
 
+      if filepath not in self.linker:
         raise ValueError(f"{filepath} not found in linker. perhaps dependency outdated?")
 
       for link in self.linker[filepath]:
         for dependency, md5hash in self.dependent[link].items():
-          if dependency in ASSET_EXCEPTION or dependency not in self.obb or dependency in missing:
+          if (
+            dependency in ASSET_EXCEPTION
+            or dependency in IGNORE_DEPENDENCIES
+            or dependency not in self.obb
+            or dependency in missing
+          ):
             continue
 
           try:
