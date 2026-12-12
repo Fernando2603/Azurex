@@ -45,6 +45,8 @@ ASSET_EXCEPTION = {
   "painting/970211_tex",
   "painting/970506_tex",
   "painting/970710_tex",
+  # 2026-12-12
+  "painting/970115_tex",
 }
 
 IGNORE_DEPENDENCIES = {
@@ -115,7 +117,7 @@ class PaintingMap:
     self.dependent: dict[str, dict[str, str]] = defaultdict(dict)
     self.linker: dict[str, set[str]] = defaultdict(set)
     self.size: dict[str, int] = {}
-    self.obb: set[str] = set()
+    self.obb: dict[str, HashRow] = {}
 
     self.parse_painting_filte_map()
 
@@ -236,7 +238,11 @@ class PaintingMap:
             self.dependent[link][hashrow.filepath] = hashrow.md5hash
 
     obb_data = self.fetch_obb_data()
-    self.obb = set(self.linker).intersection(obb_data.filemap)
+    self.obb = {
+      filepath: hashrow
+      for filepath, hashrow in obb_data.filemap.items()
+      if filepath in self.linker
+    }
 
     # import json
     # Path("painting_map.json").write_text(
@@ -265,15 +271,23 @@ class PaintingMap:
     missing: dict[str, HashRow] = {}
 
     for filepath in filepaths:
-      if filepath not in self.linker:
-        if filepath in ASSET_EXCEPTION:
-          continue
+      if filepath in ASSET_EXCEPTION or filepath in IGNORE_DEPENDENCIES:
+        continue
 
+      if filepath not in self.linker:
         raise ValueError(f"{filepath} not found in linker. perhaps dependency outdated?")
 
       for link in self.linker[filepath]:
         for dependency, md5hash in self.dependent[link].items():
-          if dependency in ASSET_EXCEPTION or dependency not in self.obb or dependency in missing:
+          if (
+            dependency in ASSET_EXCEPTION
+            or dependency in IGNORE_DEPENDENCIES
+            or dependency in missing
+          ):
+            continue
+
+          obb_hashrow = self.obb.get(dependency)
+          if obb_hashrow is None or obb_hashrow.md5hash != md5hash:
             continue
 
           try:
@@ -282,12 +296,15 @@ class PaintingMap:
           except FileNotFoundError:
             pass
 
-          missing[dependency] = HashRow(dependency, self.size[dependency], md5hash)
+          missing[dependency] = obb_hashrow
 
     return missing
 
   def get_dependencies(self, filepath: str, download: bool = True) -> dict[str, set[str]]:
     dependencies: dict[str, set[str]] = {}
+
+    if filepath in IGNORE_DEPENDENCIES:
+      return dependencies
 
     if filepath not in self.linker:
       if filepath not in ASSET_EXCEPTION:
@@ -330,7 +347,8 @@ class PaintingMap:
     print(f"{self.__class__.__name__}: Download {hashrow.filepath}")
     fullpath = Path(self.root, "AssetBundles", hashrow.filepath)
 
-    if hashrow.filepath in self.obb:
+    obb_hashrow = self.obb.get(hashrow.filepath)
+    if obb_hashrow is not None and obb_hashrow.md5hash == hashrow.md5hash:
       response = self.session.get(
         url=(
           f"{HOST}/Fernando2603/AzurLaneOBB/main/"
