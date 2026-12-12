@@ -1,6 +1,7 @@
 import hashlib
 import re
 from collections import defaultdict
+from collections.abc import Iterable
 from pathlib import Path
 from typing import TypedDict, cast
 
@@ -257,7 +258,33 @@ class PaintingMap:
     if not fullpath.exists():
       raise FileNotFoundError(fullpath.as_posix())
 
-    return filehash == hashlib.md5(fullpath.read_bytes()).hexdigest()
+    with fullpath.open("rb") as file:
+      return filehash == hashlib.file_digest(file, "md5").hexdigest()
+
+  def get_missing_obb_dependencies(self, filepaths: Iterable[str]) -> dict[str, HashRow]:
+    missing: dict[str, HashRow] = {}
+
+    for filepath in filepaths:
+      if filepath not in self.linker:
+        if filepath in ASSET_EXCEPTION:
+          continue
+
+        raise ValueError(f"{filepath} not found in linker. perhaps dependency outdated?")
+
+      for link in self.linker[filepath]:
+        for dependency, md5hash in self.dependent[link].items():
+          if dependency in ASSET_EXCEPTION or dependency not in self.obb or dependency in missing:
+            continue
+
+          try:
+            if self.check_dependency(filepath=dependency, filehash=md5hash):
+              continue
+          except FileNotFoundError:
+            pass
+
+          missing[dependency] = HashRow(dependency, self.size[dependency], md5hash)
+
+    return missing
 
   def get_dependencies(self, filepath: str, download: bool = True) -> dict[str, set[str]]:
     dependencies: dict[str, set[str]] = {}
@@ -304,10 +331,11 @@ class PaintingMap:
     fullpath = Path(self.root, "AssetBundles", hashrow.filepath)
 
     if hashrow.filepath in self.obb:
-      repository = "https://api.github.com/repos/Fernando2603/AzurLaneOBB/contents"
       response = self.session.get(
-        url=f"{repository}/{self.client.name}/AssetBundles/{hashrow.filepath}",
-        headers={"Accept": "application/vnd.github.v3.raw"},
+        url=(
+          f"{HOST}/Fernando2603/AzurLaneOBB/main/"
+          f"{self.client.name}/AssetBundles/{hashrow.filepath}"
+        )
       )
 
     else:
