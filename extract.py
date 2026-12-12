@@ -1,4 +1,3 @@
-import itertools
 import multiprocessing
 from collections.abc import Iterator
 from pathlib import Path
@@ -6,7 +5,7 @@ from typing import cast
 
 import UnityPy.config
 from azlassets import config, extractor, versioncontrol
-from azlassets.classes import BundlePath, Client, SimpleVersionResult, VersionType
+from azlassets.classes import BundlePath, Client, SimpleVersionResult, UserConfig, VersionType
 from azurpaint import Azurpaint
 from azurpaint.exception import PrefabNotFound
 from PIL import Image
@@ -20,6 +19,15 @@ from utility.emoji import Emoji
 from utility.painting_map import PaintingMap
 
 UnityPy.config.FALLBACK_UNITY_VERSION = "2022.3.62f3"
+
+VERSION_TYPES = (
+  VersionType.AZL,
+  VersionType.PAINTING,
+  VersionType.MANGA,
+  VersionType.PIC,
+  VersionType.CV,
+  VersionType.BGM,
+)
 
 
 def load_images(
@@ -108,52 +116,58 @@ def extract_assetbundle(
   return None
 
 
-def extract(client: Client) -> None:
-  userconfig = config.load_user_config()
-  client_directory = Path(userconfig.asset_directory, client.name)
-  extract_directory = Path(userconfig.extract_directory, client.name)
-
-  version_types = (
-    VersionType.AZL,
-    VersionType.PAINTING,
-    VersionType.MANGA,
-    VersionType.PIC,
-    VersionType.CV,
-    VersionType.BGM,
-  )
-
+def get_updated_files(client_directory: Path) -> dict[VersionType, list[BundlePath]]:
   versioncontroller = versioncontrol.VersionController(client_directory)
-  downloaded_files_collection: list[list[BundlePath]] = []
-  painting_map = PaintingMap(client=client, userconfig=userconfig)
-  prefab_list: set[str] = set()
+  updated_files: dict[VersionType, list[BundlePath]] = {}
 
-  for vtype in version_types:
+  for vtype in VERSION_TYPES:
     vstring = versioncontroller.load_version_string(vtype)
 
     if not vstring:
       raise ValueError(f"{vtype} not found")
 
     vresult = SimpleVersionResult(version=vstring, version_type=vtype)
-    downloaded_files = extractor.get_diff_files(versioncontroller, vresult)
-    downloaded_files_collection.append(downloaded_files)
+    updated_files[vtype] = extractor.get_diff_files(versioncontroller, vresult)
 
-    if vtype != VersionType.PAINTING:
+  return updated_files
+
+
+def should_extract(bundlepath: BundlePath, userconfig: UserConfig) -> bool:
+  if bundlepath.inner.split("/")[0] in cast(list[str], userconfig.extract_filter):
+    return not userconfig.extract_isblacklist
+
+  return userconfig.extract_isblacklist
+
+
+def get_extraction_bundles(
+  updated_files: dict[VersionType, list[BundlePath]],
+  userconfig: UserConfig,
+) -> set[BundlePath]:
+  return {
+    bundlepath
+    for files in updated_files.values()
+    for bundlepath in files
+    if should_extract(bundlepath, userconfig)
+  }
+
+
+def extract(client: Client) -> None:
+  userconfig = config.load_user_config()
+  client_directory = Path(userconfig.asset_directory, client.name)
+  extract_directory = Path(userconfig.extract_directory, client.name)
+
+  updated_files = get_updated_files(client_directory)
+  painting_map = PaintingMap(client=client, userconfig=userconfig)
+  prefab_list: set[str] = set()
+
+  for file in updated_files[VersionType.PAINTING]:
+    if file not in painting_map.linker:
       continue
 
-    for file in downloaded_files:
-      if file not in painting_map.linker:
-        continue
-
-      prefab_list.update(painting_map.get_dependencies(file.inner).keys())
-
-  def _filter(bundlepath: BundlePath) -> bool:
-    if bundlepath.inner.split("/")[0] in cast(list[str], userconfig.extract_filter):
-      return not userconfig.extract_isblacklist
-
-    return userconfig.extract_isblacklist
+    prefab_list.update(painting_map.get_dependencies(file.inner).keys())
 
   tasks_args: list[tuple[Path, str, Path, list[str]]] = []
-  filtered_bundles = filter(_filter, set(itertools.chain(*downloaded_files_collection)))
+  filtered_bundles = get_extraction_bundles(updated_files, userconfig)
 
   for bundlepath in filtered_bundles:
     dependencies: list[str] = []

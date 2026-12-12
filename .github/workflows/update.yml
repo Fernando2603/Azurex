@@ -65,6 +65,9 @@ jobs:
       - name: Download Assets
         run: python download.py
 
+      - name: Prepare Painting Dependencies
+        run: python prepare_painting.py
+
       - name: Extracting Assets
         run: python extract.py
 
