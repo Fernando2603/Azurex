@@ -1,0 +1,89 @@
+name: Validate asset update
+
+on:
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: validate-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    outputs:
+      version: ${{ steps.version.outputs.version }}
+      update: ${{ steps.version.outputs.update }}
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - name: Install Python Dependencies
+        run: pip install -r requirements.txt
+
+      - name: Check Version
+        id: version
+        run: |
+          output=$(python ./check.py)
+          read -ra values <<< "$output"
+          echo "version=${values[0]}" >> "$GITHUB_OUTPUT"
+          echo "update=${values[1]}" >> "$GITHUB_OUTPUT"
+
+  validate:
+    runs-on: ubuntu-24.04
+    needs: check
+    if: ${{ needs.check.outputs.update == 'true' }}
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - name: Install Python Dependencies
+        run: pip install -r requirements.txt
+
+      - name: Setup FFmpeg
+        uses: AnimMouse/setup-ffmpeg@v1
+        with:
+          version: 8.1
+
+      - name: Clone Fernando2603/AzurLane & Fernando2603/AzurAssets
+        run: |
+          git clone https://github.com/Fernando2603/AzurLane.git --filter=blob:none --sparse
+          git clone https://github.com/Fernando2603/AzurAssets.git --filter=blob:none --sparse
+
+      - name: Download Assets
+        run: python download.py
+
+      - name: Prepare Painting Dependencies
+        run: python prepare_painting.py
+
+      - name: Extracting Assets
+        run: python extract.py
+
+      - name: Update Dependencies
+        run: python update.py
+
+      - name: Link & Parse Assets
+        run: |
+          python linker.py
+          python parse.py
