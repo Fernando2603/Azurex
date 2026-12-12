@@ -1,7 +1,5 @@
 {
   "101": {
-    "name": "Artillery Rookie - Destroyers",
-    "desc": "Your <color=#3dc6ff>DDs</color> gain 3 FP.",
     "add": [
       [
         1,
@@ -15,22 +13,22 @@
         3
       ]
     ],
-    "worth": 1,
-    "id": 101,
     "add_desc": [
       [
         "DDs: FP",
         3
       ]
     ],
-    "group_id": 10,
-    "cost": 0,
+    "id": 101,
+    "next": 102,
+    "desc": "Your <color=#3dc6ff>DDs</color> gain 3 FP.",
     "icon": "quzhu_paoji_1",
-    "next": 102
+    "cost": 0,
+    "group_id": 10,
+    "name": "Artillery Rookie - Destroyers",
+    "worth": 1
   },
   "102": {
-    "name": "Artillery Adept - Destroyers",
-    "desc": "Your <color=#3dc6ff>DDs</color> gain 4 FP.",
     "add": [
       [
         1,
@@ -44,22 +42,22 @@
         4
       ]
     ],
-    "worth": 2,
-    "id": 102,
     "add_desc": [
       [
         "DDs: FP",
         4
       ]
     ],
-    "group_id": 10,
-    "cost": 0,
+    "id": 102,
+    "next": 103,
+    "desc": "Your <color=#3dc6ff>DDs</color> gain 4 FP.",
     "icon": "quzhu_paoji_2",
-    "next": 103
+    "cost": 0,
+    "group_id": 10,
+    "name": "Artillery Adept - Destroyers",
+    "worth": 2
   },
   "103": {
-    "name": "Artillery Ace - Destroyers",
-    "desc": "Your <color=#3dc6ff>DDs</color> gain 6 FP.",
     "add": [
       [
         1,
@@ -73,22 +71,22 @@
         6
       ]
     ],
-    "worth": 3,
-    "id": 103,
     "add_desc": [
       [
         "DDs: FP",
         6
       ]
     ],
-    "group_id": 10,
-    "cost": 0,
+    "id": 103,
+    "next": 0,
+    "desc": "Your <color=#3dc6ff>DDs</color> gain 6 FP.",
     "icon": "quzhu_paoji_3",
-    "next": 0
+    "cost": 0,
+    "group_id": 10,
+    "name": "Artillery Ace - Destroyers",
+    "worth": 3
   },
   "111": {
-    "name": "Artillery Rookie - Cruisers",
-    "desc": "Your <color=#3dc6ff>CLs, CAs, and CBs</color> gain 5 FP.",
     "add": [
       [
         1,
@@ -102,8 +100,6 @@
         5
       ]
     ],
-    "worth": 1,
-    "id": 111,
     "add_desc": [
       [
         "CLs: FP",
@@ -118,14 +114,16 @@
         5
       ]
     ],
-    "group_id": 11,
-    "cost": 0,
+    "id": 111,
+    "next": 112,
+    "desc": "Your <color=#3dc6ff>CLs, CAs, and CBs</color> gain 5 FP.",
     "icon": "xunyang_paoji_1",
-    "next": 112
+    "cost": 0,
+    "group_id": 11,
+    "name": "Artillery Rookie - Cruisers",
+    "worth": 1
   },
   "112": {
-    "name": "Artillery Adept - Cruisers",
-    "desc": "Your <color=#3dc6ff>CLs, CAs, and CBs</color> gain 7 FP.",
     "add": [
       [
         1,
@@ -139,8 +137,6 @@
         7
       ]
     ],
-    "worth": 2,
-    "id": 112,
     "add_desc": [
       [
         "CLs: FP",
@@ -155,14 +151,16 @@
         7
       ]
     ],
-    "group_id": 11,
-    "cost": 0,
+    "id": 112,
+    "next": 113,
+    "desc": "Your <color=#3dc6ff>CLs, CAs, and CBs</color> gain 7 FP.",
     "icon": "xunyang_paoji_2",
-    "next": 113
+    "cost": 0,
+    "group_id": 11,
+    "name": "Artillery Adept - Cruisers",
+    "worth": 2
   },
   "113": {
-    "name": "Artillery Ace - Cruisers",
-    "desc": "Your <color=#3dc6ff>CLs, CAs, and CBs</color> gain 10 FP.",
     "add": [
       [
         1,
@@ -176,8 +174,6 @@
         10
       ]
     ],
-    "worth": 3,
-    "id": 113,
     "add_desc": [
       [
         "CLs: FP",
@@ -192,14 +188,16 @@
         10
       ]
     ],
-    "group_id": 11,
-    "cost": 0,
+    "id": 113,
+    "next": 0,
+    "desc": "Your <color=#3dc6ff>CLs, CAs, and CBs</color> gain 10 FP.",
     "icon": "xunyang_paoji_3",
-    "next": 0
+    "cost": 0,
+    "group_id": 11,
+    "name": "Artillery Ace - Cruisers",
+    "worth": 3
   },
   "121": {
-    "name": "Artillery Rookie - Main",
-    "desc": "Your <color=#3dc6ff>BBs, BCs, BBVs, BMs, and IXMs</color> gain 8 FP.",
     "add": [
       [
         1,
@@ -215,8 +213,6 @@
         8
       ]
     ],
-    "worth": 1,
-    "id": 121,
     "add_desc": [
       [
         "BBs: FP",
@@ -239,14 +235,16 @@
         8
       ]
     ],
-    "group_id": 12,
-    "cost": 0,
+    "id": 121,
+    "next": 122,
+    "desc": "Your <color=#3dc6ff>BBs, BCs, BBVs, BMs, and IXMs</color> gain 8 FP.",
     "icon": "zhanlie_paoji_1",
-    "next": 122
+    "cost": 0,
+    "group_id": 12,
+    "name": "Artillery Rookie - Main",
+    "worth": 1
   },
   "122": {
-    "name": "Artillery Adept - Main",
-    "desc": "Your <color=#3dc6ff>BBs, BCs, BBVs, BMs, and IXMs</color> gain 11 FP.",
     "add": [
       [
         1,
@@ -262,8 +260,6 @@
         11
       ]
     ],
-    "worth": 2,
-    "id": 122,
     "add_desc": [
       [
         "BBs: FP",
@@ -286,14 +282,16 @@
         11
       ]
     ],
-    "group_id": 12,
-    "cost": 0,
+    "id": 122,
+    "next": 123,
+    "desc": "Your <color=#3dc6ff>BBs, BCs, BBVs, BMs, and IXMs</color> gain 11 FP.",
     "icon": "zhanlie_paoji_2",
-    "next": 123
+    "cost": 0,
+    "group_id": 12,
+    "name": "Artillery Adept - Main",
+    "worth": 2
   },
   "123": {
-    "name": "Artillery Ace - Main",
-    "desc": "Your <color=#3dc6ff>BBs, BCs, BBVs, BMs, and IXMs</color> gain 16 FP.",
     "add": [
       [
         1,
@@ -309,8 +307,6 @@
         16
       ]
     ],
-    "worth": 3,
-    "id": 123,
     "add_desc": [
       [
         "BBs: FP",
@@ -333,14 +329,16 @@
         16
       ]
     ],
-    "group_id": 12,
-    "cost": 0,
+    "id": 123,
+    "next": 0,
+    "desc": "Your <color=#3dc6ff>BBs, BCs, BBVs, BMs, and IXMs</color> gain 16 FP.",
     "icon": "zhanlie_paoji_3",
-    "next": 0
+    "cost": 0,
+    "group_id": 12,
+    "name": "Artillery Ace - Main",
+    "worth": 3
   },
   "131": {
-    "name": "Firepower Boost - Main",
-    "desc": "Your <color=#3dc6ff>BBs, BCs, BBVs, BMs, and IXs</color> gain 10 FP.",
     "add": [
       [
         1,
@@ -358,8 +356,6 @@
         10
       ]
     ],
-    "worth": 2,
-    "id": 131,
     "add_desc": [
       [
         "BBs: FP",
@@ -382,14 +378,16 @@
         10
       ]
     ],
-    "group_id": 13,
-    "cost": 0,
+    "id": 131,
+    "next": 132,
+    "desc": "Your <color=#3dc6ff>BBs, BCs, BBVs, BMs, and IXs</color> gain 10 FP.",
     "icon": "zhanlie_paoji_1",
-    "next": 132
+    "cost": 0,
+    "group_id": 13,
+    "name": "Firepower Boost - Main",
+    "worth": 2
   },
   "132": {
-    "name": "Firepower Mastery - Main",
-    "desc": "Your <color=#3dc6ff>BBs, BCs, BBVs, BMs, and IXs</color> gain 14 FP.",
     "add": [
       [
         1,
@@ -407,8 +405,6 @@
         14
       ]
     ],
-    "worth": 3,
-    "id": 132,
     "add_desc": [
       [
         "BBs: FP",
@@ -431,14 +427,16 @@
         14
       ]
     ],
-    "group_id": 13,
-    "cost": 0,
+    "id": 132,
+    "next": 0,
+    "desc": "Your <color=#3dc6ff>BBs, BCs, BBVs, BMs, and IXs</color> gain 14 FP.",
     "icon": "zhanlie_paoji_2",
-    "next": 0
+    "cost": 0,
+    "group_id": 13,
+    "name": "Firepower Mastery - Main",
+    "worth": 3
   },
   "141": {
-    "name": "Firepower Boost - Vanguard",
-    "desc": "Your <color=#3dc6ff>CLs, CAs, CBs, and IXs</color> gain 6 FP.",
     "add": [
       [
         1,
@@ -455,8 +453,6 @@
         6
       ]
     ],
-    "worth": 2,
-    "id": 141,
     "add_desc": [
       [
         "CLs: FP",
@@ -475,14 +471,16 @@
         6
       ]
     ],
-    "group_id": 14,
-    "cost": 0,
+    "id": 141,
+    "next": 142,
+    "desc": "Your <color=#3dc6ff>CLs, CAs, CBs, and IXs</color> gain 6 FP.",
     "icon": "xunyang_paoji_1",
-    "next": 142
+    "cost": 0,
+    "group_id": 14,
+    "name": "Firepower Boost - Vanguard",
+    "worth": 2
   },
   "142": {
-    "name": "Firepower Mastery - Vanguard",
-    "desc": "Your <color=#3dc6ff>CLs, CAs, CBs, and IXs</color> gain 8 FP.",
     "add": [
       [
         1,
@@ -499,8 +497,6 @@
         8
       ]
     ],
-    "worth": 3,
-    "id": 142,
     "add_desc": [
       [
         "CLs: FP",
@@ -519,14 +515,16 @@
         8
       ]
     ],
-    "group_id": 14,
-    "cost": 0,
+    "id": 142,
+    "next": 0,
+    "desc": "Your <color=#3dc6ff>CLs, CAs, CBs, and IXs</color> gain 8 FP.",
     "icon": "xunyang_paoji_2",
-    "next": 0
+    "cost": 0,
+    "group_id": 14,
+    "name": "Firepower Mastery - Vanguard",
+    "worth": 3
   },
   "151": {
-    "name": "Azure Sea Affinity - Rookie",
-    "desc": "Your whole fleet gains 3 FP, TRP, and AVI.",
     "add": [
       [
         1,
@@ -550,8 +548,6 @@
         3
       ]
     ],
-    "worth": 2,
-    "id": 151,
     "add_desc": [
       [
         "FP",
@@ -566,14 +562,16 @@
         3
       ]
     ],
-    "group_id": 15,
-    "cost": 0,
+    "id": 151,
+    "next": 152,
+    "desc": "Your whole fleet gains 3 FP, TRP, and AVI.",
     "icon": "zhanlie_paoji_1",
-    "next": 152
+    "cost": 0,
+    "group_id": 15,
+    "name": "Azure Sea Affinity - Rookie",
+    "worth": 2
   },
   "152": {
-    "name": "Azure Sea Affinity - Ace",
-    "desc": "Your whole fleet gains 6 FP, TRP, and AVI.",
     "add": [
       [
         1,
@@ -597,8 +595,6 @@
         6
       ]
     ],
-    "worth": 3,
-    "id": 152,
     "add_desc": [
       [
         "FP",
@@ -613,14 +609,16 @@
         6
       ]
     ],
-    "group_id": 15,
-    "cost": 0,
+    "id": 152,
+    "next": 0,
+    "desc": "Your whole fleet gains 6 FP, TRP, and AVI.",
     "icon": "zhanlie_paoji_2",
-    "next": 0
+    "cost": 0,
+    "group_id": 15,
+    "name": "Azure Sea Affinity - Ace",
+    "worth": 3
   },
   "161": {
-    "name": "Rookie Oceanographer",
-    "desc": "Your fleet gains 6 FP and 3 EVA.",
     "add": [
       [
         1,
@@ -637,8 +635,6 @@
         3
       ]
     ],
-    "worth": 2,
-    "id": 161,
     "add_desc": [
       [
         "FP",
@@ -649,14 +645,16 @@
         3
       ]
     ],
-    "group_id": 16,
-    "cost": 0,
+    "id": 161,
+    "next": 162,
+    "desc": "Your fleet gains 6 FP and 3 EVA.",
     "icon": "xunyang_paoji_1",
-    "next": 162
+    "cost": 0,
+    "group_id": 16,
+    "name": "Rookie Oceanographer",
+    "worth": 2
   },
   "162": {
-    "name": "Adept Oceanographer",
-    "desc": "Your fleet gains 12 FP and 5 EVA.",
     "add": [
       [
         1,
@@ -673,8 +671,6 @@
         5
       ]
     ],
-    "worth": 3,
-    "id": 162,
     "add_desc": [
       [
         "FP",
@@ -685,14 +681,16 @@
         5
       ]
     ],
-    "group_id": 16,
-    "cost": 0,
+    "id": 162,
+    "next": 0,
+    "desc": "Your fleet gains 12 FP and 5 EVA.",
     "icon": "xunyang_paoji_2",
-    "next": 0
+    "cost": 0,
+    "group_id": 16,
+    "name": "Adept Oceanographer",
+    "worth": 3
   },
   "201": {
-    "name": "Torpedo Rookie - Submarines",
-    "desc": "Your <color=#3dc6ff>SSs and SSVs</color> gain 10 TRP.",
     "add": [
       [
         1,
@@ -705,22 +703,22 @@
         10
       ]
     ],
-    "worth": 1,
-    "id": 201,
     "add_desc": [
       [
         "SSs & SSVs: TRP",
         10
       ]
     ],
-    "group_id": 20,
-    "cost": 0,
+    "id": 201,
+    "next": 202,
+    "desc": "Your <color=#3dc6ff>SSs and SSVs</color> gain 10 TRP.",
     "icon": "qianting_leiji_1",
-    "next": 202
+    "cost": 0,
+    "group_id": 20,
+    "name": "Torpedo Rookie - Submarines",
+    "worth": 1
   },
   "202": {
-    "name": "Torpedo Adept - Submarines",
-    "desc": "Your <color=#3dc6ff>SSs and SSVs</color> gain 14 TRP.",
     "add": [
       [
         1,
@@ -733,22 +731,22 @@
         14
       ]
     ],
-    "worth": 2,
-    "id": 202,
     "add_desc": [
       [
         "SSs & SSVs: TRP",
         14
       ]
     ],
-    "group_id": 20,
-    "cost": 0,
+    "id": 202,
+    "next": 203,
+    "desc": "Your <color=#3dc6ff>SSs and SSVs</color> gain 14 TRP.",
     "icon": "qianting_leiji_2",
-    "next": 203
+    "cost": 0,
+    "group_id": 20,
+    "name": "Torpedo Adept - Submarines",
+    "worth": 2
   },
   "203": {
-    "name": "Torpedo Ace - Submarines",
-    "desc": "Your <color=#3dc6ff>SSs and SSVs</color> gain 20 TRP.",
     "add": [
       [
         1,
@@ -761,22 +759,22 @@
         20
       ]
     ],
-    "worth": 3,
-    "id": 203,
     "add_desc": [
       [
         "SSs & SSVs: TRP",
         20
       ]
     ],
-    "group_id": 20,
-    "cost": 0,
+    "id": 203,
+    "next": 0,
+    "desc": "Your <color=#3dc6ff>SSs and SSVs</color> gain 20 TRP.",
     "icon": "qianting_leiji_3",
-    "next": 0
+    "cost": 0,
+    "group_id": 20,
+    "name": "Torpedo Ace - Submarines",
+    "worth": 3
   },
   "211": {
-    "name": "Torpedo Rookie - Destroyers",
-    "desc": "Your <color=#3dc6ff>DDs</color> gain 10 TRP.",
     "add": [
       [
         1,
@@ -790,22 +788,22 @@
         10
       ]
     ],
-    "worth": 1,
-    "id": 211,
     "add_desc": [
       [
         "DDs: TRP",
         10
       ]
     ],
-    "group_id": 21,
-    "cost": 0,
+    "id": 211,
+    "next": 212,
+    "desc": "Your <color=#3dc6ff>DDs</color> gain 10 TRP.",
     "icon": "quzhu_leiji_1",
-    "next": 212
+    "cost": 0,
+    "group_id": 21,
+    "name": "Torpedo Rookie - Destroyers",
+    "worth": 1
   },
   "212": {
-    "name": "Torpedo Adept - Destroyers",
-    "desc": "Your <color=#3dc6ff>DDs</color> gain 14 TRP.",
     "add": [
       [
         1,
@@ -819,22 +817,22 @@
         14
       ]
     ],
-    "worth": 2,
-    "id": 212,
     "add_desc": [
       [
         "DDs: TRP",
         14
       ]
     ],
-    "group_id": 21,
-    "cost": 0,
+    "id": 212,
+    "next": 213,
+    "desc": "Your <color=#3dc6ff>DDs</color> gain 14 TRP.",
     "icon": "quzhu_leiji_2",
-    "next": 213
+    "cost": 0,
+    "group_id": 21,
+    "name": "Torpedo Adept - Destroyers",
+    "worth": 2
   },
   "213": {
-    "name": "Torpedo Ace - Destroyers",
-    "desc": "Your <color=#3dc6ff>DDs</color> gain 20 TRP.",
     "add": [
       [
         1,
@@ -848,22 +846,22 @@
         20
       ]
     ],
-    "worth": 3,
-    "id": 213,
     "add_desc": [
       [
         "DDs: TRP",
         20
       ]
     ],
-    "group_id": 21,
-    "cost": 0,
+    "id": 213,
+    "next": 0,
+    "desc": "Your <color=#3dc6ff>DDs</color> gain 20 TRP.",
     "icon": "quzhu_leiji_3",
-    "next": 0
+    "cost": 0,
+    "group_id": 21,
+    "name": "Torpedo Ace - Destroyers",
+    "worth": 3
   },
   "221": {
-    "name": "Torpedo Rookie - Cruisers",
-    "desc": "Your <color=#3dc6ff>CLs and CAs</color> gain 6 TRP.",
     "add": [
       [
         1,
@@ -876,8 +874,6 @@
         6
       ]
     ],
-    "worth": 1,
-    "id": 221,
     "add_desc": [
       [
         "CLs: TRP",
@@ -888,14 +884,16 @@
         6
       ]
     ],
-    "group_id": 22,
-    "cost": 0,
+    "id": 221,
+    "next": 222,
+    "desc": "Your <color=#3dc6ff>CLs and CAs</color> gain 6 TRP.",
     "icon": "xunyang_leiji_1",
-    "next": 222
+    "cost": 0,
+    "group_id": 22,
+    "name": "Torpedo Rookie - Cruisers",
+    "worth": 1
   },
   "222": {
-    "name": "Torpedo Adept - Cruisers",
-    "desc": "Your <color=#3dc6ff>CLs and CAs</color> gain 8 TRP.",
     "add": [
       [
         1,
@@ -908,8 +906,6 @@
         8
       ]
     ],
-    "worth": 2,
-    "id": 222,
     "add_desc": [
       [
         "CLs: TRP",
@@ -920,14 +916,16 @@
         8
       ]
     ],
-    "group_id": 22,
-    "cost": 0,
+    "id": 222,
+    "next": 223,
+    "desc": "Your <color=#3dc6ff>CLs and CAs</color> gain 8 TRP.",
     "icon": "xunyang_leiji_2",
-    "next": 223
+    "cost": 0,
+    "group_id": 22,
+    "name": "Torpedo Adept - Cruisers",
+    "worth": 2
   },
   "223": {
-    "name": "Torpedo Ace - Cruisers",
-    "desc": "Your <color=#3dc6ff>CLs and CAs</color> gain 12 TRP.",
     "add": [
       [
         1,
@@ -940,8 +938,6 @@
         12
       ]
     ],
-    "worth": 3,
-    "id": 223,
     "add_desc": [
       [
         "CLs: TRP",
@@ -952,14 +948,16 @@
         12
       ]
     ],
-    "group_id": 22,
-    "cost": 0,
+    "id": 223,
+    "next": 0,
+    "desc": "Your <color=#3dc6ff>CLs and CAs</color> gain 12 TRP.",
     "icon": "xunyang_leiji_3",
-    "next": 0
+    "cost": 0,
+    "group_id": 22,
+    "name": "Torpedo Ace - Cruisers",
+    "worth": 3
   },
   "301": {
-    "name": "Aviation Rookie - Carriers",
-    "desc": "Your <color=#3dc6ff>CVs and CVLs</color> gain 10 AVI.",
     "add": [
       [
         1,
@@ -972,8 +970,6 @@
         10
       ]
     ],
-    "worth": 1,
-    "id": 301,
     "add_desc": [
       [
         "CVs: AVI",
@@ -984,14 +980,16 @@
         10
       ]
     ],
-    "group_id": 30,
-    "cost": 0,
+    "id": 301,
+    "next": 302,
+    "desc": "Your <color=#3dc6ff>CVs and CVLs</color> gain 10 AVI.",
     "icon": "hangmu_hangkong_1",
-    "next": 302
+    "cost": 0,
+    "group_id": 30,
+    "name": "Aviation Rookie - Carriers",
+    "worth": 1
   },
   "302": {
-    "name": "Aviation Adept - Carriers",
-    "desc": "Your <color=#3dc6ff>CVs and CVLs</color> gain 14 AVI.",
     "add": [
       [
         1,
@@ -1004,8 +1002,6 @@
         14
       ]
     ],
-    "worth": 2,
-    "id": 302,
     "add_desc": [
       [
         "CVs: AVI",
@@ -1016,14 +1012,16 @@
         14
       ]
     ],
-    "group_id": 30,
-    "cost": 0,
+    "id": 302,
+    "next": 303,
+    "desc": "Your <color=#3dc6ff>CVs and CVLs</color> gain 14 AVI.",
     "icon": "hangmu_hangkong_2",
-    "next": 303
+    "cost": 0,
+    "group_id": 30,
+    "name": "Aviation Adept - Carriers",
+    "worth": 2
   },
   "303": {
-    "name": "Aviation Ace - Carriers",
-    "desc": "Your <color=#3dc6ff>CVs and CVLs</color> gain 20 AVI.",
     "add": [
       [
         1,
@@ -1036,8 +1034,6 @@
         20
       ]
     ],
-    "worth": 3,
-    "id": 303,
     "add_desc": [
       [
         "CVs: AVI",
@@ -1048,14 +1044,16 @@
         20
       ]
     ],
-    "group_id": 30,
-    "cost": 0,
+    "id": 303,
+    "next": 0,
+    "desc": "Your <color=#3dc6ff>CVs and CVLs</color> gain 20 AVI.",
     "icon": "hangmu_hangkong_3",
-    "next": 0
+    "cost": 0,
+    "group_id": 30,
+    "name": "Aviation Ace - Carriers",
+    "worth": 3
   },
   "311": {
-    "name": "Aviation Rookie - Special",
-    "desc": "Your <color=#3dc6ff>BBVs</color> gain 5 AVI.",
     "add": [
       [
         1,
@@ -1067,22 +1065,22 @@
         5
       ]
     ],
-    "worth": 1,
-    "id": 311,
     "add_desc": [
       [
         "BBVs: AVI",
         5
       ]
     ],
-    "group_id": 31,
-    "cost": 0,
+    "id": 311,
+    "next": 312,
+    "desc": "Your <color=#3dc6ff>BBVs</color> gain 5 AVI.",
     "icon": "teshu_hangkong_1",
-    "next": 312
+    "cost": 0,
+    "group_id": 31,
+    "name": "Aviation Rookie - Special",
+    "worth": 1
   },
   "312": {
-    "name": "Aviation Adept - Special",
-    "desc": "Your <color=#3dc6ff>BBVs</color> gain 7 AVI.",
     "add": [
       [
         1,
@@ -1094,22 +1092,22 @@
         7
       ]
     ],
-    "worth": 2,
-    "id": 312,
     "add_desc": [
       [
         "BBVs: AVI",
         7
       ]
     ],
-    "group_id": 31,
-    "cost": 0,
+    "id": 312,
+    "next": 313,
+    "desc": "Your <color=#3dc6ff>BBVs</color> gain 7 AVI.",
     "icon": "teshu_hangkong_2",
-    "next": 313
+    "cost": 0,
+    "group_id": 31,
+    "name": "Aviation Adept - Special",
+    "worth": 2
   },
   "313": {
-    "name": "Aviation Ace - Special",
-    "desc": "Your <color=#3dc6ff>BBVs</color> gain 10 AVI.",
     "add": [
       [
         1,
@@ -1121,22 +1119,22 @@
         10
       ]
     ],
-    "worth": 3,
-    "id": 313,
     "add_desc": [
       [
         "BBVs: AVI",
         10
       ]
     ],
-    "group_id": 31,
-    "cost": 0,
+    "id": 313,
+    "next": 0,
+    "desc": "Your <color=#3dc6ff>BBVs</color> gain 10 AVI.",
     "icon": "teshu_hangkong_3",
-    "next": 0
+    "cost": 0,
+    "group_id": 31,
+    "name": "Aviation Ace - Special",
+    "worth": 3
   },
   "321": {
-    "name": "Azure Sky Affinity - Rookie",
-    "desc": "Your <color=#3dc6ff>CVs and CVLs</color> gain 7 AVI and your <color=#3dc6ff>IXMs</color> gain 7 FP.",
     "add": [
       [
         1,
@@ -1158,8 +1156,6 @@
         7
       ]
     ],
-    "worth": 2,
-    "id": 321,
     "add_desc": [
       [
         "CVs, CVLs: AVI",
@@ -1170,14 +1166,16 @@
         7
       ]
     ],
-    "group_id": 32,
-    "cost": 0,
+    "id": 321,
+    "next": 322,
+    "desc": "Your <color=#3dc6ff>CVs and CVLs</color> gain 7 AVI and your <color=#3dc6ff>IXMs</color> gain 7 FP.",
     "icon": "teshu_hangkong_1",
-    "next": 322
+    "cost": 0,
+    "group_id": 32,
+    "name": "Azure Sky Affinity - Rookie",
+    "worth": 2
   },
   "322": {
-    "name": "Azure Sky Affinity - Ace",
-    "desc": "Your <color=#3dc6ff>CVs and CVLs</color> gain 10 AVI and your <color=#3dc6ff>IXMs</color> gain 10 FP.",
     "add": [
       [
         1,
@@ -1199,8 +1197,6 @@
         10
       ]
     ],
-    "worth": 3,
-    "id": 322,
     "add_desc": [
       [
         "CVs, CVLs: AVI",
@@ -1211,14 +1207,16 @@
         10
       ]
     ],
-    "group_id": 32,
-    "cost": 0,
+    "id": 322,
+    "next": 0,
+    "desc": "Your <color=#3dc6ff>CVs and CVLs</color> gain 10 AVI and your <color=#3dc6ff>IXMs</color> gain 10 FP.",
     "icon": "teshu_hangkong_2",
-    "next": 0
+    "cost": 0,
+    "group_id": 32,
+    "name": "Azure Sky Affinity - Ace",
+    "worth": 3
   },
   "401": {
-    "name": "Anti-Air Rookie - Vanguard",
-    "desc": "Your <color=#3dc6ff>Vanguard</color> gains 8 AA.",
     "add": [
       [
         1,
@@ -1235,22 +1233,22 @@
         8
       ]
     ],
-    "worth": 1,
-    "id": 401,
     "add_desc": [
       [
         "Vanguard: AA",
         8
       ]
     ],
-    "group_id": 40,
-    "cost": 0,
+    "id": 401,
+    "next": 402,
+    "desc": "Your <color=#3dc6ff>Vanguard</color> gains 8 AA.",
     "icon": "quzhu_fangkong_1",
-    "next": 402
+    "cost": 0,
+    "group_id": 40,
+    "name": "Anti-Air Rookie - Vanguard",
+    "worth": 1
   },
   "402": {
-    "name": "Anti-Air Adept - Vanguard",
-    "desc": "Your <color=#3dc6ff>Vanguard</color> gains 11 AA.",
     "add": [
       [
         1,
@@ -1267,22 +1265,22 @@
         11
       ]
     ],
-    "worth": 2,
-    "id": 402,
     "add_desc": [
       [
         "Vanguard: AA",
         11
       ]
     ],
-    "group_id": 40,
-    "cost": 0,
+    "id": 402,
+    "next": 403,
+    "desc": "Your <color=#3dc6ff>Vanguard</color> gains 11 AA.",
     "icon": "quzhu_fangkong_2",
-    "next": 403
+    "cost": 0,
+    "group_id": 40,
+    "name": "Anti-Air Adept - Vanguard",
+    "worth": 2
   },
   "403": {
-    "name": "Anti-Air Ace - Vanguard",
-    "desc": "Your <color=#3dc6ff>Vanguard</color> gains 16 AA.",
     "add": [
       [
         1,
@@ -1299,22 +1297,22 @@
         16
       ]
     ],
-    "worth": 3,
-    "id": 403,
     "add_desc": [
       [
         "Vanguard: AA",
         16
       ]
     ],
-    "group_id": 40,
-    "cost": 0,
+    "id": 403,
+    "next": 0,
+    "desc": "Your <color=#3dc6ff>Vanguard</color> gains 16 AA.",
     "icon": "quzhu_fangkong_3",
-    "next": 0
+    "cost": 0,
+    "group_id": 40,
+    "name": "Anti-Air Ace - Vanguard",
+    "worth": 3
   },
   "411": {
-    "name": "Anti-Air Rookie - Main",
-    "desc": "Your <color=#3dc6ff>Main Fleet</color> gains 10 AA.",
     "add": [
       [
         1,
@@ -1334,22 +1332,22 @@
         10
       ]
     ],
-    "worth": 1,
-    "id": 411,
     "add_desc": [
       [
         "Main Fleet: AA",
         10
       ]
     ],
-    "group_id": 41,
-    "cost": 0,
+    "id": 411,
+    "next": 412,
+    "desc": "Your <color=#3dc6ff>Main Fleet</color> gains 10 AA.",
     "icon": "zhanlie_fangkong_1",
-    "next": 412
+    "cost": 0,
+    "group_id": 41,
+    "name": "Anti-Air Rookie - Main",
+    "worth": 1
   },
   "412": {
-    "name": "Anti-Air Adept - Main",
-    "desc": "Your <color=#3dc6ff>Main Fleet</color> gains 14 AA.",
     "add": [
       [
         1,
@@ -1369,22 +1367,22 @@
         14
       ]
     ],
-    "worth": 2,
-    "id": 412,
     "add_desc": [
       [
         "Main Fleet: AA",
         14
       ]
     ],
-    "group_id": 41,
-    "cost": 0,
+    "id": 412,
+    "next": 413,
+    "desc": "Your <color=#3dc6ff>Main Fleet</color> gains 14 AA.",
     "icon": "zhanlie_fangkong_2",
-    "next": 413
+    "cost": 0,
+    "group_id": 41,
+    "name": "Anti-Air Adept - Main",
+    "worth": 2
   },
   "413": {
-    "name": "Anti-Air Ace - Main",
-    "desc": "Your <color=#3dc6ff>Main Fleet</color> gains 20 AA.",
     "add": [
       [
         1,
@@ -1404,22 +1402,22 @@
         20
       ]
     ],
-    "worth": 3,
-    "id": 413,
     "add_desc": [
       [
         "Main Fleet: AA",
         20
       ]
     ],
-    "group_id": 41,
-    "cost": 0,
+    "id": 413,
+    "next": 0,
+    "desc": "Your <color=#3dc6ff>Main Fleet</color> gains 20 AA.",
     "icon": "zhanlie_fangkong_3",
-    "next": 0
+    "cost": 0,
+    "group_id": 41,
+    "name": "Anti-Air Ace - Main",
+    "worth": 3
   },
   "501": {
-    "name": "Sonar Rookie - Vanguard",
-    "desc": "Your <color=#3dc6ff>Vanguard</color> gains 4 ASW.",
     "add": [
       [
         1,
@@ -1436,22 +1434,22 @@
         4
       ]
     ],
-    "worth": 1,
-    "id": 501,
     "add_desc": [
       [
         "Vanguard: ASW",
         4
       ]
     ],
-    "group_id": 50,
-    "cost": 0,
+    "id": 501,
+    "next": 502,
+    "desc": "Your <color=#3dc6ff>Vanguard</color> gains 4 ASW.",
     "icon": "quzhu_fanqian_1",
-    "next": 502
+    "cost": 0,
+    "group_id": 50,
+    "name": "Sonar Rookie - Vanguard",
+    "worth": 1
   },
   "502": {
-    "name": "Sonar Adept - Vanguard",
-    "desc": "Your <color=#3dc6ff>Vanguard</color> gains 5 ASW.",
     "add": [
       [
         1,
@@ -1468,22 +1466,22 @@
         5
       ]
     ],
-    "worth": 2,
-    "id": 502,
     "add_desc": [
       [
         "Vanguard: ASW",
         5
       ]
     ],
-    "group_id": 50,
-    "cost": 0,
+    "id": 502,
+    "next": 503,
+    "desc": "Your <color=#3dc6ff>Vanguard</color> gains 5 ASW.",
     "icon": "quzhu_fanqian_2",
-    "next": 503
+    "cost": 0,
+    "group_id": 50,
+    "name": "Sonar Adept - Vanguard",
+    "worth": 2
   },
   "503": {
-    "name": "Sonar Ace - Vanguard",
-    "desc": "Your <color=#3dc6ff>Vanguard</color> gains 8 ASW.",
     "add": [
       [
         1,
@@ -1500,22 +1498,22 @@
         8
       ]
     ],
-    "worth": 3,
-    "id": 503,
     "add_desc": [
       [
         "Vanguard: ASW",
         8
       ]
     ],
-    "group_id": 50,
-    "cost": 0,
+    "id": 503,
+    "next": 0,
+    "desc": "Your <color=#3dc6ff>Vanguard</color> gains 8 ASW.",
     "icon": "quzhu_fanqian_3",
-    "next": 0
+    "cost": 0,
+    "group_id": 50,
+    "name": "Sonar Ace - Vanguard",
+    "worth": 3
   },
   "511": {
-    "name": "Sonar Rookie - Main",
-    "desc": "Your <color=#3dc6ff>Main Fleet</color> gains 3 ASW.",
     "add": [
       [
         1,
@@ -1535,22 +1533,22 @@
         3
       ]
     ],
-    "worth": 1,
-    "id": 511,
     "add_desc": [
       [
         "Main Fleet: ASW",
         3
       ]
     ],
-    "group_id": 51,
-    "cost": 0,
+    "id": 511,
+    "next": 512,
+    "desc": "Your <color=#3dc6ff>Main Fleet</color> gains 3 ASW.",
     "icon": "qingmu_fanqian_1",
-    "next": 512
+    "cost": 0,
+    "group_id": 51,
+    "name": "Sonar Rookie - Main",
+    "worth": 1
   },
   "512": {
-    "name": "Sonar Adept - Main",
-    "desc": "Your <color=#3dc6ff>Main Fleet</color> gains 4 ASW.",
     "add": [
       [
         1,
@@ -1570,22 +1568,22 @@
         4
       ]
     ],
-    "worth": 2,
-    "id": 512,
     "add_desc": [
       [
         "Main Fleet: ASW",
         4
       ]
     ],
-    "group_id": 51,
-    "cost": 0,
+    "id": 512,
+    "next": 513,
+    "desc": "Your <color=#3dc6ff>Main Fleet</color> gains 4 ASW.",
     "icon": "qingmu_fanqian_2",
-    "next": 513
+    "cost": 0,
+    "group_id": 51,
+    "name": "Sonar Adept - Main",
+    "worth": 2
   },
   "513": {
-    "name": "Sonar Ace - Main",
-    "desc": "Your <color=#3dc6ff>Main Fleet</color> gains 6 ASW.",
     "add": [
       [
         1,
@@ -1605,22 +1603,22 @@
         6
       ]
     ],
-    "worth": 3,
-    "id": 513,
     "add_desc": [
       [
         "Main Fleet: ASW",
         6
       ]
     ],
-    "group_id": 51,
-    "cost": 0,
+    "id": 513,
+    "next": 0,
+    "desc": "Your <color=#3dc6ff>Main Fleet</color> gains 6 ASW.",
     "icon": "qingmu_fanqian_3",
-    "next": 0
+    "cost": 0,
+    "group_id": 51,
+    "name": "Sonar Ace - Main",
+    "worth": 3
   },
   "601": {
-    "name": "Loading Rookie - Submarines",
-    "desc": "Your <color=#3dc6ff>SSs and SSVs</color> gain 3 RLD.",
     "add": [
       [
         1,
@@ -1633,22 +1631,22 @@
         3
       ]
     ],
-    "worth": 1,
-    "id": 601,
     "add_desc": [
       [
         "SSs & SSVs: RLD",
         3
       ]
     ],
-    "group_id": 60,
-    "cost": 0,
+    "id": 601,
+    "next": 602,
+    "desc": "Your <color=#3dc6ff>SSs and SSVs</color> gain 3 RLD.",
     "icon": "qianting_one_1",
-    "next": 602
+    "cost": 0,
+    "group_id": 60,
+    "name": "Loading Rookie - Submarines",
+    "worth": 1
   },
   "602": {
-    "name": "Loading Adept - Submarines",
-    "desc": "Your <color=#3dc6ff>SSs and SSVs</color> gain 4 RLD.",
     "add": [
       [
         1,
@@ -1661,22 +1659,22 @@
         4
       ]
     ],
-    "worth": 2,
-    "id": 602,
     "add_desc": [
       [
         "SSs & SSVs: RLD",
         4
       ]
     ],
-    "group_id": 60,
-    "cost": 0,
+    "id": 602,
+    "next": 603,
+    "desc": "Your <color=#3dc6ff>SSs and SSVs</color> gain 4 RLD.",
     "icon": "qianting_one_2",
-    "next": 603
+    "cost": 0,
+    "group_id": 60,
+    "name": "Loading Adept - Submarines",
+    "worth": 2
   },
   "603": {
-    "name": "Loading Ace - Submarines",
-    "desc": "Your <color=#3dc6ff>SSs and SSVs</color> gain 6 RLD.",
     "add": [
       [
         1,
@@ -1689,22 +1687,22 @@
         6
       ]
     ],
-    "worth": 3,
-    "id": 603,
     "add_desc": [
       [
         "SSs & SSVs: RLD",
         6
       ]
     ],
-    "group_id": 60,
-    "cost": 0,
+    "id": 603,
+    "next": 0,
+    "desc": "Your <color=#3dc6ff>SSs and SSVs</color> gain 6 RLD.",
     "icon": "qianting_one_3",
-    "next": 0
+    "cost": 0,
+    "group_id": 60,
+    "name": "Loading Ace - Submarines",
+    "worth": 3
   },
   "611": {
-    "name": "Loading Rookie - Destroyers",
-    "desc": "Your <color=#3dc6ff>DDs</color> gain 5 RLD.",
     "add": [
       [
         1,
@@ -1718,22 +1716,22 @@
         5
       ]
     ],
-    "worth": 1,
-    "id": 611,
     "add_desc": [
       [
         "DDs: RLD",
         5
       ]
     ],
-    "group_id": 61,
-    "cost": 0,
+    "id": 611,
+    "next": 612,
+    "desc": "Your <color=#3dc6ff>DDs</color> gain 5 RLD.",
     "icon": "quzhu_one_1",
-    "next": 612
+    "cost": 0,
+    "group_id": 61,
+    "name": "Loading Rookie - Destroyers",
+    "worth": 1
   },
   "612": {
-    "name": "Loading Adept - Destroyers",
-    "desc": "Your <color=#3dc6ff>DDs</color> gain 7 RLD.",
     "add": [
       [
         1,
@@ -1747,22 +1745,22 @@
         7
       ]
     ],
-    "worth": 2,
-    "id": 612,
     "add_desc": [
       [
         "DDs: RLD",
         7
       ]
     ],
-    "group_id": 61,
-    "cost": 0,
+    "id": 612,
+    "next": 613,
+    "desc": "Your <color=#3dc6ff>DDs</color> gain 7 RLD.",
     "icon": "quzhu_one_2",
-    "next": 613
+    "cost": 0,
+    "group_id": 61,
+    "name": "Loading Adept - Destroyers",
+    "worth": 2
   },
   "613": {
-    "name": "Loading Ace - Destroyers",
-    "desc": "Your <color=#3dc6ff>DDs</color> gain 10 RLD.",
     "add": [
       [
         1,
@@ -1776,22 +1774,22 @@
         10
       ]
     ],
-    "worth": 3,
-    "id": 613,
     "add_desc": [
       [
         "DDs: RLD",
         10
       ]
     ],
-    "group_id": 61,
-    "cost": 0,
+    "id": 613,
+    "next": 0,
+    "desc": "Your <color=#3dc6ff>DDs</color> gain 10 RLD.",
     "icon": "quzhu_one_3",
-    "next": 0
+    "cost": 0,
+    "group_id": 61,
+    "name": "Loading Ace - Destroyers",
+    "worth": 3
   },
   "621": {
-    "name": "Loading Rookie - Cruisers",
-    "desc": "Your <color=#3dc6ff>CLs, CAs, and CBs</color> gain 4 RLD.",
     "add": [
       [
         1,
@@ -1805,8 +1803,6 @@
         4
       ]
     ],
-    "worth": 1,
-    "id": 621,
     "add_desc": [
       [
         "CLs: RLD",
@@ -1821,14 +1817,16 @@
         4
       ]
     ],
-    "group_id": 62,
-    "cost": 0,
+    "id": 621,
+    "next": 622,
+    "desc": "Your <color=#3dc6ff>CLs, CAs, and CBs</color> gain 4 RLD.",
     "icon": "xunyang_one_1",
-    "next": 622
+    "cost": 0,
+    "group_id": 62,
+    "name": "Loading Rookie - Cruisers",
+    "worth": 1
   },
   "622": {
-    "name": "Loading Adept - Cruisers",
-    "desc": "Your <color=#3dc6ff>CLs, CAs, and CBs</color> gain 5 RLD.",
     "add": [
       [
         1,
@@ -1842,8 +1840,6 @@
         5
       ]
     ],
-    "worth": 2,
-    "id": 622,
     "add_desc": [
       [
         "CLs: RLD",
@@ -1858,14 +1854,16 @@
         5
       ]
     ],
-    "group_id": 62,
-    "cost": 0,
+    "id": 622,
+    "next": 623,
+    "desc": "Your <color=#3dc6ff>CLs, CAs, and CBs</color> gain 5 RLD.",
     "icon": "xunyang_one_2",
-    "next": 623
+    "cost": 0,
+    "group_id": 62,
+    "name": "Loading Adept - Cruisers",
+    "worth": 2
   },
   "623": {
-    "name": "Loading Ace - Cruisers",
-    "desc": "Your <color=#3dc6ff>CLs, CAs, and CBs</color> gain 8 RLD.",
     "add": [
       [
         1,
@@ -1879,8 +1877,6 @@
         8
       ]
     ],
-    "worth": 3,
-    "id": 623,
     "add_desc": [
       [
         "CLs: RLD",
@@ -1895,14 +1891,16 @@
         8
       ]
     ],
-    "group_id": 62,
-    "cost": 0,
+    "id": 623,
+    "next": 0,
+    "desc": "Your <color=#3dc6ff>CLs, CAs, and CBs</color> gain 8 RLD.",
     "icon": "xunyang_one_3",
-    "next": 0
+    "cost": 0,
+    "group_id": 62,
+    "name": "Loading Ace - Cruisers",
+    "worth": 3
   },
   "631": {
-    "name": "Loading Rookie - Battleships",
-    "desc": "Your <color=#3dc6ff>BBs, BCs, and BBVs</color> gain 3 RLD.",
     "add": [
       [
         1,
@@ -1916,8 +1914,6 @@
         3
       ]
     ],
-    "worth": 1,
-    "id": 631,
     "add_desc": [
       [
         "BBs: RLD",
@@ -1932,14 +1928,16 @@
         3
       ]
     ],
-    "group_id": 63,
-    "cost": 0,
+    "id": 631,
+    "next": 632,
+    "desc": "Your <color=#3dc6ff>BBs, BCs, and BBVs</color> gain 3 RLD.",
     "icon": "zhanlie_one_1",
-    "next": 632
+    "cost": 0,
+    "group_id": 63,
+    "name": "Loading Rookie - Battleships",
+    "worth": 1
   },
   "632": {
-    "name": "Loading Adept - Battleships",
-    "desc": "Your <color=#3dc6ff>BBs, BCs, and BBVs</color> gain 4 RLD.",
     "add": [
       [
         1,
@@ -1953,8 +1951,6 @@
         4
       ]
     ],
-    "worth": 2,
-    "id": 632,
     "add_desc": [
       [
         "BBs: RLD",
@@ -1969,14 +1965,16 @@
         4
       ]
     ],
-    "group_id": 63,
-    "cost": 0,
+    "id": 632,
+    "next": 633,
+    "desc": "Your <color=#3dc6ff>BBs, BCs, and BBVs</color> gain 4 RLD.",
     "icon": "zhanlie_one_2",
-    "next": 633
+    "cost": 0,
+    "group_id": 63,
+    "name": "Loading Adept - Battleships",
+    "worth": 2
   },
   "633": {
-    "name": "Loading Ace - Battleships",
-    "desc": "Your <color=#3dc6ff>BBs, BCs, and BBVs</color> gain 6 RLD.",
     "add": [
       [
         1,
@@ -1990,8 +1988,6 @@
         6
       ]
     ],
-    "worth": 3,
-    "id": 633,
     "add_desc": [
       [
         "BBs: RLD",
@@ -2006,14 +2002,16 @@
         6
       ]
     ],
-    "group_id": 63,
-    "cost": 0,
+    "id": 633,
+    "next": 0,
+    "desc": "Your <color=#3dc6ff>BBs, BCs, and BBVs</color> gain 6 RLD.",
     "icon": "zhanlie_one_3",
-    "next": 0
+    "cost": 0,
+    "group_id": 63,
+    "name": "Loading Ace - Battleships",
+    "worth": 3
   },
   "641": {
-    "name": "Rookie Mechanic",
-    "desc": "Your <color=#3dc6ff>CVs and CVLs</color> gain 3 RLD.",
     "add": [
       [
         1,
@@ -2026,8 +2024,6 @@
         3
       ]
     ],
-    "worth": 1,
-    "id": 641,
     "add_desc": [
       [
         "CVs: RLD",
@@ -2038,14 +2034,16 @@
         3
       ]
     ],
-    "group_id": 64,
-    "cost": 0,
+    "id": 641,
+    "next": 642,
+    "desc": "Your <color=#3dc6ff>CVs and CVLs</color> gain 3 RLD.",
     "icon": "hangmu_one_1",
-    "next": 642
+    "cost": 0,
+    "group_id": 64,
+    "name": "Rookie Mechanic",
+    "worth": 1
   },
   "642": {
-    "name": "Adept Mechanic",
-    "desc": "Your <color=#3dc6ff>CVs and CVLs</color> gain 4 RLD.",
     "add": [
       [
         1,
@@ -2058,8 +2056,6 @@
         4
       ]
     ],
-    "worth": 2,
-    "id": 642,
     "add_desc": [
       [
         "CVs: RLD",
@@ -2070,14 +2066,16 @@
         4
       ]
     ],
-    "group_id": 64,
-    "cost": 0,
+    "id": 642,
+    "next": 643,
+    "desc": "Your <color=#3dc6ff>CVs and CVLs</color> gain 4 RLD.",
     "icon": "hangmu_one_2",
-    "next": 643
+    "cost": 0,
+    "group_id": 64,
+    "name": "Adept Mechanic",
+    "worth": 2
   },
   "643": {
-    "name": "Ace Mechanic",
-    "desc": "Your <color=#3dc6ff>CVs and CVLs</color> gain 6 RLD.",
     "add": [
       [
         1,
@@ -2090,8 +2088,6 @@
         6
       ]
     ],
-    "worth": 3,
-    "id": 643,
     "add_desc": [
       [
         "CVs: RLD",
@@ -2102,14 +2098,16 @@
         6
       ]
     ],
-    "group_id": 64,
-    "cost": 0,
+    "id": 643,
+    "next": 0,
+    "desc": "Your <color=#3dc6ff>CVs and CVLs</color> gain 6 RLD.",
     "icon": "hangmu_one_3",
-    "next": 0
+    "cost": 0,
+    "group_id": 64,
+    "name": "Ace Mechanic",
+    "worth": 3
   },
   "651": {
-    "name": "Loading Rookie - Miscellaneous",
-    "desc": "Your <color=#3dc6ff>BMs, ARs, AEs, and IXs</color> gain 3 RLD.",
     "add": [
       [
         1,
@@ -2126,8 +2124,6 @@
         3
       ]
     ],
-    "worth": 1,
-    "id": 651,
     "add_desc": [
       [
         "BMs: RLD",
@@ -2146,14 +2142,16 @@
         3
       ]
     ],
-    "group_id": 65,
-    "cost": 0,
+    "id": 651,
+    "next": 652,
+    "desc": "Your <color=#3dc6ff>BMs, ARs, AEs, and IXs</color> gain 3 RLD.",
     "icon": "teshu_one_1",
-    "next": 652
+    "cost": 0,
+    "group_id": 65,
+    "name": "Loading Rookie - Miscellaneous",
+    "worth": 1
   },
   "652": {
-    "name": "Loading Adept - Miscellaneous",
-    "desc": "Your <color=#3dc6ff>BMs, ARs, AEs, and IXs</color> gain 4 RLD.",
     "add": [
       [
         1,
@@ -2170,8 +2168,6 @@
         4
       ]
     ],
-    "worth": 2,
-    "id": 652,
     "add_desc": [
       [
         "BMs: RLD",
@@ -2190,14 +2186,16 @@
         4
       ]
     ],
-    "group_id": 65,
-    "cost": 0,
+    "id": 652,
+    "next": 653,
+    "desc": "Your <color=#3dc6ff>BMs, ARs, AEs, and IXs</color> gain 4 RLD.",
     "icon": "teshu_one_2",
-    "next": 653
+    "cost": 0,
+    "group_id": 65,
+    "name": "Loading Adept - Miscellaneous",
+    "worth": 2
   },
   "653": {
-    "name": "Loading Ace - Miscellaneous",
-    "desc": "Your <color=#3dc6ff>BMs, ARs, AEs, and IXs</color> gain 6 RLD.",
     "add": [
       [
         1,
@@ -2214,8 +2212,6 @@
         6
       ]
     ],
-    "worth": 3,
-    "id": 653,
     "add_desc": [
       [
         "BMs: RLD",
@@ -2234,14 +2230,16 @@
         6
       ]
     ],
-    "group_id": 65,
-    "cost": 0,
+    "id": 653,
+    "next": 0,
+    "desc": "Your <color=#3dc6ff>BMs, ARs, AEs, and IXs</color> gain 6 RLD.",
     "icon": "teshu_one_3",
-    "next": 0
+    "cost": 0,
+    "group_id": 65,
+    "name": "Loading Ace - Miscellaneous",
+    "worth": 3
   },
   "701": {
-    "name": "Rookie Engineer - Submarines",
-    "desc": "Your <color=#3dc6ff>SSs and SSVs</color> gain 25 HP.",
     "add": [
       [
         1,
@@ -2254,22 +2252,22 @@
         20
       ]
     ],
-    "worth": 1,
-    "id": 701,
     "add_desc": [
       [
         "SSs & SSVs: HP",
         25
       ]
     ],
-    "group_id": 70,
-    "cost": 0,
+    "id": 701,
+    "next": 702,
+    "desc": "Your <color=#3dc6ff>SSs and SSVs</color> gain 25 HP.",
     "icon": "qianting_naijiu_1",
-    "next": 702
+    "cost": 0,
+    "group_id": 70,
+    "name": "Rookie Engineer - Submarines",
+    "worth": 1
   },
   "702": {
-    "name": "Adept Engineer - Submarines",
-    "desc": "Your <color=#3dc6ff>SSs and SSVs</color> gain 35 HP.",
     "add": [
       [
         1,
@@ -2282,22 +2280,22 @@
         35
       ]
     ],
-    "worth": 2,
-    "id": 702,
     "add_desc": [
       [
         "SSs & SSVs: HP",
         35
       ]
     ],
-    "group_id": 70,
-    "cost": 0,
+    "id": 702,
+    "next": 703,
+    "desc": "Your <color=#3dc6ff>SSs and SSVs</color> gain 35 HP.",
     "icon": "qianting_naijiu_2",
-    "next": 703
+    "cost": 0,
+    "group_id": 70,
+    "name": "Adept Engineer - Submarines",
+    "worth": 2
   },
   "703": {
-    "name": "Ace Engineer - Submarines",
-    "desc": "Your <color=#3dc6ff>SSs and SSVs</color> gain 50 HP.",
     "add": [
       [
         1,
@@ -2310,22 +2308,22 @@
         50
       ]
     ],
-    "worth": 3,
-    "id": 703,
     "add_desc": [
       [
         "SSs & SSVs: HP",
         50
       ]
     ],
-    "group_id": 70,
-    "cost": 0,
+    "id": 703,
+    "next": 0,
+    "desc": "Your <color=#3dc6ff>SSs and SSVs</color> gain 50 HP.",
     "icon": "qianting_naijiu_3",
-    "next": 0
+    "cost": 0,
+    "group_id": 70,
+    "name": "Ace Engineer - Submarines",
+    "worth": 3
   },
   "711": {
-    "name": "Rookie Engineer - Destroyers",
-    "desc": "Your <color=#3dc6ff>DDs</color> gain 30 HP.",
     "add": [
       [
         1,
@@ -2339,22 +2337,22 @@
         30
       ]
     ],
-    "worth": 1,
-    "id": 711,
     "add_desc": [
       [
         "DDs: HP",
         30
       ]
     ],
-    "group_id": 71,
-    "cost": 0,
+    "id": 711,
+    "next": 712,
+    "desc": "Your <color=#3dc6ff>DDs</color> gain 30 HP.",
     "icon": "quzhu_naijiu_1",
-    "next": 712
+    "cost": 0,
+    "group_id": 71,
+    "name": "Rookie Engineer - Destroyers",
+    "worth": 1
   },
   "712": {
-    "name": "Adept Engineer - Destroyers",
-    "desc": "Your <color=#3dc6ff>DDs</color> gain 42 HP.",
     "add": [
       [
         1,
@@ -2368,22 +2366,22 @@
         42
       ]
     ],
-    "worth": 2,
-    "id": 712,
     "add_desc": [
       [
         "DDs: HP",
         42
       ]
     ],
-    "group_id": 71,
-    "cost": 0,
+    "id": 712,
+    "next": 713,
+    "desc": "Your <color=#3dc6ff>DDs</color> gain 42 HP.",
     "icon": "quzhu_naijiu_2",
-    "next": 713
+    "cost": 0,
+    "group_id": 71,
+    "name": "Adept Engineer - Destroyers",
+    "worth": 2
   },
   "713": {
-    "name": "Ace Engineer - Destroyers",
-    "desc": "Your <color=#3dc6ff>DDs</color> gain 60 HP.",
     "add": [
       [
         1,
@@ -2397,22 +2395,22 @@
         60
       ]
     ],
-    "worth": 3,
-    "id": 713,
     "add_desc": [
       [
         "DDs: HP",
         60
       ]
     ],
-    "group_id": 71,
-    "cost": 0,
+    "id": 713,
+    "next": 0,
+    "desc": "Your <color=#3dc6ff>DDs</color> gain 60 HP.",
     "icon": "quzhu_naijiu_3",
-    "next": 0
+    "cost": 0,
+    "group_id": 71,
+    "name": "Ace Engineer - Destroyers",
+    "worth": 3
   },
   "721": {
-    "name": "Rookie Engineer - Cruisers",
-    "desc": "Your <color=#3dc6ff>CLs, CAs, and CBs</color> gain 50 HP.",
     "add": [
       [
         1,
@@ -2426,8 +2424,6 @@
         50
       ]
     ],
-    "worth": 1,
-    "id": 721,
     "add_desc": [
       [
         "CLs: HP",
@@ -2442,14 +2438,16 @@
         50
       ]
     ],
-    "group_id": 72,
-    "cost": 0,
+    "id": 721,
+    "next": 722,
+    "desc": "Your <color=#3dc6ff>CLs, CAs, and CBs</color> gain 50 HP.",
     "icon": "xunyang_naijiu_1",
-    "next": 722
+    "cost": 0,
+    "group_id": 72,
+    "name": "Rookie Engineer - Cruisers",
+    "worth": 1
   },
   "722": {
-    "name": "Adept Engineer - Cruisers",
-    "desc": "Your <color=#3dc6ff>CLs, CAs, and CBs</color> gain 70 HP.",
     "add": [
       [
         1,
@@ -2463,8 +2461,6 @@
         70
       ]
     ],
-    "worth": 2,
-    "id": 722,
     "add_desc": [
       [
         "CLs: HP",
@@ -2479,14 +2475,16 @@
         70
       ]
     ],
-    "group_id": 72,
-    "cost": 0,
+    "id": 722,
+    "next": 723,
+    "desc": "Your <color=#3dc6ff>CLs, CAs, and CBs</color> gain 70 HP.",
     "icon": "xunyang_naijiu_2",
-    "next": 723
+    "cost": 0,
+    "group_id": 72,
+    "name": "Adept Engineer - Cruisers",
+    "worth": 2
   },
   "723": {
-    "name": "Ace Engineer - Cruisers",
-    "desc": "Your <color=#3dc6ff>CLs, CAs, and CBs</color> gain 100 HP.",
     "add": [
       [
         1,
@@ -2500,8 +2498,6 @@
         100
       ]
     ],
-    "worth": 3,
-    "id": 723,
     "add_desc": [
       [
         "CLs: HP",
@@ -2516,14 +2512,16 @@
         100
       ]
     ],
-    "group_id": 72,
-    "cost": 0,
+    "id": 723,
+    "next": 0,
+    "desc": "Your <color=#3dc6ff>CLs, CAs, and CBs</color> gain 100 HP.",
     "icon": "xunyang_naijiu_3",
-    "next": 0
+    "cost": 0,
+    "group_id": 72,
+    "name": "Ace Engineer - Cruisers",
+    "worth": 3
   },
   "731": {
-    "name": "Rookie Engineer - Battleships",
-    "desc": "Your <color=#3dc6ff>BBs, BCs, and BBVs</color> gain 75 HP.",
     "add": [
       [
         1,
@@ -2537,8 +2535,6 @@
         75
       ]
     ],
-    "worth": 1,
-    "id": 731,
     "add_desc": [
       [
         "BBs: HP",
@@ -2553,14 +2549,16 @@
         75
       ]
     ],
-    "group_id": 73,
-    "cost": 0,
+    "id": 731,
+    "next": 732,
+    "desc": "Your <color=#3dc6ff>BBs, BCs, and BBVs</color> gain 75 HP.",
     "icon": "zhanlie_naijiu_1",
-    "next": 732
+    "cost": 0,
+    "group_id": 73,
+    "name": "Rookie Engineer - Battleships",
+    "worth": 1
   },
   "732": {
-    "name": "Adept Engineer - Battleships",
-    "desc": "Your <color=#3dc6ff>BBs, BCs, and BBVs</color> gain 105 HP.",
     "add": [
       [
         1,
@@ -2574,8 +2572,6 @@
         105
       ]
     ],
-    "worth": 2,
-    "id": 732,
     "add_desc": [
       [
         "BBs: HP",
@@ -2590,14 +2586,16 @@
         105
       ]
     ],
-    "group_id": 73,
-    "cost": 0,
+    "id": 732,
+    "next": 733,
+    "desc": "Your <color=#3dc6ff>BBs, BCs, and BBVs</color> gain 105 HP.",
     "icon": "zhanlie_naijiu_2",
-    "next": 733
+    "cost": 0,
+    "group_id": 73,
+    "name": "Adept Engineer - Battleships",
+    "worth": 2
   },
   "733": {
-    "name": "Ace Engineer - Battleships",
-    "desc": "Your <color=#3dc6ff>BBs, BCs, and BBVs</color> gain 150 HP.",
     "add": [
       [
         1,
@@ -2611,8 +2609,6 @@
         150
       ]
     ],
-    "worth": 3,
-    "id": 733,
     "add_desc": [
       [
         "BBs: HP",
@@ -2627,14 +2623,16 @@
         150
       ]
     ],
-    "group_id": 73,
-    "cost": 0,
+    "id": 733,
+    "next": 0,
+    "desc": "Your <color=#3dc6ff>BBs, BCs, and BBVs</color> gain 150 HP.",
     "icon": "zhanlie_naijiu_3",
-    "next": 0
+    "cost": 0,
+    "group_id": 73,
+    "name": "Ace Engineer - Battleships",
+    "worth": 3
   },
   "741": {
-    "name": "Rookie Engineer - Carriers",
-    "desc": "Your <color=#3dc6ff>CVs and CVLs</color> gain 50 HP.",
     "add": [
       [
         1,
@@ -2647,8 +2645,6 @@
         50
       ]
     ],
-    "worth": 1,
-    "id": 741,
     "add_desc": [
       [
         "CVs: HP",
@@ -2659,14 +2655,16 @@
         50
       ]
     ],
-    "group_id": 74,
-    "cost": 0,
+    "id": 741,
+    "next": 742,
+    "desc": "Your <color=#3dc6ff>CVs and CVLs</color> gain 50 HP.",
     "icon": "hangmu_naijiu_1",
-    "next": 742
+    "cost": 0,
+    "group_id": 74,
+    "name": "Rookie Engineer - Carriers",
+    "worth": 1
   },
   "742": {
-    "name": "Adept Engineer - Carriers",
-    "desc": "Your <color=#3dc6ff>CVs and CVLs</color> gain 70 HP.",
     "add": [
       [
         1,
@@ -2679,8 +2677,6 @@
         70
       ]
     ],
-    "worth": 2,
-    "id": 742,
     "add_desc": [
       [
         "CVs: HP",
@@ -2691,14 +2687,16 @@
         70
       ]
     ],
-    "group_id": 74,
-    "cost": 0,
+    "id": 742,
+    "next": 743,
+    "desc": "Your <color=#3dc6ff>CVs and CVLs</color> gain 70 HP.",
     "icon": "hangmu_naijiu_2",
-    "next": 743
+    "cost": 0,
+    "group_id": 74,
+    "name": "Adept Engineer - Carriers",
+    "worth": 2
   },
   "743": {
-    "name": "Ace Engineer - Carriers",
-    "desc": "Your <color=#3dc6ff>CVs and CVLs</color> gain 100 HP.",
     "add": [
       [
         1,
@@ -2711,8 +2709,6 @@
         100
       ]
     ],
-    "worth": 3,
-    "id": 743,
     "add_desc": [
       [
         "CVs: HP",
@@ -2723,14 +2719,16 @@
         100
       ]
     ],
-    "group_id": 74,
-    "cost": 0,
+    "id": 743,
+    "next": 0,
+    "desc": "Your <color=#3dc6ff>CVs and CVLs</color> gain 100 HP.",
     "icon": "hangmu_naijiu_3",
-    "next": 0
+    "cost": 0,
+    "group_id": 74,
+    "name": "Ace Engineer - Carriers",
+    "worth": 3
   },
   "751": {
-    "name": "Rookie Engineer - Miscellaneous",
-    "desc": "Your <color=#3dc6ff>BMs, ARs, AEs, and IXs</color> gain 40 HP.",
     "add": [
       [
         1,
@@ -2747,8 +2745,6 @@
         40
       ]
     ],
-    "worth": 1,
-    "id": 751,
     "add_desc": [
       [
         "BMs: HP",
@@ -2767,14 +2763,16 @@
         40
       ]
     ],
-    "group_id": 75,
-    "cost": 0,
+    "id": 751,
+    "next": 752,
+    "desc": "Your <color=#3dc6ff>BMs, ARs, AEs, and IXs</color> gain 40 HP.",
     "icon": "teshu_naijiu_1",
-    "next": 752
+    "cost": 0,
+    "group_id": 75,
+    "name": "Rookie Engineer - Miscellaneous",
+    "worth": 1
   },
   "752": {
-    "name": "Adept Engineer - Miscellaneous",
-    "desc": "Your <color=#3dc6ff>BMs, ARs, AEs, and IXs</color> gain 56 HP.",
     "add": [
       [
         1,
@@ -2791,8 +2789,6 @@
         56
       ]
     ],
-    "worth": 2,
-    "id": 752,
     "add_desc": [
       [
         "BMs: HP",
@@ -2811,14 +2807,16 @@
         56
       ]
     ],
-    "group_id": 75,
-    "cost": 0,
+    "id": 752,
+    "next": 753,
+    "desc": "Your <color=#3dc6ff>BMs, ARs, AEs, and IXs</color> gain 56 HP.",
     "icon": "teshu_naijiu_2",
-    "next": 753
+    "cost": 0,
+    "group_id": 75,
+    "name": "Adept Engineer - Miscellaneous",
+    "worth": 2
   },
   "753": {
-    "name": "Ace Engineer - Miscellaneous",
-    "desc": "Your <color=#3dc6ff>BMs, ARs, AEs, and IXs</color> gain 80 HP.",
     "add": [
       [
         1,
@@ -2835,8 +2833,6 @@
         80
       ]
     ],
-    "worth": 3,
-    "id": 753,
     "add_desc": [
       [
         "BMs: HP",
@@ -2855,14 +2851,16 @@
         80
       ]
     ],
-    "group_id": 75,
-    "cost": 0,
+    "id": 753,
+    "next": 0,
+    "desc": "Your <color=#3dc6ff>BMs, ARs, AEs, and IXs</color> gain 80 HP.",
     "icon": "teshu_naijiu_3",
-    "next": 0
+    "cost": 0,
+    "group_id": 75,
+    "name": "Ace Engineer - Miscellaneous",
+    "worth": 3
   },
   "761": {
-    "name": "Rookie Engineer - Small Ships",
-    "desc": "Your <color=#3dc6ff>SSs, SSVs, DDs, and IXs</color> gain 30 HP.",
     "add": [
       [
         1,
@@ -2881,8 +2879,6 @@
         30
       ]
     ],
-    "worth": 1,
-    "id": 761,
     "add_desc": [
       [
         "SSs, SSVs: HP",
@@ -2897,14 +2893,16 @@
         30
       ]
     ],
-    "group_id": 76,
-    "cost": 0,
+    "id": 761,
+    "next": 762,
+    "desc": "Your <color=#3dc6ff>SSs, SSVs, DDs, and IXs</color> gain 30 HP.",
     "icon": "teshu_naijiu_1",
-    "next": 762
+    "cost": 0,
+    "group_id": 76,
+    "name": "Rookie Engineer - Small Ships",
+    "worth": 1
   },
   "762": {
-    "name": "Adept Engineer - Small Ships",
-    "desc": "Your <color=#3dc6ff>SSs, SSVs, DDs, and IXs</color> gain 42 HP.",
     "add": [
       [
         1,
@@ -2923,8 +2921,6 @@
         42
       ]
     ],
-    "worth": 2,
-    "id": 762,
     "add_desc": [
       [
         "SSs, SSVs: HP",
@@ -2939,14 +2935,16 @@
         42
       ]
     ],
-    "group_id": 76,
-    "cost": 0,
+    "id": 762,
+    "next": 763,
+    "desc": "Your <color=#3dc6ff>SSs, SSVs, DDs, and IXs</color> gain 42 HP.",
     "icon": "teshu_naijiu_2",
-    "next": 763
+    "cost": 0,
+    "group_id": 76,
+    "name": "Adept Engineer - Small Ships",
+    "worth": 2
   },
   "763": {
-    "name": "Ace Engineer - Small Ships",
-    "desc": "Your <color=#3dc6ff>SSs, SSVs, DDs, and IXs</color> gain 60 HP.",
     "add": [
       [
         1,
@@ -2965,8 +2963,6 @@
         60
       ]
     ],
-    "worth": 3,
-    "id": 763,
     "add_desc": [
       [
         "SSs, SSVs: HP",
@@ -2981,14 +2977,16 @@
         60
       ]
     ],
-    "group_id": 76,
-    "cost": 0,
+    "id": 763,
+    "next": 0,
+    "desc": "Your <color=#3dc6ff>SSs, SSVs, DDs, and IXs</color> gain 60 HP.",
     "icon": "teshu_naijiu_3",
-    "next": 0
+    "cost": 0,
+    "group_id": 76,
+    "name": "Ace Engineer - Small Ships",
+    "worth": 3
   },
   "771": {
-    "name": "Rookie Engineer - Vanguard",
-    "desc": "Your <color=#3dc6ff>Vanguard</color> gains 30 HP.",
     "add": [
       [
         1,
@@ -3005,22 +3003,22 @@
         30
       ]
     ],
-    "worth": 1,
-    "id": 771,
     "add_desc": [
       [
         "Vanguard: HP",
         30
       ]
     ],
-    "group_id": 77,
-    "cost": 0,
+    "id": 771,
+    "next": 772,
+    "desc": "Your <color=#3dc6ff>Vanguard</color> gains 30 HP.",
     "icon": "quzhu_naijiu_1",
-    "next": 772
+    "cost": 0,
+    "group_id": 77,
+    "name": "Rookie Engineer - Vanguard",
+    "worth": 1
   },
   "772": {
-    "name": "Adept Engineer - Vanguard",
-    "desc": "Your <color=#3dc6ff>Vanguard</color> gains 42 HP.",
     "add": [
       [
         1,
@@ -3037,22 +3035,22 @@
         42
       ]
     ],
-    "worth": 2,
-    "id": 772,
     "add_desc": [
       [
         "Vanguard: HP",
         42
       ]
     ],
-    "group_id": 77,
-    "cost": 0,
+    "id": 772,
+    "next": 773,
+    "desc": "Your <color=#3dc6ff>Vanguard</color> gains 42 HP.",
     "icon": "quzhu_naijiu_2",
-    "next": 773
+    "cost": 0,
+    "group_id": 77,
+    "name": "Adept Engineer - Vanguard",
+    "worth": 2
   },
   "773": {
-    "name": "Ace Engineer - Vanguard",
-    "desc": "Your <color=#3dc6ff>Vanguard</color> gains 60 HP.",
     "add": [
       [
         1,
@@ -3069,22 +3067,22 @@
         60
       ]
     ],
-    "worth": 3,
-    "id": 773,
     "add_desc": [
       [
         "Vanguard: HP",
         60
       ]
     ],
-    "group_id": 77,
-    "cost": 0,
+    "id": 773,
+    "next": 0,
+    "desc": "Your <color=#3dc6ff>Vanguard</color> gains 60 HP.",
     "icon": "quzhu_naijiu_3",
-    "next": 0
+    "cost": 0,
+    "group_id": 77,
+    "name": "Ace Engineer - Vanguard",
+    "worth": 3
   },
   "801": {
-    "name": "Rookie Lookout - Submarines",
-    "desc": "Your <color=#3dc6ff>SSs and SSVs</color> gain 2 Accuracy.",
     "add": [
       [
         1,
@@ -3097,22 +3095,22 @@
         2
       ]
     ],
-    "worth": 1,
-    "id": 801,
     "add_desc": [
       [
         "SSs & SSVs: Accuracy",
         2
       ]
     ],
-    "group_id": 80,
-    "cost": 0,
+    "id": 801,
+    "next": 802,
+    "desc": "Your <color=#3dc6ff>SSs and SSVs</color> gain 2 Accuracy.",
     "icon": "qianting_one_1",
-    "next": 802
+    "cost": 0,
+    "group_id": 80,
+    "name": "Rookie Lookout - Submarines",
+    "worth": 1
   },
   "802": {
-    "name": "Adept Lookout - Submarines",
-    "desc": "Your <color=#3dc6ff>SSs and SSVs</color> gain 3 Accuracy.",
     "add": [
       [
         1,
@@ -3125,22 +3123,22 @@
         3
       ]
     ],
-    "worth": 2,
-    "id": 802,
     "add_desc": [
       [
         "SSs & SSVs: Accuracy",
         3
       ]
     ],
-    "group_id": 80,
-    "cost": 0,
+    "id": 802,
+    "next": 803,
+    "desc": "Your <color=#3dc6ff>SSs and SSVs</color> gain 3 Accuracy.",
     "icon": "qianting_one_2",
-    "next": 803
+    "cost": 0,
+    "group_id": 80,
+    "name": "Adept Lookout - Submarines",
+    "worth": 2
   },
   "803": {
-    "name": "Ace Lookout - Submarines",
-    "desc": "Your <color=#3dc6ff>SSs and SSVs</color> gain 5 Accuracy.",
     "add": [
       [
         1,
@@ -3153,22 +3151,22 @@
         5
       ]
     ],
-    "worth": 3,
-    "id": 803,
     "add_desc": [
       [
         "SSs & SSVs: Accuracy",
         5
       ]
     ],
-    "group_id": 80,
-    "cost": 0,
+    "id": 803,
+    "next": 0,
+    "desc": "Your <color=#3dc6ff>SSs and SSVs</color> gain 5 Accuracy.",
     "icon": "qianting_one_3",
-    "next": 0
+    "cost": 0,
+    "group_id": 80,
+    "name": "Ace Lookout - Submarines",
+    "worth": 3
   },
   "811": {
-    "name": "Rookie Lookout - Vanguard",
-    "desc": "Your <color=#3dc6ff>Vanguard</color> gains 3 Accuracy.",
     "add": [
       [
         1,
@@ -3185,22 +3183,22 @@
         3
       ]
     ],
-    "worth": 1,
-    "id": 811,
     "add_desc": [
       [
         "Vanguard: Accuracy",
         3
       ]
     ],
-    "group_id": 81,
-    "cost": 0,
+    "id": 811,
+    "next": 812,
+    "desc": "Your <color=#3dc6ff>Vanguard</color> gains 3 Accuracy.",
     "icon": "quzhu_one_1",
-    "next": 812
+    "cost": 0,
+    "group_id": 81,
+    "name": "Rookie Lookout - Vanguard",
+    "worth": 1
   },
   "812": {
-    "name": "Adept Lookout - Vanguard",
-    "desc": "Your <color=#3dc6ff>Vanguard</color> gains 4 Accuracy.",
     "add": [
       [
         1,
@@ -3217,22 +3215,22 @@
         4
       ]
     ],
-    "worth": 2,
-    "id": 812,
     "add_desc": [
       [
         "Vanguard: Accuracy",
         4
       ]
     ],
-    "group_id": 81,
-    "cost": 0,
+    "id": 812,
+    "next": 813,
+    "desc": "Your <color=#3dc6ff>Vanguard</color> gains 4 Accuracy.",
     "icon": "quzhu_one_2",
-    "next": 813
+    "cost": 0,
+    "group_id": 81,
+    "name": "Adept Lookout - Vanguard",
+    "worth": 2
   },
   "813": {
-    "name": "Ace Lookout - Vanguard",
-    "desc": "Your <color=#3dc6ff>Vanguard</color> gains 6 Accuracy.",
     "add": [
       [
         1,
@@ -3249,22 +3247,22 @@
         6
       ]
     ],
-    "worth": 3,
-    "id": 813,
     "add_desc": [
       [
         "Vanguard: Accuracy",
         6
       ]
     ],
-    "group_id": 81,
-    "cost": 0,
+    "id": 813,
+    "next": 0,
+    "desc": "Your <color=#3dc6ff>Vanguard</color> gains 6 Accuracy.",
     "icon": "quzhu_one_3",
-    "next": 0
+    "cost": 0,
+    "group_id": 81,
+    "name": "Ace Lookout - Vanguard",
+    "worth": 3
   },
   "821": {
-    "name": "Rookie Lookout - Main",
-    "desc": "Your <color=#3dc6ff>Main Fleet</color> gains 1 Accuracy.",
     "add": [
       [
         1,
@@ -3284,22 +3282,22 @@
         1
       ]
     ],
-    "worth": 1,
-    "id": 821,
     "add_desc": [
       [
         "Main Fleet: Accuracy",
         1
       ]
     ],
-    "group_id": 82,
-    "cost": 0,
+    "id": 821,
+    "next": 822,
+    "desc": "Your <color=#3dc6ff>Main Fleet</color> gains 1 Accuracy.",
     "icon": "zhanlie_one_1",
-    "next": 822
+    "cost": 0,
+    "group_id": 82,
+    "name": "Rookie Lookout - Main",
+    "worth": 1
   },
   "822": {
-    "name": "Adept Lookout - Main",
-    "desc": "Your <color=#3dc6ff>Main Fleet</color> gains 2 Accuracy.",
     "add": [
       [
         1,
@@ -3319,22 +3317,22 @@
         2
       ]
     ],
-    "worth": 2,
-    "id": 822,
     "add_desc": [
       [
         "Main Fleet: Accuracy",
         2
       ]
     ],
-    "group_id": 82,
-    "cost": 0,
+    "id": 822,
+    "next": 823,
+    "desc": "Your <color=#3dc6ff>Main Fleet</color> gains 2 Accuracy.",
     "icon": "zhanlie_one_2",
-    "next": 823
+    "cost": 0,
+    "group_id": 82,
+    "name": "Adept Lookout - Main",
+    "worth": 2
   },
   "823": {
-    "name": "Ace Lookout - Main",
-    "desc": "Your <color=#3dc6ff>Main Fleet</color> gains 3 Accuracy.",
     "add": [
       [
         1,
@@ -3354,22 +3352,22 @@
         3
       ]
     ],
-    "worth": 3,
-    "id": 823,
     "add_desc": [
       [
         "Main Fleet: Accuracy",
         3
       ]
     ],
-    "group_id": 82,
-    "cost": 0,
+    "id": 823,
+    "next": 0,
+    "desc": "Your <color=#3dc6ff>Main Fleet</color> gains 3 Accuracy.",
     "icon": "zhanlie_one_3",
-    "next": 0
+    "cost": 0,
+    "group_id": 82,
+    "name": "Ace Lookout - Main",
+    "worth": 3
   },
   "831": {
-    "name": "Tempesta Lookout - Rookie",
-    "desc": "Your whole fleet gains 1 ACC.",
     "add": [
       [
         1,
@@ -3379,22 +3377,22 @@
         1
       ]
     ],
-    "worth": 1,
-    "id": 831,
     "add_desc": [
       [
         "ACC",
         1
       ]
     ],
-    "group_id": 83,
-    "cost": 0,
+    "id": 831,
+    "next": 832,
+    "desc": "Your whole fleet gains 1 ACC.",
     "icon": "teshu_one_1",
-    "next": 832
+    "cost": 0,
+    "group_id": 83,
+    "name": "Tempesta Lookout - Rookie",
+    "worth": 1
   },
   "832": {
-    "name": "Tempesta Lookout - Adept",
-    "desc": "Your whole fleet gains 2 ACC.",
     "add": [
       [
         1,
@@ -3404,22 +3402,22 @@
         2
       ]
     ],
-    "worth": 2,
-    "id": 832,
     "add_desc": [
       [
         "ACC",
         2
       ]
     ],
-    "group_id": 83,
-    "cost": 0,
+    "id": 832,
+    "next": 833,
+    "desc": "Your whole fleet gains 2 ACC.",
     "icon": "teshu_one_2",
-    "next": 833
+    "cost": 0,
+    "group_id": 83,
+    "name": "Tempesta Lookout - Adept",
+    "worth": 2
   },
   "833": {
-    "name": "Tempesta's Eyes",
-    "desc": "Your whole fleet gains 3 ACC.",
     "add": [
       [
         1,
@@ -3429,22 +3427,22 @@
         3
       ]
     ],
-    "worth": 3,
-    "id": 833,
     "add_desc": [
       [
         "ACC",
         3
       ]
     ],
-    "group_id": 83,
-    "cost": 0,
+    "id": 833,
+    "next": 0,
+    "desc": "Your whole fleet gains 3 ACC.",
     "icon": "teshu_one_3",
-    "next": 0
+    "cost": 0,
+    "group_id": 83,
+    "name": "Tempesta's Eyes",
+    "worth": 3
   },
   "901": {
-    "name": "Rookie Helmsman - Small Ships",
-    "desc": "Your <color=#3dc6ff>SSs, SSVs, DDs, and IXs</color> gain 5 EVA.",
     "add": [
       [
         1,
@@ -3463,8 +3461,6 @@
         5
       ]
     ],
-    "worth": 1,
-    "id": 901,
     "add_desc": [
       [
         "SSs, SSVs: EVA",
@@ -3479,14 +3475,16 @@
         5
       ]
     ],
-    "group_id": 90,
-    "cost": 0,
+    "id": 901,
+    "next": 902,
+    "desc": "Your <color=#3dc6ff>SSs, SSVs, DDs, and IXs</color> gain 5 EVA.",
     "icon": "quzhu_one_1",
-    "next": 902
+    "cost": 0,
+    "group_id": 90,
+    "name": "Rookie Helmsman - Small Ships",
+    "worth": 1
   },
   "902": {
-    "name": "Adept Helmsman - Small Ships",
-    "desc": "Your <color=#3dc6ff>SSs, SSVs, DDs, and IXs</color> gain 7 EVA.",
     "add": [
       [
         1,
@@ -3505,8 +3503,6 @@
         7
       ]
     ],
-    "worth": 2,
-    "id": 902,
     "add_desc": [
       [
         "SSs, SSVs: EVA",
@@ -3521,14 +3517,16 @@
         7
       ]
     ],
-    "group_id": 90,
-    "cost": 0,
+    "id": 902,
+    "next": 903,
+    "desc": "Your <color=#3dc6ff>SSs, SSVs, DDs, and IXs</color> gain 7 EVA.",
     "icon": "quzhu_one_2",
-    "next": 903
+    "cost": 0,
+    "group_id": 90,
+    "name": "Adept Helmsman - Small Ships",
+    "worth": 2
   },
   "903": {
-    "name": "Ace Helmsman - Small Ships",
-    "desc": "Your <color=#3dc6ff>SSs, SSVs, DDs, and IXs</color> gain 10 EVA.",
     "add": [
       [
         1,
@@ -3547,8 +3545,6 @@
         10
       ]
     ],
-    "worth": 3,
-    "id": 903,
     "add_desc": [
       [
         "SSs, SSVs: EVA",
@@ -3563,14 +3559,16 @@
         10
       ]
     ],
-    "group_id": 90,
-    "cost": 0,
+    "id": 903,
+    "next": 0,
+    "desc": "Your <color=#3dc6ff>SSs, SSVs, DDs, and IXs</color> gain 10 EVA.",
     "icon": "quzhu_one_3",
-    "next": 0
+    "cost": 0,
+    "group_id": 90,
+    "name": "Ace Helmsman - Small Ships",
+    "worth": 3
   },
   "911": {
-    "name": "Rookie Helmsman - Medium Ships",
-    "desc": "Your <color=#3dc6ff>CLs, CAs, CVLs, BMs, ARs, and AEs</color> gain 3 EVA.",
     "add": [
       [
         1,
@@ -3587,8 +3585,6 @@
         3
       ]
     ],
-    "worth": 1,
-    "id": 911,
     "add_desc": [
       [
         "CLs: EVA",
@@ -3615,14 +3611,16 @@
         3
       ]
     ],
-    "group_id": 91,
-    "cost": 0,
+    "id": 911,
+    "next": 912,
+    "desc": "Your <color=#3dc6ff>CLs, CAs, CVLs, BMs, ARs, and AEs</color> gain 3 EVA.",
     "icon": "xunyang_one_1",
-    "next": 912
+    "cost": 0,
+    "group_id": 91,
+    "name": "Rookie Helmsman - Medium Ships",
+    "worth": 1
   },
   "912": {
-    "name": "Adept Helmsman - Medium Ships",
-    "desc": "Your <color=#3dc6ff>CLs, CAs, CVLs, BMs, ARs, and AEs</color> gain 4 EVA.",
     "add": [
       [
         1,
@@ -3639,8 +3637,6 @@
         4
       ]
     ],
-    "worth": 2,
-    "id": 912,
     "add_desc": [
       [
         "CLs: EVA",
@@ -3667,14 +3663,16 @@
         4
       ]
     ],
-    "group_id": 91,
-    "cost": 0,
+    "id": 912,
+    "next": 913,
+    "desc": "Your <color=#3dc6ff>CLs, CAs, CVLs, BMs, ARs, and AEs</color> gain 4 EVA.",
     "icon": "xunyang_one_2",
-    "next": 913
+    "cost": 0,
+    "group_id": 91,
+    "name": "Adept Helmsman - Medium Ships",
+    "worth": 2
   },
   "913": {
-    "name": "Ace Helmsman - Medium Ships",
-    "desc": "Your <color=#3dc6ff>CLs, CAs, CVLs, BMs, ARs, and AEs</color> gain 6 EVA.",
     "add": [
       [
         1,
@@ -3691,8 +3689,6 @@
         6
       ]
     ],
-    "worth": 3,
-    "id": 913,
     "add_desc": [
       [
         "CLs: EVA",
@@ -3719,14 +3715,16 @@
         6
       ]
     ],
-    "group_id": 91,
-    "cost": 0,
+    "id": 913,
+    "next": 0,
+    "desc": "Your <color=#3dc6ff>CLs, CAs, CVLs, BMs, ARs, and AEs</color> gain 6 EVA.",
     "icon": "xunyang_one_3",
-    "next": 0
+    "cost": 0,
+    "group_id": 91,
+    "name": "Ace Helmsman - Medium Ships",
+    "worth": 3
   },
   "921": {
-    "name": "Rookie Helmsman - Large Ships",
-    "desc": "Your <color=#3dc6ff>BBs, BCs, CVs, BBVs, and CBs</color> gain 1 EVA.",
     "add": [
       [
         1,
@@ -3742,8 +3740,6 @@
         1
       ]
     ],
-    "worth": 1,
-    "id": 921,
     "add_desc": [
       [
         "BBs: EVA",
@@ -3766,14 +3762,16 @@
         1
       ]
     ],
-    "group_id": 92,
-    "cost": 0,
+    "id": 921,
+    "next": 922,
+    "desc": "Your <color=#3dc6ff>BBs, BCs, CVs, BBVs, and CBs</color> gain 1 EVA.",
     "icon": "xunyang_one_1",
-    "next": 922
+    "cost": 0,
+    "group_id": 92,
+    "name": "Rookie Helmsman - Large Ships",
+    "worth": 1
   },
   "922": {
-    "name": "Adept Helmsman - Large Ships",
-    "desc": "Your <color=#3dc6ff>BBs, BCs, CVs, BBVs, and CBs</color> gain 2 EVA.",
     "add": [
       [
         1,
@@ -3789,8 +3787,6 @@
         2
       ]
     ],
-    "worth": 2,
-    "id": 922,
     "add_desc": [
       [
         "BBs: EVA",
@@ -3813,14 +3809,16 @@
         2
       ]
     ],
-    "group_id": 92,
-    "cost": 0,
+    "id": 922,
+    "next": 923,
+    "desc": "Your <color=#3dc6ff>BBs, BCs, CVs, BBVs, and CBs</color> gain 2 EVA.",
     "icon": "xunyang_one_2",
-    "next": 923
+    "cost": 0,
+    "group_id": 92,
+    "name": "Adept Helmsman - Large Ships",
+    "worth": 2
   },
   "923": {
-    "name": "Ace Helmsman - Large Ships",
-    "desc": "Your <color=#3dc6ff>BBs, BCs, CVs, BBVs, and CBs</color> gain 3 EVA.",
     "add": [
       [
         1,
@@ -3836,8 +3834,6 @@
         3
       ]
     ],
-    "worth": 3,
-    "id": 923,
     "add_desc": [
       [
         "BBs: EVA",
@@ -3860,14 +3856,16 @@
         3
       ]
     ],
-    "group_id": 92,
-    "cost": 0,
+    "id": 923,
+    "next": 0,
+    "desc": "Your <color=#3dc6ff>BBs, BCs, CVs, BBVs, and CBs</color> gain 3 EVA.",
     "icon": "xunyang_one_3",
-    "next": 0
+    "cost": 0,
+    "group_id": 92,
+    "name": "Ace Helmsman - Large Ships",
+    "worth": 3
   },
   "931": {
-    "name": "Rookie Helmsman - Vanguard",
-    "desc": "Your <color=#3dc6ff>Vanguard</color> gains 4 EVA.",
     "add": [
       [
         1,
@@ -3884,22 +3882,22 @@
         4
       ]
     ],
-    "worth": 1,
-    "id": 931,
     "add_desc": [
       [
         "<Vanguard>EVA",
         4
       ]
     ],
-    "group_id": 93,
-    "cost": 0,
+    "id": 931,
+    "next": 932,
+    "desc": "Your <color=#3dc6ff>Vanguard</color> gains 4 EVA.",
     "icon": "quzhu_one_1",
-    "next": 932
+    "cost": 0,
+    "group_id": 93,
+    "name": "Rookie Helmsman - Vanguard",
+    "worth": 1
   },
   "932": {
-    "name": "Adept Helmsman - Vanguard",
-    "desc": "Your <color=#3dc6ff>Vanguard</color> gains 6 EVA.",
     "add": [
       [
         1,
@@ -3916,22 +3914,22 @@
         6
       ]
     ],
-    "worth": 2,
-    "id": 932,
     "add_desc": [
       [
         "<Vanguard>EVA",
         6
       ]
     ],
-    "group_id": 93,
-    "cost": 0,
+    "id": 932,
+    "next": 933,
+    "desc": "Your <color=#3dc6ff>Vanguard</color> gains 6 EVA.",
     "icon": "quzhu_one_2",
-    "next": 933
+    "cost": 0,
+    "group_id": 93,
+    "name": "Adept Helmsman - Vanguard",
+    "worth": 2
   },
   "933": {
-    "name": "Ace Helmsman - Vanguard",
-    "desc": "Your <color=#3dc6ff>Vanguard</color> gains 8 EVA.",
     "add": [
       [
         1,
@@ -3948,22 +3946,22 @@
         8
       ]
     ],
-    "worth": 3,
-    "id": 933,
     "add_desc": [
       [
         "<Vanguard>EVA",
         8
       ]
     ],
-    "group_id": 93,
-    "cost": 0,
+    "id": 933,
+    "next": 0,
+    "desc": "Your <color=#3dc6ff>Vanguard</color> gains 8 EVA.",
     "icon": "quzhu_one_3",
-    "next": 0
+    "cost": 0,
+    "group_id": 93,
+    "name": "Ace Helmsman - Vanguard",
+    "worth": 3
   },
   "2001": {
-    "name": "Rookie Officer - Destroyers",
-    "desc": "Your <color=#3dc6ff>DDs</color> gain 8 TRP and 4 RLD.",
     "add": [
       [
         1,
@@ -3988,8 +3986,6 @@
         4
       ]
     ],
-    "worth": 1,
-    "id": 2001,
     "add_desc": [
       [
         "DDs: TRP",
@@ -4000,14 +3996,16 @@
         4
       ]
     ],
-    "group_id": 200,
-    "cost": 0,
+    "id": 2001,
+    "next": 2002,
+    "desc": "Your <color=#3dc6ff>DDs</color> gain 8 TRP and 4 RLD.",
     "icon": "quzhu_one_1",
-    "next": 2002
+    "cost": 0,
+    "group_id": 200,
+    "name": "Rookie Officer - Destroyers",
+    "worth": 1
   },
   "2002": {
-    "name": "Elite Officer - Destroyers",
-    "desc": "Your <color=#3dc6ff>DDs</color> gain 11 TRP and 5 RLD.",
     "add": [
       [
         1,
@@ -4032,8 +4030,6 @@
         5
       ]
     ],
-    "worth": 2,
-    "id": 2002,
     "add_desc": [
       [
         "DDs: TRP",
@@ -4044,14 +4040,16 @@
         5
       ]
     ],
-    "group_id": 200,
-    "cost": 0,
+    "id": 2002,
+    "next": 2003,
+    "desc": "Your <color=#3dc6ff>DDs</color> gain 11 TRP and 5 RLD.",
     "icon": "quzhu_one_2",
-    "next": 2003
+    "cost": 0,
+    "group_id": 200,
+    "name": "Elite Officer - Destroyers",
+    "worth": 2
   },
   "2003": {
-    "name": "Chief of Staff - Destroyers",
-    "desc": "Your <color=#3dc6ff>DDs</color> gain 16 TRP and 8 RLD.",
     "add": [
       [
         1,
@@ -4076,8 +4074,6 @@
         8
       ]
     ],
-    "worth": 3,
-    "id": 2003,
     "add_desc": [
       [
         "DDs: TRP",
@@ -4088,14 +4084,16 @@
         8
       ]
     ],
-    "group_id": 200,
-    "cost": 0,
+    "id": 2003,
+    "next": 0,
+    "desc": "Your <color=#3dc6ff>DDs</color> gain 16 TRP and 8 RLD.",
     "icon": "quzhu_one_3",
-    "next": 0
+    "cost": 0,
+    "group_id": 200,
+    "name": "Chief of Staff - Destroyers",
+    "worth": 3
   },
   "2011": {
-    "name": "Rookie Officer - Cruisers",
-    "desc": "Your <color=#3dc6ff>CLs and CAs</color> gain 5 FP and 5 TRP and your <color=#3dc6ff>CBs</color> gain 5 FP.",
     "add": [
       [
         1,
@@ -4120,8 +4118,6 @@
         5
       ]
     ],
-    "worth": 1,
-    "id": 2011,
     "add_desc": [
       [
         "CLs: FP",
@@ -4144,14 +4140,16 @@
         5
       ]
     ],
-    "group_id": 201,
-    "cost": 0,
+    "id": 2011,
+    "next": 2012,
+    "desc": "Your <color=#3dc6ff>CLs and CAs</color> gain 5 FP and 5 TRP and your <color=#3dc6ff>CBs</color> gain 5 FP.",
     "icon": "xunyang_one_1",
-    "next": 2012
+    "cost": 0,
+    "group_id": 201,
+    "name": "Rookie Officer - Cruisers",
+    "worth": 1
   },
   "2012": {
-    "name": "Elite Officer - Cruisers",
-    "desc": "Your <color=#3dc6ff>CLs and CAs</color> gain 7 FP and 7 TRP and your <color=#3dc6ff>CBs</color> gain 7 FP.",
     "add": [
       [
         1,
@@ -4176,8 +4174,6 @@
         7
       ]
     ],
-    "worth": 2,
-    "id": 2012,
     "add_desc": [
       [
         "CLs: FP",
@@ -4200,14 +4196,16 @@
         7
       ]
     ],
-    "group_id": 201,
-    "cost": 0,
+    "id": 2012,
+    "next": 2013,
+    "desc": "Your <color=#3dc6ff>CLs and CAs</color> gain 7 FP and 7 TRP and your <color=#3dc6ff>CBs</color> gain 7 FP.",
     "icon": "xunyang_one_2",
-    "next": 2013
+    "cost": 0,
+    "group_id": 201,
+    "name": "Elite Officer - Cruisers",
+    "worth": 2
   },
   "2013": {
-    "name": "Chief of Staff - Cruisers",
-    "desc": "Your <color=#3dc6ff>CLs and CAs</color> gain 10 FP and 10 TRP and your <color=#3dc6ff>CBs</color> gain 10 FP.",
     "add": [
       [
         1,
@@ -4232,8 +4230,6 @@
         10
       ]
     ],
-    "worth": 3,
-    "id": 2013,
     "add_desc": [
       [
         "CLs: FP",
@@ -4256,14 +4252,16 @@
         10
       ]
     ],
-    "group_id": 201,
-    "cost": 0,
+    "id": 2013,
+    "next": 0,
+    "desc": "Your <color=#3dc6ff>CLs and CAs</color> gain 10 FP and 10 TRP and your <color=#3dc6ff>CBs</color> gain 10 FP.",
     "icon": "xunyang_one_3",
-    "next": 0
+    "cost": 0,
+    "group_id": 201,
+    "name": "Chief of Staff - Cruisers",
+    "worth": 3
   },
   "2021": {
-    "name": "Rookie Officer - Battleships",
-    "desc": "Your <color=#3dc6ff>BBs and BCs</color> gain 50 HP and 8 FP.",
     "add": [
       [
         1,
@@ -4286,8 +4284,6 @@
         8
       ]
     ],
-    "worth": 1,
-    "id": 2021,
     "add_desc": [
       [
         "BBs: HP",
@@ -4306,14 +4302,16 @@
         8
       ]
     ],
-    "group_id": 202,
-    "cost": 0,
+    "id": 2021,
+    "next": 2022,
+    "desc": "Your <color=#3dc6ff>BBs and BCs</color> gain 50 HP and 8 FP.",
     "icon": "zhanlie_one_1",
-    "next": 2022
+    "cost": 0,
+    "group_id": 202,
+    "name": "Rookie Officer - Battleships",
+    "worth": 1
   },
   "2022": {
-    "name": "Elite Officer - Battleships",
-    "desc": "Your <color=#3dc6ff>BBs and BCs</color> gain 70 HP and 11 FP.",
     "add": [
       [
         1,
@@ -4336,8 +4334,6 @@
         11
       ]
     ],
-    "worth": 2,
-    "id": 2022,
     "add_desc": [
       [
         "BBs: HP",
@@ -4356,14 +4352,16 @@
         11
       ]
     ],
-    "group_id": 202,
-    "cost": 0,
+    "id": 2022,
+    "next": 2023,
+    "desc": "Your <color=#3dc6ff>BBs and BCs</color> gain 70 HP and 11 FP.",
     "icon": "zhanlie_one_2",
-    "next": 2023
+    "cost": 0,
+    "group_id": 202,
+    "name": "Elite Officer - Battleships",
+    "worth": 2
   },
   "2023": {
-    "name": "Chief of Staff - Battleships",
-    "desc": "Your <color=#3dc6ff>BBs and BCs</color> gain 100 HP and 16 FP.",
     "add": [
       [
         1,
@@ -4386,8 +4384,6 @@
         16
       ]
     ],
-    "worth": 3,
-    "id": 2023,
     "add_desc": [
       [
         "BBs: HP",
@@ -4406,14 +4402,16 @@
         16
       ]
     ],
-    "group_id": 202,
-    "cost": 0,
+    "id": 2023,
+    "next": 0,
+    "desc": "Your <color=#3dc6ff>BBs and BCs</color> gain 100 HP and 16 FP.",
     "icon": "zhanlie_one_3",
-    "next": 0
+    "cost": 0,
+    "group_id": 202,
+    "name": "Chief of Staff - Battleships",
+    "worth": 3
   },
   "2031": {
-    "name": "Rookie Officer - Carriers",
-    "desc": "Your <color=#3dc6ff>CVs</color> gain 10 AVI and 3 RLD.",
     "add": [
       [
         1,
@@ -4434,8 +4432,6 @@
         3
       ]
     ],
-    "worth": 1,
-    "id": 2031,
     "add_desc": [
       [
         "CVs: AVI",
@@ -4446,14 +4442,16 @@
         3
       ]
     ],
-    "group_id": 203,
-    "cost": 0,
+    "id": 2031,
+    "next": 2032,
+    "desc": "Your <color=#3dc6ff>CVs</color> gain 10 AVI and 3 RLD.",
     "icon": "hangmu_one_1",
-    "next": 2032
+    "cost": 0,
+    "group_id": 203,
+    "name": "Rookie Officer - Carriers",
+    "worth": 1
   },
   "2032": {
-    "name": "Elite Officer - Carriers",
-    "desc": "Your <color=#3dc6ff>CVs</color> gain 14 AVI and 4 RLD.",
     "add": [
       [
         1,
@@ -4474,8 +4472,6 @@
         4
       ]
     ],
-    "worth": 2,
-    "id": 2032,
     "add_desc": [
       [
         "CVs: AVI",
@@ -4486,14 +4482,16 @@
         4
       ]
     ],
-    "group_id": 203,
-    "cost": 0,
+    "id": 2032,
+    "next": 2033,
+    "desc": "Your <color=#3dc6ff>CVs</color> gain 14 AVI and 4 RLD.",
     "icon": "hangmu_one_2",
-    "next": 2033
+    "cost": 0,
+    "group_id": 203,
+    "name": "Elite Officer - Carriers",
+    "worth": 2
   },
   "2033": {
-    "name": "Chief of Staff - Carriers",
-    "desc": "Your <color=#3dc6ff>CVs</color> gain 20 AVI and 6 RLD.",
     "add": [
       [
         1,
@@ -4514,8 +4512,6 @@
         6
       ]
     ],
-    "worth": 3,
-    "id": 2033,
     "add_desc": [
       [
         "CVs: AVI",
@@ -4526,14 +4522,16 @@
         6
       ]
     ],
-    "group_id": 203,
-    "cost": 0,
+    "id": 2033,
+    "next": 0,
+    "desc": "Your <color=#3dc6ff>CVs</color> gain 20 AVI and 6 RLD.",
     "icon": "hangmu_one_3",
-    "next": 0
+    "cost": 0,
+    "group_id": 203,
+    "name": "Chief of Staff - Carriers",
+    "worth": 3
   },
   "2041": {
-    "name": "Rookie Officer - Submarines",
-    "desc": "Your <color=#3dc6ff>SSs and SSVs</color> gain 10 TRP and 3 RLD.",
     "add": [
       [
         1,
@@ -4556,8 +4554,6 @@
         3
       ]
     ],
-    "worth": 1,
-    "id": 2041,
     "add_desc": [
       [
         "SSs & SSVs: TRP",
@@ -4568,14 +4564,16 @@
         3
       ]
     ],
-    "group_id": 204,
-    "cost": 0,
+    "id": 2041,
+    "next": 2042,
+    "desc": "Your <color=#3dc6ff>SSs and SSVs</color> gain 10 TRP and 3 RLD.",
     "icon": "qianting_one_1",
-    "next": 2042
+    "cost": 0,
+    "group_id": 204,
+    "name": "Rookie Officer - Submarines",
+    "worth": 1
   },
   "2042": {
-    "name": "Elite Officer - Submarines",
-    "desc": "Your <color=#3dc6ff>SSs and SSVs</color> gain 14 TRP and 4 RLD.",
     "add": [
       [
         1,
@@ -4598,8 +4596,6 @@
         4
       ]
     ],
-    "worth": 2,
-    "id": 2042,
     "add_desc": [
       [
         "SSs & SSVs: TRP",
@@ -4610,14 +4606,16 @@
         4
       ]
     ],
-    "group_id": 204,
-    "cost": 0,
+    "id": 2042,
+    "next": 2043,
+    "desc": "Your <color=#3dc6ff>SSs and SSVs</color> gain 14 TRP and 4 RLD.",
     "icon": "qianting_one_2",
-    "next": 2043
+    "cost": 0,
+    "group_id": 204,
+    "name": "Elite Officer - Submarines",
+    "worth": 2
   },
   "2043": {
-    "name": "Chief of Staff - Submarines",
-    "desc": "Your <color=#3dc6ff>SSs and SSVs</color> gain 20 TRP and 6 RLD.",
     "add": [
       [
         1,
@@ -4640,8 +4638,6 @@
         6
       ]
     ],
-    "worth": 3,
-    "id": 2043,
     "add_desc": [
       [
         "SSs & SSVs: TRP",
@@ -4652,14 +4648,16 @@
         6
       ]
     ],
-    "group_id": 204,
-    "cost": 0,
+    "id": 2043,
+    "next": 0,
+    "desc": "Your <color=#3dc6ff>SSs and SSVs</color> gain 20 TRP and 6 RLD.",
     "icon": "qianting_one_3",
-    "next": 0
+    "cost": 0,
+    "group_id": 204,
+    "name": "Chief of Staff - Submarines",
+    "worth": 3
   },
   "2111": {
-    "name": "Rookie Officer - Union",
-    "desc": "Your <color=#3dc6ff>Eagle Union ships</color> gain 8 AA, 8 AVI, and 3 RLD.",
     "add": [
       [
         1,
@@ -4689,8 +4687,6 @@
         3
       ]
     ],
-    "worth": 1,
-    "id": 2111,
     "add_desc": [
       [
         "E. Union: AA",
@@ -4705,14 +4701,16 @@
         3
       ]
     ],
-    "group_id": 211,
-    "cost": 0,
+    "id": 2111,
+    "next": 2112,
+    "desc": "Your <color=#3dc6ff>Eagle Union ships</color> gain 8 AA, 8 AVI, and 3 RLD.",
     "icon": "baiying_two_1",
-    "next": 2112
+    "cost": 0,
+    "group_id": 211,
+    "name": "Rookie Officer - Union",
+    "worth": 1
   },
   "2112": {
-    "name": "Elite Officer - Union",
-    "desc": "Your <color=#3dc6ff>Eagle Union ships</color> gain 11 AA, 11 AVI, and 4 RLD.",
     "add": [
       [
         1,
@@ -4742,8 +4740,6 @@
         4
       ]
     ],
-    "worth": 2,
-    "id": 2112,
     "add_desc": [
       [
         "E. Union: AA",
@@ -4758,14 +4754,16 @@
         4
       ]
     ],
-    "group_id": 211,
-    "cost": 0,
+    "id": 2112,
+    "next": 2113,
+    "desc": "Your <color=#3dc6ff>Eagle Union ships</color> gain 11 AA, 11 AVI, and 4 RLD.",
     "icon": "baiying_two_2",
-    "next": 2113
+    "cost": 0,
+    "group_id": 211,
+    "name": "Elite Officer - Union",
+    "worth": 2
   },
   "2113": {
-    "name": "Chief of Staff - Union",
-    "desc": "Your <color=#3dc6ff>Eagle Union ships</color> gain 16 AA, 16 AVI, and 6 RLD.",
     "add": [
       [
         1,
@@ -4795,8 +4793,6 @@
         6
       ]
     ],
-    "worth": 3,
-    "id": 2113,
     "add_desc": [
       [
         "E. Union: AA",
@@ -4811,14 +4807,16 @@
         6
       ]
     ],
-    "group_id": 211,
-    "cost": 0,
+    "id": 2113,
+    "next": 0,
+    "desc": "Your <color=#3dc6ff>Eagle Union ships</color> gain 16 AA, 16 AVI, and 6 RLD.",
     "icon": "baiying_two_3",
-    "next": 0
+    "cost": 0,
+    "group_id": 211,
+    "name": "Chief of Staff - Union",
+    "worth": 3
   },
   "2121": {
-    "name": "Rookie Officer - Royal",
-    "desc": "Your <color=#3dc6ff>Royal Navy ships</color> gain 7 FP, 8 AA, and 1 EVA.",
     "add": [
       [
         1,
@@ -4848,8 +4846,6 @@
         1
       ]
     ],
-    "worth": 1,
-    "id": 2121,
     "add_desc": [
       [
         "R. Navy: FP",
@@ -4864,14 +4860,16 @@
         1
       ]
     ],
-    "group_id": 212,
-    "cost": 0,
+    "id": 2121,
+    "next": 2122,
+    "desc": "Your <color=#3dc6ff>Royal Navy ships</color> gain 7 FP, 8 AA, and 1 EVA.",
     "icon": "huangjia_two_1",
-    "next": 2122
+    "cost": 0,
+    "group_id": 212,
+    "name": "Rookie Officer - Royal",
+    "worth": 1
   },
   "2122": {
-    "name": "Elite Officer - Royal",
-    "desc": "Your <color=#3dc6ff>Royal Navy ships</color> gain 10 FP, 11 AA, and 2 EVA.",
     "add": [
       [
         1,
@@ -4901,8 +4899,6 @@
         2
       ]
     ],
-    "worth": 2,
-    "id": 2122,
     "add_desc": [
       [
         "R. Navy: FP",
@@ -4917,14 +4913,16 @@
         2
       ]
     ],
-    "group_id": 212,
-    "cost": 0,
+    "id": 2122,
+    "next": 2123,
+    "desc": "Your <color=#3dc6ff>Royal Navy ships</color> gain 10 FP, 11 AA, and 2 EVA.",
     "icon": "huangjia_two_2",
-    "next": 2123
+    "cost": 0,
+    "group_id": 212,
+    "name": "Elite Officer - Royal",
+    "worth": 2
   },
   "2123": {
-    "name": "Chief of Staff - Royal",
-    "desc": "Your <color=#3dc6ff>Royal Navy ships</color> gain 14 FP, 16 AA, and 3 EVA.",
     "add": [
       [
         1,
@@ -4954,8 +4952,6 @@
         3
       ]
     ],
-    "worth": 3,
-    "id": 2123,
     "add_desc": [
       [
         "R. Navy: FP",
@@ -4970,14 +4966,16 @@
         3
       ]
     ],
-    "group_id": 212,
-    "cost": 0,
+    "id": 2123,
+    "next": 0,
+    "desc": "Your <color=#3dc6ff>Royal Navy ships</color> gain 14 FP, 16 AA, and 3 EVA.",
     "icon": "huangjia_two_3",
-    "next": 0
+    "cost": 0,
+    "group_id": 212,
+    "name": "Chief of Staff - Royal",
+    "worth": 3
   },
   "2131": {
-    "name": "Rookie Officer - Sakura",
-    "desc": "Your <color=#3dc6ff>Sakura Empire ships</color> gain 8 TRP, 6 AVI, and 1 EVA.",
     "add": [
       [
         1,
@@ -5007,8 +5005,6 @@
         1
       ]
     ],
-    "worth": 1,
-    "id": 2131,
     "add_desc": [
       [
         "S. Empire: TRP",
@@ -5023,14 +5019,16 @@
         1
       ]
     ],
-    "group_id": 213,
-    "cost": 0,
+    "id": 2131,
+    "next": 2132,
+    "desc": "Your <color=#3dc6ff>Sakura Empire ships</color> gain 8 TRP, 6 AVI, and 1 EVA.",
     "icon": "chongying_two_1",
-    "next": 2132
+    "cost": 0,
+    "group_id": 213,
+    "name": "Rookie Officer - Sakura",
+    "worth": 1
   },
   "2132": {
-    "name": "Elite Officer - Sakura",
-    "desc": "Your <color=#3dc6ff>Sakura Empire ships</color> gain 11 TRP, 8 AVI, and 2 EVA.",
     "add": [
       [
         1,
@@ -5060,8 +5058,6 @@
         2
       ]
     ],
-    "worth": 2,
-    "id": 2132,
     "add_desc": [
       [
         "S. Empire: TRP",
@@ -5076,14 +5072,16 @@
         2
       ]
     ],
-    "group_id": 213,
-    "cost": 0,
+    "id": 2132,
+    "next": 2133,
+    "desc": "Your <color=#3dc6ff>Sakura Empire ships</color> gain 11 TRP, 8 AVI, and 2 EVA.",
     "icon": "chongying_two_2",
-    "next": 2133
+    "cost": 0,
+    "group_id": 213,
+    "name": "Elite Officer - Sakura",
+    "worth": 2
   },
   "2133": {
-    "name": "Chief of Staff - Sakura",
-    "desc": "Your <color=#3dc6ff>Sakura Empire ships</color> gain 16 TRP, 12 AVI, and 3 EVA.",
     "add": [
       [
         1,
@@ -5113,8 +5111,6 @@
         3
       ]
     ],
-    "worth": 3,
-    "id": 2133,
     "add_desc": [
       [
         "S. Empire: TRP",
@@ -5129,14 +5125,16 @@
         3
       ]
     ],
-    "group_id": 213,
-    "cost": 0,
+    "id": 2133,
+    "next": 0,
+    "desc": "Your <color=#3dc6ff>Sakura Empire ships</color> gain 16 TRP, 12 AVI, and 3 EVA.",
     "icon": "chongying_two_3",
-    "next": 0
+    "cost": 0,
+    "group_id": 213,
+    "name": "Chief of Staff - Sakura",
+    "worth": 3
   },
   "2141": {
-    "name": "Rookie Officer - Iron Blood",
-    "desc": "Your <color=#3dc6ff>Iron Blood ships</color> gain 6 FP, 7 TRP, and 1 Accuracy.",
     "add": [
       [
         1,
@@ -5164,8 +5162,6 @@
         1
       ]
     ],
-    "worth": 1,
-    "id": 2141,
     "add_desc": [
       [
         "I. Blood: FP",
@@ -5180,14 +5176,16 @@
         1
       ]
     ],
-    "group_id": 214,
-    "cost": 0,
+    "id": 2141,
+    "next": 2142,
+    "desc": "Your <color=#3dc6ff>Iron Blood ships</color> gain 6 FP, 7 TRP, and 1 Accuracy.",
     "icon": "tiexue_two_1",
-    "next": 2142
+    "cost": 0,
+    "group_id": 214,
+    "name": "Rookie Officer - Iron Blood",
+    "worth": 1
   },
   "2142": {
-    "name": "Elite Officer - Iron Blood",
-    "desc": "Your <color=#3dc6ff>Iron Blood ships</color> gain 8 FP, 10 TRP, and 2 Accuracy.",
     "add": [
       [
         1,
@@ -5215,8 +5213,6 @@
         2
       ]
     ],
-    "worth": 2,
-    "id": 2142,
     "add_desc": [
       [
         "I. Blood: FP",
@@ -5231,14 +5227,16 @@
         2
       ]
     ],
-    "group_id": 214,
-    "cost": 0,
+    "id": 2142,
+    "next": 2143,
+    "desc": "Your <color=#3dc6ff>Iron Blood ships</color> gain 8 FP, 10 TRP, and 2 Accuracy.",
     "icon": "tiexue_two_2",
-    "next": 2143
+    "cost": 0,
+    "group_id": 214,
+    "name": "Elite Officer - Iron Blood",
+    "worth": 2
   },
   "2143": {
-    "name": "Chief of Staff - Iron Blood",
-    "desc": "Your <color=#3dc6ff>Iron Blood ships</color> gain 12 FP, 14 TRP, and 3 Accuracy.",
     "add": [
       [
         1,
@@ -5266,8 +5264,6 @@
         3
       ]
     ],
-    "worth": 3,
-    "id": 2143,
     "add_desc": [
       [
         "I. Blood: FP",
@@ -5282,14 +5278,16 @@
         3
       ]
     ],
-    "group_id": 214,
-    "cost": 0,
+    "id": 2143,
+    "next": 0,
+    "desc": "Your <color=#3dc6ff>Iron Blood ships</color> gain 12 FP, 14 TRP, and 3 Accuracy.",
     "icon": "tiexue_two_3",
-    "next": 0
+    "cost": 0,
+    "group_id": 214,
+    "name": "Chief of Staff - Iron Blood",
+    "worth": 3
   },
   "2151": {
-    "name": "Rookie Officer - Empery",
-    "desc": "Your <color=#3dc6ff>Dragon Empery ships</color> gain 7 FP, 8 AA, and 3 RLD.",
     "add": [
       [
         1,
@@ -5319,8 +5317,6 @@
         3
       ]
     ],
-    "worth": 1,
-    "id": 2151,
     "add_desc": [
       [
         "D. Empery: FP",
@@ -5335,14 +5331,16 @@
         3
       ]
     ],
-    "group_id": 215,
-    "cost": 0,
+    "id": 2151,
+    "next": 2152,
+    "desc": "Your <color=#3dc6ff>Dragon Empery ships</color> gain 7 FP, 8 AA, and 3 RLD.",
     "icon": "",
-    "next": 2152
+    "cost": 0,
+    "group_id": 215,
+    "name": "Rookie Officer - Empery",
+    "worth": 1
   },
   "2152": {
-    "name": "Elite Officer - Empery",
-    "desc": "Your <color=#3dc6ff>Dragon Empery ships</color> gain 10 FP, 11 AA, and 4 RLD.",
     "add": [
       [
         1,
@@ -5372,8 +5370,6 @@
         4
       ]
     ],
-    "worth": 2,
-    "id": 2152,
     "add_desc": [
       [
         "D. Empery: FP",
@@ -5388,14 +5384,16 @@
         4
       ]
     ],
-    "group_id": 215,
-    "cost": 0,
+    "id": 2152,
+    "next": 2153,
+    "desc": "Your <color=#3dc6ff>Dragon Empery ships</color> gain 10 FP, 11 AA, and 4 RLD.",
     "icon": "",
-    "next": 2153
+    "cost": 0,
+    "group_id": 215,
+    "name": "Elite Officer - Empery",
+    "worth": 2
   },
   "2153": {
-    "name": "Chief of Staff - Empery",
-    "desc": "Your <color=#3dc6ff>Dragon Empery ships</color> gain 14 FP, 16 AA, and 6 RLD.",
     "add": [
       [
         1,
@@ -5425,8 +5423,6 @@
         6
       ]
     ],
-    "worth": 3,
-    "id": 2153,
     "add_desc": [
       [
         "D. Empery: FP",
@@ -5441,14 +5437,16 @@
         6
       ]
     ],
-    "group_id": 215,
-    "cost": 0,
+    "id": 2153,
+    "next": 0,
+    "desc": "Your <color=#3dc6ff>Dragon Empery ships</color> gain 14 FP, 16 AA, and 6 RLD.",
     "icon": "",
-    "next": 0
+    "cost": 0,
+    "group_id": 215,
+    "name": "Chief of Staff - Empery",
+    "worth": 3
   },
   "2171": {
-    "name": "Rookie Officer - Parliament",
-    "desc": "Your <color=#3dc6ff>Northern Parliament ships</color> gain 8 FP, 4 RLD, and 1 Accuracy.",
     "add": [
       [
         1,
@@ -5478,8 +5476,6 @@
         1
       ]
     ],
-    "worth": 1,
-    "id": 2171,
     "add_desc": [
       [
         "N. Parliament: FP",
@@ -5494,14 +5490,16 @@
         1
       ]
     ],
-    "group_id": 217,
-    "cost": 0,
+    "id": 2171,
+    "next": 2172,
+    "desc": "Your <color=#3dc6ff>Northern Parliament ships</color> gain 8 FP, 4 RLD, and 1 Accuracy.",
     "icon": "",
-    "next": 2172
+    "cost": 0,
+    "group_id": 217,
+    "name": "Rookie Officer - Parliament",
+    "worth": 1
   },
   "2172": {
-    "name": "Elite Officer - Parliament",
-    "desc": "Your <color=#3dc6ff>Northern Parliament ships</color> gain 11 FP, 5 RLD, and 2 Accuracy.",
     "add": [
       [
         1,
@@ -5531,8 +5529,6 @@
         2
       ]
     ],
-    "worth": 2,
-    "id": 2172,
     "add_desc": [
       [
         "N. Parliament: FP",
@@ -5547,14 +5543,16 @@
         2
       ]
     ],
-    "group_id": 217,
-    "cost": 0,
+    "id": 2172,
+    "next": 2173,
+    "desc": "Your <color=#3dc6ff>Northern Parliament ships</color> gain 11 FP, 5 RLD, and 2 Accuracy.",
     "icon": "",
-    "next": 2173
+    "cost": 0,
+    "group_id": 217,
+    "name": "Elite Officer - Parliament",
+    "worth": 2
   },
   "2173": {
-    "name": "Chief of Staff - Parliament",
-    "desc": "Your <color=#3dc6ff>Northern Parliament ships</color> gain 16 FP, 8 RLD, and 3 Accuracy.",
     "add": [
       [
         1,
@@ -5584,8 +5582,6 @@
         3
       ]
     ],
-    "worth": 3,
-    "id": 2173,
     "add_desc": [
       [
         "N. Parliament: FP",
@@ -5600,14 +5596,16 @@
         3
       ]
     ],
-    "group_id": 217,
-    "cost": 0,
+    "id": 2173,
+    "next": 0,
+    "desc": "Your <color=#3dc6ff>Northern Parliament ships</color> gain 16 FP, 8 RLD, and 3 Accuracy.",
     "icon": "",
-    "next": 0
+    "cost": 0,
+    "group_id": 217,
+    "name": "Chief of Staff - Parliament",
+    "worth": 3
   },
   "2181": {
-    "name": "Rookie Officer - Iris",
-    "desc": "Your <color=#3dc6ff>Iris Libre ships</color> gain 8 FP, 3 RLD, and 2 EVA.",
     "add": [
       [
         1,
@@ -5637,8 +5635,6 @@
         2
       ]
     ],
-    "worth": 1,
-    "id": 2181,
     "add_desc": [
       [
         "I. Libre: FP",
@@ -5653,14 +5649,16 @@
         2
       ]
     ],
-    "group_id": 218,
-    "cost": 0,
+    "id": 2181,
+    "next": 2182,
+    "desc": "Your <color=#3dc6ff>Iris Libre ships</color> gain 8 FP, 3 RLD, and 2 EVA.",
     "icon": "",
-    "next": 2182
+    "cost": 0,
+    "group_id": 218,
+    "name": "Rookie Officer - Iris",
+    "worth": 1
   },
   "2182": {
-    "name": "Elite Officer - Iris",
-    "desc": "Your <color=#3dc6ff>Iris Libre ships</color> gain 11 FP, 4 RLD, and 3 EVA.",
     "add": [
       [
         1,
@@ -5690,8 +5688,6 @@
         3
       ]
     ],
-    "worth": 2,
-    "id": 2182,
     "add_desc": [
       [
         "I. Libre: FP",
@@ -5706,14 +5702,16 @@
         3
       ]
     ],
-    "group_id": 218,
-    "cost": 0,
+    "id": 2182,
+    "next": 2183,
+    "desc": "Your <color=#3dc6ff>Iris Libre ships</color> gain 11 FP, 4 RLD, and 3 EVA.",
     "icon": "",
-    "next": 2183
+    "cost": 0,
+    "group_id": 218,
+    "name": "Elite Officer - Iris",
+    "worth": 2
   },
   "2183": {
-    "name": "Chief of Staff - Iris",
-    "desc": "Your <color=#3dc6ff>Iris Libre ships</color> gain 16 FP, 6 RLD, and 5 EVA.",
     "add": [
       [
         1,
@@ -5743,8 +5741,6 @@
         5
       ]
     ],
-    "worth": 3,
-    "id": 2183,
     "add_desc": [
       [
         "I. Libre: FP",
@@ -5759,14 +5755,16 @@
         5
       ]
     ],
-    "group_id": 218,
-    "cost": 0,
+    "id": 2183,
+    "next": 0,
+    "desc": "Your <color=#3dc6ff>Iris Libre ships</color> gain 16 FP, 6 RLD, and 5 EVA.",
     "icon": "",
-    "next": 0
+    "cost": 0,
+    "group_id": 218,
+    "name": "Chief of Staff - Iris",
+    "worth": 3
   },
   "2191": {
-    "name": "Rookie Officer - Vichya",
-    "desc": "Your <color=#3dc6ff>Vichiya Dominion ships</color> gain 8 FP, 3 RLD, and 2 Accuracy.",
     "add": [
       [
         1,
@@ -5796,8 +5794,6 @@
         2
       ]
     ],
-    "worth": 1,
-    "id": 2191,
     "add_desc": [
       [
         "V. Dominion: FP",
@@ -5812,14 +5808,16 @@
         2
       ]
     ],
-    "group_id": 219,
-    "cost": 0,
+    "id": 2191,
+    "next": 2192,
+    "desc": "Your <color=#3dc6ff>Vichiya Dominion ships</color> gain 8 FP, 3 RLD, and 2 Accuracy.",
     "icon": "",
-    "next": 2192
+    "cost": 0,
+    "group_id": 219,
+    "name": "Rookie Officer - Vichya",
+    "worth": 1
   },
   "2192": {
-    "name": "Elite Officer - Vichya",
-    "desc": "Your <color=#3dc6ff>Vichiya Dominion ships</color> gain 11 FP, 4 RLD, and 3 Accuracy.",
     "add": [
       [
         1,
@@ -5849,8 +5847,6 @@
         3
       ]
     ],
-    "worth": 2,
-    "id": 2192,
     "add_desc": [
       [
         "V. Dominion: FP",
@@ -5865,14 +5861,16 @@
         3
       ]
     ],
-    "group_id": 219,
-    "cost": 0,
+    "id": 2192,
+    "next": 2193,
+    "desc": "Your <color=#3dc6ff>Vichiya Dominion ships</color> gain 11 FP, 4 RLD, and 3 Accuracy.",
     "icon": "",
-    "next": 2193
+    "cost": 0,
+    "group_id": 219,
+    "name": "Elite Officer - Vichya",
+    "worth": 2
   },
   "2193": {
-    "name": "Chief of Staff - Vichya",
-    "desc": "Your <color=#3dc6ff>Vichiya Dominion ships</color> gain 16 FP, 6 RLD, and 5 Accuracy.",
     "add": [
       [
         1,
@@ -5902,8 +5900,6 @@
         5
       ]
     ],
-    "worth": 3,
-    "id": 2193,
     "add_desc": [
       [
         "V. Dominion: FP",
@@ -5918,14 +5914,16 @@
         5
       ]
     ],
-    "group_id": 219,
-    "cost": 0,
+    "id": 2193,
+    "next": 0,
+    "desc": "Your <color=#3dc6ff>Vichiya Dominion ships</color> gain 16 FP, 6 RLD, and 5 Accuracy.",
     "icon": "",
-    "next": 0
+    "cost": 0,
+    "group_id": 219,
+    "name": "Chief of Staff - Vichya",
+    "worth": 3
   },
   "5011": {
-    "name": "Tireless Warrior",
-    "desc": "Your <color=#3dc6ff>CLs, CAs, and CBs</color> gain 10 FP and 12 RLD.",
     "add": [
       [
         1,
@@ -5950,8 +5948,6 @@
         12
       ]
     ],
-    "worth": 1,
-    "id": 5011,
     "add_desc": [
       [
         "CLs: FP",
@@ -5978,14 +5974,16 @@
         12
       ]
     ],
-    "group_id": 501,
-    "cost": 0,
+    "id": 5011,
+    "next": 0,
+    "desc": "Your <color=#3dc6ff>CLs, CAs, and CBs</color> gain 10 FP and 12 RLD.",
     "icon": "jiandibizhan",
-    "next": 0
+    "cost": 0,
+    "group_id": 501,
+    "name": "Tireless Warrior",
+    "worth": 1
   },
   "5021": {
-    "name": "Soulful Warrior",
-    "desc": "Your <color=#3dc6ff>BBs and BCs</color> gain 15 FP and 3.0% Main Gun Crit Rate.",
     "add": [
       [
         1,
@@ -6005,8 +6003,6 @@
         0
       ]
     ],
-    "worth": 1,
-    "id": 5021,
     "add_desc": [
       [
         "BBs: FP",
@@ -6027,14 +6023,16 @@
         "%"
       ]
     ],
-    "group_id": 502,
-    "cost": 0,
+    "id": 5021,
+    "next": 0,
+    "desc": "Your <color=#3dc6ff>BBs and BCs</color> gain 15 FP and 3.0% Main Gun Crit Rate.",
     "icon": "yifaruhun",
-    "next": 0
+    "cost": 0,
+    "group_id": 502,
+    "name": "Soulful Warrior",
+    "worth": 1
   },
   "5031": {
-    "name": "Heart of the Torpedo",
-    "desc": "Your <color=#3dc6ff>DDs and CLs</color> gain 15 TRP and 3.0% Torpedo Crit Rate.",
     "add": [
       [
         1,
@@ -6056,8 +6054,6 @@
         0
       ]
     ],
-    "worth": 1,
-    "id": 5031,
     "add_desc": [
       [
         "DDs: TRP",
@@ -6078,14 +6074,16 @@
         "%"
       ]
     ],
-    "group_id": 503,
-    "cost": 0,
+    "id": 5031,
+    "next": 0,
+    "desc": "Your <color=#3dc6ff>DDs and CLs</color> gain 15 TRP and 3.0% Torpedo Crit Rate.",
     "icon": "shuileihun",
-    "next": 0
+    "cost": 0,
+    "group_id": 503,
+    "name": "Heart of the Torpedo",
+    "worth": 1
   },
   "5041": {
-    "name": "Ace Pilot",
-    "desc": "Your <color=#3dc6ff>CVs</color> gain 15 AVI and 8 RLD.",
     "add": [
       [
         1,
@@ -6106,8 +6104,6 @@
         8
       ]
     ],
-    "worth": 1,
-    "id": 5041,
     "add_desc": [
       [
         "CVs: AVI",
@@ -6118,14 +6114,16 @@
         8
       ]
     ],
-    "group_id": 504,
-    "cost": 0,
+    "id": 5041,
+    "next": 0,
+    "desc": "Your <color=#3dc6ff>CVs</color> gain 15 AVI and 8 RLD.",
     "icon": "wangpaijishi",
-    "next": 0
+    "cost": 0,
+    "group_id": 504,
+    "name": "Ace Pilot",
+    "worth": 1
   },
   "5051": {
-    "name": "Alpha Wolf",
-    "desc": "Your <color=#3dc6ff>SSs and SSVs</color> gain 15 TRP and 8 RLD.",
     "add": [
       [
         1,
@@ -6148,8 +6146,6 @@
         8
       ]
     ],
-    "worth": 1,
-    "id": 5051,
     "add_desc": [
       [
         "SSs & SSVs: TRP",
@@ -6160,14 +6156,16 @@
         8
       ]
     ],
-    "group_id": 505,
-    "cost": 0,
+    "id": 5051,
+    "next": 0,
+    "desc": "Your <color=#3dc6ff>SSs and SSVs</color> gain 15 TRP and 8 RLD.",
     "icon": "langqunzhishou",
-    "next": 0
+    "cost": 0,
+    "group_id": 505,
+    "name": "Alpha Wolf",
+    "worth": 1
   },
   "5061": {
-    "name": "Rising Star",
-    "desc": "This Meowfficer gains 10.0% more EXP from battles.",
     "add": [
       [
         2,
@@ -6177,17 +6175,17 @@
         1000
       ]
     ],
-    "worth": 1,
-    "id": 5061,
     "add_desc": [],
-    "group_id": 506,
-    "cost": 0,
+    "id": 5061,
+    "next": 0,
+    "desc": "This Meowfficer gains 10.0% more EXP from battles.",
     "icon": "special_exp",
-    "next": 0
+    "cost": 0,
+    "group_id": 506,
+    "name": "Rising Star",
+    "worth": 1
   },
   "5071": {
-    "name": "Best Friend",
-    "desc": "This Meowfficer gives 10.0% more EXP when used as Enhancement Material.",
     "add": [
       [
         2,
@@ -6197,17 +6195,17 @@
         1000
       ]
     ],
-    "worth": 1,
-    "id": 5071,
     "add_desc": [],
-    "group_id": 507,
-    "cost": 0,
+    "id": 5071,
+    "next": 0,
+    "desc": "This Meowfficer gives 10.0% more EXP when used as Enhancement Material.",
     "icon": "special_exp",
-    "next": 0
+    "cost": 0,
+    "group_id": 507,
+    "name": "Best Friend",
+    "worth": 1
   },
   "5081": {
-    "name": "Wind's Alacrity",
-    "desc": "Your whole fleet gains 3 Speed.",
     "add": [
       [
         1,
@@ -6217,22 +6215,22 @@
         3
       ]
     ],
-    "worth": 1,
-    "id": 5081,
     "add_desc": [
       [
         "Speed",
         3
       ]
     ],
-    "group_id": 508,
-    "cost": 0,
+    "id": 5081,
+    "next": 0,
+    "desc": "Your whole fleet gains 3 Speed.",
     "icon": "special_one",
-    "next": 0
+    "cost": 0,
+    "group_id": 508,
+    "name": "Wind's Alacrity",
+    "worth": 1
   },
   "5091": {
-    "name": "Forest's Serenity",
-    "desc": "Your whole fleet gains 15 AA and ASW as well as 3 Accuracy and EVA.",
     "add": [
       [
         1,
@@ -6263,8 +6261,6 @@
         3
       ]
     ],
-    "worth": 1,
-    "id": 5091,
     "add_desc": [
       [
         "AA",
@@ -6283,14 +6279,16 @@
         3
       ]
     ],
-    "group_id": 509,
-    "cost": 0,
+    "id": 5091,
+    "next": 0,
+    "desc": "Your whole fleet gains 15 AA and ASW as well as 3 Accuracy and EVA.",
     "icon": "special_one",
-    "next": 0
+    "cost": 0,
+    "group_id": 509,
+    "name": "Forest's Serenity",
+    "worth": 1
   },
   "5101": {
-    "name": "Flame's Aggression",
-    "desc": "Your whole fleet deals 3.0% more DMG.",
     "add": [
       [
         3,
@@ -6300,8 +6298,6 @@
         0
       ]
     ],
-    "worth": 1,
-    "id": 5101,
     "add_desc": [
       [
         "DMG dealt",
@@ -6309,14 +6305,16 @@
         "%"
       ]
     ],
-    "group_id": 510,
-    "cost": 0,
+    "id": 5101,
+    "next": 0,
+    "desc": "Your whole fleet deals 3.0% more DMG.",
     "icon": "special_one",
-    "next": 0
+    "cost": 0,
+    "group_id": 510,
+    "name": "Flame's Aggression",
+    "worth": 1
   },
   "5111": {
-    "name": "Mountain's Tenacity",
-    "desc": "Your whole fleet takes 3.0% less DMG.",
     "add": [
       [
         3,
@@ -6326,8 +6324,6 @@
         0
       ]
     ],
-    "worth": 1,
-    "id": 5111,
     "add_desc": [
       [
         "DMG taken",
@@ -6335,14 +6331,16 @@
         "%"
       ]
     ],
-    "group_id": 511,
-    "cost": 0,
+    "id": 5111,
+    "next": 0,
+    "desc": "Your whole fleet takes 3.0% less DMG.",
     "icon": "special_one",
-    "next": 0
+    "cost": 0,
+    "group_id": 511,
+    "name": "Mountain's Tenacity",
+    "worth": 1
   },
   "5121": {
-    "name": "Miracle",
-    "desc": "Your whole fleet gains 5 LCK.",
     "add": [
       [
         1,
@@ -6352,22 +6350,22 @@
         5
       ]
     ],
-    "worth": 1,
-    "id": 5121,
     "add_desc": [
       [
         "LCK",
         5
       ]
     ],
-    "group_id": 512,
-    "cost": 0,
+    "id": 5121,
+    "next": 0,
+    "desc": "Your whole fleet gains 5 LCK.",
     "icon": "special_one",
-    "next": 0
+    "cost": 0,
+    "group_id": 512,
+    "name": "Miracle",
+    "worth": 1
   },
   "5131": {
-    "name": "Destiny",
-    "desc": "Your whole fleet gains 10 FP, TRP, and AVI, but loses 3 LCK.",
     "add": [
       [
         1,
@@ -6398,8 +6396,6 @@
         10
       ]
     ],
-    "worth": 1,
-    "id": 5131,
     "add_desc": [
       [
         "FP",
@@ -6418,14 +6414,16 @@
         -3
       ]
     ],
-    "group_id": 513,
-    "cost": 0,
+    "id": 5131,
+    "next": 0,
+    "desc": "Your whole fleet gains 10 FP, TRP, and AVI, but loses 3 LCK.",
     "icon": "special_one",
-    "next": 0
+    "cost": 0,
+    "group_id": 513,
+    "name": "Destiny",
+    "worth": 1
   },
   "5141": {
-    "name": "Combat Ready",
-    "desc": "Your <color=#3dc6ff>BBs, BCs, and IXMs</color> gain 25 FP.",
     "add": [
       [
         1,
@@ -6439,8 +6437,6 @@
         25
       ]
     ],
-    "worth": 1,
-    "id": 5141,
     "add_desc": [
       [
         "BBs: FP",
@@ -6455,14 +6451,16 @@
         25
       ]
     ],
-    "group_id": 514,
-    "cost": 0,
+    "id": 5141,
+    "next": 0,
+    "desc": "Your <color=#3dc6ff>BBs, BCs, and IXMs</color> gain 25 FP.",
     "icon": "special_one",
-    "next": 0
+    "cost": 0,
+    "group_id": 514,
+    "name": "Combat Ready",
+    "worth": 1
   },
   "5151": {
-    "name": "Hoist Sails!",
-    "desc": "Your <color=#3dc6ff>CLs, CAs, CBs, and IXVs</color> gain 10 FP and 5 EVA.",
     "add": [
       [
         1,
@@ -6489,8 +6487,6 @@
         5
       ]
     ],
-    "worth": 1,
-    "id": 5151,
     "add_desc": [
       [
         "CLs: FP",
@@ -6525,14 +6521,16 @@
         5
       ]
     ],
-    "group_id": 515,
-    "cost": 0,
+    "id": 5151,
+    "next": 0,
+    "desc": "Your <color=#3dc6ff>CLs, CAs, CBs, and IXVs</color> gain 10 FP and 5 EVA.",
     "icon": "special_one",
-    "next": 0
+    "cost": 0,
+    "group_id": 515,
+    "name": "Hoist Sails!",
+    "worth": 1
   },
   "5161": {
-    "name": "Ready for Battle",
-    "desc": "Your <color=#3dc6ff>BBs, BCs, and IXMs</color> gain 20 FP and your <color=#3dc6ff>CVs</color> gain 20 AVI.",
     "add": [
       [
         1,
@@ -6555,8 +6553,6 @@
         20
       ]
     ],
-    "worth": 1,
-    "id": 5161,
     "add_desc": [
       [
         "BBs: FP",
@@ -6575,14 +6571,16 @@
         20
       ]
     ],
-    "group_id": 516,
-    "cost": 0,
+    "id": 5161,
+    "next": 0,
+    "desc": "Your <color=#3dc6ff>BBs, BCs, and IXMs</color> gain 20 FP and your <color=#3dc6ff>CVs</color> gain 20 AVI.",
     "icon": "special_one",
-    "next": 0
+    "cost": 0,
+    "group_id": 516,
+    "name": "Ready for Battle",
+    "worth": 1
   },
   "5171": {
-    "name": "A Bold Challenge",
-    "desc": "Your <color=#3dc6ff>CVs</color> gain 10 AVI and RLD and your <color=#3dc6ff>IXs</color> gain 15 FP.",
     "add": [
       [
         1,
@@ -6614,8 +6612,6 @@
         15
       ]
     ],
-    "worth": 1,
-    "id": 5171,
     "add_desc": [
       [
         "CVs: AVI",
@@ -6630,14 +6626,16 @@
         15
       ]
     ],
-    "group_id": 517,
-    "cost": 0,
+    "id": 5171,
+    "next": 0,
+    "desc": "Your <color=#3dc6ff>CVs</color> gain 10 AVI and RLD and your <color=#3dc6ff>IXs</color> gain 15 FP.",
     "icon": "special_one",
-    "next": 0
+    "cost": 0,
+    "group_id": 517,
+    "name": "A Bold Challenge",
+    "worth": 1
   },
   "5181": {
-    "name": "Hoist Sails Again",
-    "desc": "Your <color=#3dc6ff>CLs, CAs, and IXVs</color> gain 10 FP and 10 RLD.",
     "add": [
       [
         1,
@@ -6662,8 +6660,6 @@
         10
       ]
     ],
-    "worth": 1,
-    "id": 5181,
     "add_desc": [
       [
         "CLs: FP",
@@ -6690,14 +6686,16 @@
         10
       ]
     ],
-    "group_id": 518,
-    "cost": 0,
+    "id": 5181,
+    "next": 0,
+    "desc": "Your <color=#3dc6ff>CLs, CAs, and IXVs</color> gain 10 FP and 10 RLD.",
     "icon": "special_one",
-    "next": 0
+    "cost": 0,
+    "group_id": 518,
+    "name": "Hoist Sails Again",
+    "worth": 1
   },
   "5191": {
-    "name": "Banner of the Brave",
-    "desc": "Your whole fleet gains 8 FP, TRP, and AVI.",
     "add": [
       [
         1,
@@ -6721,8 +6719,6 @@
         8
       ]
     ],
-    "worth": 1,
-    "id": 5191,
     "add_desc": [
       [
         "FP",
@@ -6737,14 +6733,16 @@
         8
       ]
     ],
-    "group_id": 519,
-    "cost": 0,
+    "id": 5191,
+    "next": 0,
+    "desc": "Your whole fleet gains 8 FP, TRP, and AVI.",
     "icon": "special_one",
-    "next": 0
+    "cost": 0,
+    "group_id": 519,
+    "name": "Banner of the Brave",
+    "worth": 1
   },
   "5201": {
-    "name": "Hardened Formation",
-    "desc": "Your <color=#3dc6ff>BC, BB, and IXV</color> gain 15 FP, and take 1.5% less DMG.",
     "add": [
       [
         1,
@@ -6765,8 +6763,6 @@
         0
       ]
     ],
-    "worth": 1,
-    "id": 5201,
     "add_desc": [
       [
         "<BC>FP",
@@ -6796,9 +6792,13 @@
         "%"
       ]
     ],
-    "group_id": 520,
-    "cost": 0,
+    "id": 5201,
+    "next": 0,
+    "desc": "Your <color=#3dc6ff>BC, BB, and IXV</color> gain 15 FP, and take 1.5% less DMG.",
     "icon": "special_one",
-    "next": 0
+    "cost": 0,
+    "group_id": 520,
+    "name": "Hardened Formation",
+    "worth": 1
   }
 }
