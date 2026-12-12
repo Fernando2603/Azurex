@@ -45,6 +45,8 @@ ASSET_EXCEPTION = {
   "painting/970211_tex",
   "painting/970506_tex",
   "painting/970710_tex",
+  # 2026-12-12
+  "painting/970115_tex",
 }
 
 IGNORE_DEPENDENCIES = {
