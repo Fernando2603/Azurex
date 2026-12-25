@@ -1,3215 +1,3215 @@
 {
   "1": {
-    "id": 1,
-    "nation": 0,
     "name": "Minekaze",
+    "id": 1,
+    "type": 1,
     "code": "Minekaze",
-    "type": 1
+    "nation": 0
   },
   "2": {
-    "id": 2,
-    "nation": 0,
     "name": "Fubuki",
+    "id": 2,
+    "type": 1,
     "code": "Fubuki",
-    "type": 1
+    "nation": 0
   },
   "3": {
-    "id": 3,
-    "nation": 0,
     "name": "Shirayuki",
+    "id": 3,
+    "type": 1,
     "code": "Shirayuki",
-    "type": 1
+    "nation": 0
   },
   "4": {
-    "id": 4,
-    "nation": 0,
     "name": "Hatsuyuki",
+    "id": 4,
+    "type": 1,
     "code": "Hatsuyuki",
-    "type": 1
+    "nation": 0
   },
   "5": {
-    "id": 5,
-    "nation": 0,
     "name": "Miyuki",
+    "id": 5,
+    "type": 1,
     "code": "Miyuki",
-    "type": 1
+    "nation": 0
   },
   "6": {
-    "id": 6,
-    "nation": 0,
     "name": "Ayanami",
+    "id": 6,
+    "type": 1,
     "code": "Ayanami",
-    "type": 1
+    "nation": 0
   },
   "7": {
-    "id": 7,
-    "nation": 0,
     "name": "Shikinami",
+    "id": 7,
+    "type": 1,
     "code": "Shikinami",
-    "type": 1
+    "nation": 0
   },
   "8": {
-    "id": 8,
-    "nation": 0,
     "name": "Akebono",
+    "id": 8,
+    "type": 1,
     "code": "Akebono",
-    "type": 1
+    "nation": 0
   },
   "9": {
-    "id": 9,
-    "nation": 0,
     "name": "Sazanami",
+    "id": 9,
+    "type": 1,
     "code": "Sazanami",
-    "type": 1
+    "nation": 0
   },
   "10": {
-    "id": 10,
-    "nation": 0,
     "name": "Ushio",
+    "id": 10,
+    "type": 1,
     "code": "Ushio",
-    "type": 1
+    "nation": 0
   },
   "11": {
-    "id": 11,
-    "nation": 0,
     "name": "Akatsuki",
+    "id": 11,
+    "type": 1,
     "code": "Akatsuki",
-    "type": 1
+    "nation": 0
   },
   "12": {
-    "id": 12,
-    "nation": 0,
     "name": "Hibiki",
+    "id": 12,
+    "type": 1,
     "code": "Hibiki",
-    "type": 1
+    "nation": 0
   },
   "13": {
-    "id": 13,
-    "nation": 0,
     "name": "Ikazuchi",
+    "id": 13,
+    "type": 1,
     "code": "Ikazuchi",
-    "type": 1
+    "nation": 0
   },
   "14": {
-    "id": 14,
-    "nation": 0,
     "name": "Inazuma",
+    "id": 14,
+    "type": 1,
     "code": "Inazuma",
-    "type": 1
+    "nation": 0
   },
   "15": {
-    "id": 15,
-    "nation": 0,
     "name": "Shiratsuyu",
+    "id": 15,
+    "type": 1,
     "code": "Shiratsuyu",
-    "type": 1
+    "nation": 0
   },
   "16": {
-    "id": 16,
-    "nation": 0,
     "name": "Yuudachi",
+    "id": 16,
+    "type": 1,
     "code": "Yuudachi",
-    "type": 1
+    "nation": 0
   },
   "17": {
-    "id": 17,
-    "nation": 0,
     "name": "Shigure",
+    "id": 17,
+    "type": 1,
     "code": "Shigure",
-    "type": 1
+    "nation": 0
   },
   "18": {
-    "id": 18,
-    "nation": 0,
     "name": "Shimakaze",
+    "id": 18,
+    "type": 1,
     "code": "Shimakaze",
-    "type": 1
+    "nation": 0
   },
   "19": {
-    "id": 19,
-    "nation": 0,
     "name": "Kagerou",
+    "id": 19,
+    "type": 1,
     "code": "Kagerou",
-    "type": 1
+    "nation": 0
   },
   "20": {
-    "id": 20,
-    "nation": 0,
     "name": "Shiranui",
+    "id": 20,
+    "type": 1,
     "code": "Shiranui",
-    "type": 1
+    "nation": 0
   },
   "21": {
-    "id": 21,
-    "nation": 0,
     "name": "Kuroshio",
+    "id": 21,
+    "type": 1,
     "code": "Kuroshio",
-    "type": 1
+    "nation": 0
   },
   "22": {
-    "id": 22,
-    "nation": 0,
     "name": "Yukikaze",
+    "id": 22,
+    "type": 1,
     "code": "Yukikaze",
-    "type": 1
+    "nation": 0
   },
   "23": {
-    "id": 23,
-    "nation": 0,
     "name": "Amatsukaze",
+    "id": 23,
+    "type": 1,
     "code": "Amatsukaze",
-    "type": 1
+    "nation": 0
   },
   "24": {
-    "id": 24,
-    "nation": 0,
     "name": "Nowaki",
+    "id": 24,
+    "type": 1,
     "code": "Nowaki",
-    "type": 1
+    "nation": 0
   },
   "25": {
-    "id": 25,
-    "nation": 0,
     "name": "Arashi",
+    "id": 25,
+    "type": 1,
     "code": "Arashi",
-    "type": 1
+    "nation": 0
   },
   "26": {
-    "id": 26,
-    "nation": 0,
     "name": "Akizuki",
+    "id": 26,
+    "type": 1,
     "code": "Akizuki",
-    "type": 1
+    "nation": 0
   },
   "27": {
-    "id": 27,
-    "nation": 0,
     "name": "Suzutsuki",
+    "id": 27,
+    "type": 1,
     "code": "Suzutsuki",
-    "type": 1
+    "nation": 0
   },
   "28": {
-    "id": 28,
-    "nation": 0,
     "name": "Yoizuki",
+    "id": 28,
+    "type": 1,
     "code": "Yoizuki",
-    "type": 1
+    "nation": 0
   },
   "29": {
-    "id": 29,
-    "nation": 0,
     "name": "Hanazuki",
+    "id": 29,
+    "type": 1,
     "code": "Hanazuki",
-    "type": 1
+    "nation": 0
   },
   "30": {
-    "id": 30,
-    "nation": 0,
     "name": "Hatsuharu",
+    "id": 30,
+    "type": 1,
     "code": "Hatsuharu",
-    "type": 1
+    "nation": 0
   },
   "31": {
-    "id": 31,
-    "nation": 0,
     "name": "Ariake",
+    "id": 31,
+    "type": 1,
     "code": "Ariake",
-    "type": 1
+    "nation": 0
   },
   "32": {
-    "id": 32,
-    "nation": 0,
     "name": "Yuugure",
+    "id": 32,
+    "type": 1,
     "code": "Yuugure",
-    "type": 1
+    "nation": 0
   },
   "33": {
-    "id": 33,
-    "nation": 0,
     "name": "Mutsuki",
+    "id": 33,
+    "type": 1,
     "code": "Mutsuki",
-    "type": 1
+    "nation": 0
   },
   "34": {
-    "id": 34,
-    "nation": 0,
     "name": "Kisaragi",
+    "id": 34,
+    "type": 1,
     "code": "Kisaragi",
-    "type": 1
+    "nation": 0
   },
   "35": {
-    "id": 35,
-    "nation": 0,
     "name": "Yuugumo",
+    "id": 35,
+    "type": 1,
     "code": "Yuugumo",
-    "type": 1
+    "nation": 0
   },
   "36": {
-    "id": 36,
-    "nation": 0,
     "name": "Makinami",
+    "id": 36,
+    "type": 1,
     "code": "Makinami",
-    "type": 1
+    "nation": 0
   },
   "37": {
-    "id": 37,
-    "nation": 0,
     "name": "Yuubari",
+    "id": 37,
+    "type": 1,
     "code": "Yuubari",
-    "type": 1
+    "nation": 0
   },
   "38": {
-    "id": 38,
-    "nation": 0,
     "name": "Sendai",
+    "id": 38,
+    "type": 1,
     "code": "Sendai",
-    "type": 1
+    "nation": 0
   },
   "39": {
-    "id": 39,
-    "nation": 0,
     "name": "Jintsuu",
+    "id": 39,
+    "type": 1,
     "code": "Jintsuu",
-    "type": 1
+    "nation": 0
   },
   "40": {
-    "id": 40,
-    "nation": 0,
     "name": "Naka",
+    "id": 40,
+    "type": 1,
     "code": "Naka",
-    "type": 1
+    "nation": 0
   },
   "41": {
-    "id": 41,
-    "nation": 0,
     "name": "Tenryuu",
+    "id": 41,
+    "type": 1,
     "code": "Tenryuu",
-    "type": 1
+    "nation": 0
   },
   "42": {
-    "id": 42,
-    "nation": 0,
     "name": "Tatsuta",
+    "id": 42,
+    "type": 1,
     "code": "Tatsuta",
-    "type": 1
+    "nation": 0
   },
   "43": {
-    "id": 43,
-    "nation": 0,
     "name": "Kuma",
+    "id": 43,
+    "type": 1,
     "code": "Kuma",
-    "type": 1
+    "nation": 0
   },
   "44": {
-    "id": 44,
-    "nation": 0,
     "name": "Kitakami",
+    "id": 44,
+    "type": 1,
     "code": "Kitakami",
-    "type": 1
+    "nation": 0
   },
   "45": {
-    "id": 45,
-    "nation": 0,
     "name": "Ooi",
+    "id": 45,
+    "type": 1,
     "code": "Ooi",
-    "type": 1
+    "nation": 0
   },
   "46": {
-    "id": 46,
-    "nation": 0,
     "name": "Nagara",
+    "id": 46,
+    "type": 1,
     "code": "Nagara",
-    "type": 1
+    "nation": 0
   },
   "47": {
-    "id": 47,
-    "nation": 0,
     "name": "Abukuma",
+    "id": 47,
+    "type": 1,
     "code": "Abukuma",
-    "type": 1
+    "nation": 0
   },
   "48": {
-    "id": 48,
-    "nation": 0,
     "name": "Isuzu",
+    "id": 48,
+    "type": 1,
     "code": "Isuzu",
-    "type": 1
+    "nation": 0
   },
   "49": {
-    "id": 49,
-    "nation": 0,
     "name": "Agano",
+    "id": 49,
+    "type": 1,
     "code": "Agano",
-    "type": 1
+    "nation": 0
   },
   "50": {
-    "id": 50,
-    "nation": 0,
     "name": "Noshiro",
+    "id": 50,
+    "type": 1,
     "code": "Noshiro",
-    "type": 1
+    "nation": 0
   },
   "51": {
-    "id": 51,
-    "nation": 0,
     "name": "Yahagi",
+    "id": 51,
+    "type": 1,
     "code": "Yahagi",
-    "type": 1
+    "nation": 0
   },
   "52": {
-    "id": 52,
-    "nation": 0,
     "name": "Ooyodo",
+    "id": 52,
+    "type": 1,
     "code": "Ooyodo",
-    "type": 1
+    "nation": 0
   },
   "53": {
-    "id": 53,
-    "nation": 0,
     "name": "Furutaka",
+    "id": 53,
+    "type": 1,
     "code": "Furutaka",
-    "type": 1
+    "nation": 0
   },
   "54": {
-    "id": 54,
-    "nation": 0,
     "name": "Kako",
+    "id": 54,
+    "type": 1,
     "code": "Kako",
-    "type": 1
+    "nation": 0
   },
   "55": {
-    "id": 55,
-    "nation": 0,
     "name": "Aoba",
+    "id": 55,
+    "type": 1,
     "code": "Aoba",
-    "type": 1
+    "nation": 0
   },
   "56": {
-    "id": 56,
-    "nation": 0,
     "name": "Kinugasa",
+    "id": 56,
+    "type": 1,
     "code": "Kinugasa",
-    "type": 1
+    "nation": 0
   },
   "57": {
-    "id": 57,
-    "nation": 0,
     "name": "Mogami",
+    "id": 57,
+    "type": 1,
     "code": "Mogami",
-    "type": 1
+    "nation": 0
   },
   "58": {
-    "id": 58,
-    "nation": 0,
     "name": "Mikuma",
+    "id": 58,
+    "type": 1,
     "code": "Mikuma",
-    "type": 1
+    "nation": 0
   },
   "59": {
-    "id": 59,
-    "nation": 0,
     "name": "Suzuya",
+    "id": 59,
+    "type": 1,
     "code": "Suzuya",
-    "type": 1
+    "nation": 0
   },
   "60": {
-    "id": 60,
-    "nation": 0,
     "name": "Kumano",
+    "id": 60,
+    "type": 1,
     "code": "Kumano",
-    "type": 1
+    "nation": 0
   },
   "61": {
-    "id": 61,
-    "nation": 0,
     "name": "Tone",
+    "id": 61,
+    "type": 1,
     "code": "Tone",
-    "type": 1
+    "nation": 0
   },
   "62": {
-    "id": 62,
-    "nation": 0,
     "name": "Chikuma",
+    "id": 62,
+    "type": 1,
     "code": "Chikuma",
-    "type": 1
+    "nation": 0
   },
   "63": {
-    "id": 63,
-    "nation": 0,
     "name": "Myoukou",
+    "id": 63,
+    "type": 1,
     "code": "Myoukou",
-    "type": 1
+    "nation": 0
   },
   "64": {
-    "id": 64,
-    "nation": 0,
     "name": "Nachi",
+    "id": 64,
+    "type": 1,
     "code": "Nachi",
-    "type": 1
+    "nation": 0
   },
   "65": {
-    "id": 65,
-    "nation": 0,
     "name": "Haguro",
+    "id": 65,
+    "type": 1,
     "code": "Haguro",
-    "type": 1
+    "nation": 0
   },
   "66": {
-    "id": 66,
-    "nation": 0,
     "name": "Takao",
+    "id": 66,
+    "type": 1,
     "code": "Takao",
-    "type": 1
+    "nation": 0
   },
   "67": {
-    "id": 67,
-    "nation": 0,
     "name": "Atago",
+    "id": 67,
+    "type": 1,
     "code": "Atago",
-    "type": 1
+    "nation": 0
   },
   "68": {
-    "id": 68,
-    "nation": 0,
     "name": "Maya",
+    "id": 68,
+    "type": 1,
     "code": "Maya",
-    "type": 1
+    "nation": 0
   },
   "69": {
-    "id": 69,
-    "nation": 0,
     "name": "Choukai",
+    "id": 69,
+    "type": 1,
     "code": "Choukai",
-    "type": 1
+    "nation": 0
   },
   "70": {
-    "id": 70,
-    "nation": 0,
     "name": "Kongou",
+    "id": 70,
+    "type": 1,
     "code": "Kongou",
-    "type": 1
+    "nation": 0
   },
   "71": {
-    "id": 71,
-    "nation": 0,
     "name": "Hiei",
+    "id": 71,
+    "type": 1,
     "code": "Hiei",
-    "type": 1
+    "nation": 0
   },
   "72": {
-    "id": 72,
-    "nation": 0,
     "name": "Haruna",
+    "id": 72,
+    "type": 1,
     "code": "Haruna",
-    "type": 1
+    "nation": 0
   },
   "73": {
-    "id": 73,
-    "nation": 0,
     "name": "Kirishima",
+    "id": 73,
+    "type": 1,
     "code": "Kirishima",
-    "type": 1
+    "nation": 0
   },
   "74": {
-    "id": 74,
-    "nation": 0,
     "name": "Nagato",
+    "id": 74,
+    "type": 1,
     "code": "Nagato",
-    "type": 1
+    "nation": 0
   },
   "75": {
-    "id": 75,
-    "nation": 0,
     "name": "Mutsu",
+    "id": 75,
+    "type": 1,
     "code": "Mutsu",
-    "type": 1
+    "nation": 0
   },
   "76": {
-    "id": 76,
-    "nation": 0,
     "name": "Ise",
+    "id": 76,
+    "type": 1,
     "code": "Ise",
-    "type": 1
+    "nation": 0
   },
   "77": {
-    "id": 77,
-    "nation": 0,
     "name": "Hyuuga",
+    "id": 77,
+    "type": 1,
     "code": "Hyuuga",
-    "type": 1
+    "nation": 0
   },
   "78": {
-    "id": 78,
-    "nation": 0,
     "name": "Fusou",
+    "id": 78,
+    "type": 1,
     "code": "Fusou",
-    "type": 1
+    "nation": 0
   },
   "79": {
-    "id": 79,
-    "nation": 0,
     "name": "Yamashiro",
+    "id": 79,
+    "type": 1,
     "code": "Yamashiro",
-    "type": 1
+    "nation": 0
   },
   "80": {
-    "id": 80,
-    "nation": 0,
     "name": "Kii",
+    "id": 80,
+    "type": 1,
     "code": "Kii",
-    "type": 1
+    "nation": 0
   },
   "81": {
-    "id": 81,
-    "nation": 0,
     "name": "Tosa",
+    "id": 81,
+    "type": 1,
     "code": "Tosa",
-    "type": 1
+    "nation": 0
   },
   "82": {
-    "id": 82,
-    "nation": 0,
     "name": "Mikasa",
+    "id": 82,
+    "type": 1,
     "code": "Mikasa",
-    "type": 1
+    "nation": 0
   },
   "83": {
-    "id": 83,
-    "nation": 0,
     "name": "Yamato",
+    "id": 83,
+    "type": 1,
     "code": "Yamato",
-    "type": 1
+    "nation": 0
   },
   "84": {
-    "id": 84,
-    "nation": 0,
     "name": "Musashi",
+    "id": 84,
+    "type": 1,
     "code": "Musashi",
-    "type": 1
+    "nation": 0
   },
   "85": {
-    "id": 85,
-    "nation": 0,
     "name": "Hiyou",
+    "id": 85,
+    "type": 1,
     "code": "Hiyou",
-    "type": 1
+    "nation": 0
   },
   "86": {
-    "id": 86,
-    "nation": 0,
     "name": "Junyou",
+    "id": 86,
+    "type": 1,
     "code": "Junyou",
-    "type": 1
+    "nation": 0
   },
   "87": {
-    "id": 87,
-    "nation": 0,
     "name": "Shouhou",
+    "id": 87,
+    "type": 1,
     "code": "Shouhou",
-    "type": 1
+    "nation": 0
   },
   "88": {
-    "id": 88,
-    "nation": 0,
     "name": "Zuihou",
+    "id": 88,
+    "type": 1,
     "code": "Zuihou",
-    "type": 1
+    "nation": 0
   },
   "89": {
-    "id": 89,
-    "nation": 0,
     "name": "Houshou",
+    "id": 89,
+    "type": 1,
     "code": "Houshou",
-    "type": 1
+    "nation": 0
   },
   "90": {
-    "id": 90,
-    "nation": 0,
     "name": "Ryuujou",
+    "id": 90,
+    "type": 1,
     "code": "Ryuujou",
-    "type": 1
+    "nation": 0
   },
   "91": {
-    "id": 91,
-    "nation": 0,
     "name": "Akagi",
+    "id": 91,
+    "type": 1,
     "code": "Akagi",
-    "type": 1
+    "nation": 0
   },
   "92": {
-    "id": 92,
-    "nation": 0,
     "name": "Kaga",
+    "id": 92,
+    "type": 1,
     "code": "Kaga",
-    "type": 1
+    "nation": 0
   },
   "93": {
-    "id": 93,
-    "nation": 0,
     "name": "Souryuu",
+    "id": 93,
+    "type": 1,
     "code": "Souryuu",
-    "type": 1
+    "nation": 0
   },
   "94": {
-    "id": 94,
-    "nation": 0,
     "name": "Hiryuu",
+    "id": 94,
+    "type": 1,
     "code": "Hiryuu",
-    "type": 1
+    "nation": 0
   },
   "95": {
-    "id": 95,
-    "nation": 0,
     "name": "Shoukaku",
+    "id": 95,
+    "type": 1,
     "code": "Shoukaku",
-    "type": 1
+    "nation": 0
   },
   "96": {
-    "id": 96,
-    "nation": 0,
     "name": "Zuikaku",
+    "id": 96,
+    "type": 1,
     "code": "Zuikaku",
-    "type": 1
+    "nation": 0
   },
   "97": {
-    "id": 97,
-    "nation": 0,
     "name": "Taihou",
+    "id": 97,
+    "type": 1,
     "code": "Taihou",
-    "type": 1
+    "nation": 0
   },
   "98": {
-    "id": 98,
-    "nation": 0,
     "name": "Akashi",
+    "id": 98,
+    "type": 1,
     "code": "Akashi",
-    "type": 1
+    "nation": 0
   },
   "99": {
-    "id": 99,
-    "nation": 0,
     "name": "IJN",
+    "id": 99,
+    "type": 1,
     "code": "IJN",
-    "type": 1
+    "nation": 0
   },
   "100": {
-    "id": 100,
-    "nation": 0,
     "name": "First Carrier Division",
+    "id": 100,
+    "type": 1,
     "code": "First Carrier Division",
-    "type": 1
+    "nation": 0
   },
   "101": {
-    "id": 101,
-    "nation": 0,
     "name": "Second Carrier Division",
+    "id": 101,
+    "type": 1,
     "code": "Second Carrier Division",
-    "type": 1
+    "nation": 0
   },
   "102": {
-    "id": 102,
-    "nation": 0,
     "name": "Fifth Carrier Division",
+    "id": 102,
+    "type": 1,
     "code": "Fifth Carrier Division",
-    "type": 1
+    "nation": 0
   },
   "103": {
-    "id": 103,
-    "nation": 0,
     "name": "Chitose",
+    "id": 103,
+    "type": 1,
     "code": "Chitose",
-    "type": 1
+    "nation": 0
   },
   "104": {
-    "id": 104,
-    "nation": 0,
     "name": "Chiyoda",
+    "id": 104,
+    "type": 1,
     "code": "Chiyoda",
-    "type": 1
+    "nation": 0
   },
   "105": {
-    "id": 105,
-    "nation": 0,
     "name": "Fubuki Production",
+    "id": 105,
+    "type": 1,
     "code": "Fubuki Production",
-    "type": 1
+    "nation": 0
   },
   "106": {
-    "id": 106,
-    "nation": 0,
     "name": "Shiratsuyu Production",
+    "id": 106,
+    "type": 1,
     "code": "Shiratsuyu Production",
-    "type": 1
+    "nation": 0
   },
   "107": {
-    "id": 107,
-    "nation": 0,
     "name": "Kagerou Production",
+    "id": 107,
+    "type": 1,
     "code": "Kagerou Production",
-    "type": 1
+    "nation": 0
   },
   "108": {
-    "id": 108,
-    "nation": 0,
     "name": "Yuugumo Production",
+    "id": 108,
+    "type": 1,
     "code": "Yuugumo Production",
-    "type": 1
+    "nation": 0
   },
   "109": {
-    "id": 109,
-    "nation": 0,
     "name": "Mutsuki Production",
+    "id": 109,
+    "type": 1,
     "code": "Mutsuki Production",
-    "type": 1
+    "nation": 0
   },
   "110": {
-    "id": 110,
-    "nation": 0,
     "name": "Nagara Production",
+    "id": 110,
+    "type": 1,
     "code": "Nagara Production",
-    "type": 1
+    "nation": 0
   },
   "111": {
-    "id": 111,
-    "nation": 0,
     "name": "Sendai Production",
+    "id": 111,
+    "type": 1,
     "code": "Sendai Production",
-    "type": 1
+    "nation": 0
   },
   "112": {
-    "id": 112,
-    "nation": 0,
     "name": "Isuzu Production",
+    "id": 112,
+    "type": 1,
     "code": "Isuzu Production",
-    "type": 1
+    "nation": 0
   },
   "113": {
-    "id": 113,
-    "nation": 0,
     "name": "Furutaka Production",
+    "id": 113,
+    "type": 1,
     "code": "Furutaka Production",
-    "type": 1
+    "nation": 0
   },
   "114": {
-    "id": 114,
-    "nation": 0,
     "name": "Aoba Production",
+    "id": 114,
+    "type": 1,
     "code": "Aoba Production",
-    "type": 1
+    "nation": 0
   },
   "115": {
-    "id": 115,
-    "nation": 0,
     "name": "Myoukou Production",
+    "id": 115,
+    "type": 1,
     "code": "Myoukou Production",
-    "type": 1
+    "nation": 0
   },
   "116": {
-    "id": 116,
-    "nation": 0,
     "name": "Takao Production",
+    "id": 116,
+    "type": 1,
     "code": "Takao Production",
-    "type": 1
+    "nation": 0
   },
   "117": {
-    "id": 117,
-    "nation": 0,
     "name": "Mogami Production",
+    "id": 117,
+    "type": 1,
     "code": "Mogami Production",
-    "type": 1
+    "nation": 0
   },
   "118": {
-    "id": 118,
-    "nation": 0,
     "name": "Battleship Hiei",
+    "id": 118,
+    "type": 1,
     "code": "Battleship Hiei",
-    "type": 1
+    "nation": 0
   },
   "119": {
-    "id": 119,
-    "nation": 0,
     "name": "Battleship Kirishima",
+    "id": 119,
+    "type": 1,
     "code": "Battleship Kirishima",
-    "type": 1
+    "nation": 0
   },
   "120": {
-    "id": 120,
-    "nation": 0,
     "name": "Carrier Akagi",
+    "id": 120,
+    "type": 1,
     "code": "Carrier Akagi",
-    "type": 1
+    "nation": 0
   },
   "121": {
-    "id": 121,
-    "nation": 0,
     "name": "Carrier Kaga",
+    "id": 121,
+    "type": 1,
     "code": "Carrier Kaga",
-    "type": 1
+    "nation": 0
   },
   "122": {
-    "id": 122,
-    "nation": 0,
     "name": "Hatsukaze",
+    "id": 122,
+    "type": 1,
     "code": "Hatsukaze",
-    "type": 1
+    "nation": 0
   },
   "123": {
-    "id": 123,
-    "nation": 0,
     "name": "Kuma Production",
+    "id": 123,
+    "type": 1,
     "code": "Kuma Production",
-    "type": 1
+    "nation": 0
   },
   "124": {
-    "id": 124,
-    "nation": 0,
     "name": "Kamikaze",
+    "id": 124,
+    "type": 1,
     "code": "Kamikaze",
-    "type": 1
+    "nation": 0
   },
   "125": {
-    "id": 125,
-    "nation": 3,
     "name": "Niizuki",
+    "id": 125,
+    "type": 1,
     "code": "Niizuki",
-    "type": 1
+    "nation": 3
   },
   "126": {
-    "id": 126,
-    "nation": 0,
     "name": "Mikazuki",
+    "id": 126,
+    "type": 1,
     "code": "Mikazuki",
-    "type": 1
+    "nation": 0
   },
   "127": {
-    "id": 127,
-    "nation": 0,
     "name": "Tanikaze",
+    "id": 127,
+    "type": 1,
     "code": "Tanikaze",
-    "type": 1
+    "nation": 0
   },
   "128": {
-    "id": 128,
-    "nation": 0,
     "name": "Hamakaze",
+    "id": 128,
+    "type": 1,
     "code": "Hamakaze",
-    "type": 1
+    "nation": 0
   },
   "129": {
-    "id": 129,
-    "nation": 0,
     "name": "Hatsushimo",
+    "id": 129,
+    "type": 1,
     "code": "Hatsushimo",
-    "type": 1
+    "nation": 0
   },
   "130": {
-    "id": 130,
-    "nation": 0,
     "name": "Maikaze",
+    "id": 130,
+    "type": 1,
     "code": "Maikaze",
-    "type": 1
+    "nation": 0
   },
   "131": {
-    "id": 131,
-    "nation": 0,
     "name": "Hagikaze",
+    "id": 131,
+    "type": 1,
     "code": "Hagikaze",
-    "type": 1
+    "nation": 0
   },
   "132": {
-    "id": 132,
-    "nation": 0,
     "name": "Yamashiro (Retrofit)",
+    "id": 132,
+    "type": 1,
     "code": "Yamashiro (Retrofit)",
-    "type": 1
+    "nation": 0
   },
   "133": {
-    "id": 133,
-    "nation": 0,
     "name": "Minazuki",
+    "id": 133,
+    "type": 1,
     "code": "Minazuki",
-    "type": 1
+    "nation": 0
   },
   "134": {
-    "id": 134,
-    "nation": 0,
     "name": "Matsukaze",
+    "id": 134,
+    "type": 1,
     "code": "Matsukaze",
-    "type": 1
+    "nation": 0
   },
   "135": {
-    "id": 135,
-    "nation": 0,
     "name": "Oyashio",
+    "id": 135,
+    "type": 1,
     "code": "Oyashio",
-    "type": 1
+    "nation": 0
   },
   "136": {
-    "id": 136,
-    "nation": 0,
     "name": "Shikishima",
+    "id": 136,
+    "type": 1,
     "code": "Shikishima",
-    "type": 1
+    "nation": 0
   },
   "137": {
-    "id": 137,
-    "nation": 0,
     "name": "Uzuki",
+    "id": 137,
+    "type": 1,
     "code": "Uzuki",
-    "type": 1
+    "nation": 0
   },
   "138": {
-    "id": 138,
-    "nation": 0,
     "name": "Asakaze",
+    "id": 138,
+    "type": 1,
     "code": "Asakaze",
-    "type": 1
+    "nation": 0
   },
   "139": {
-    "id": 139,
-    "nation": 0,
     "name": "Harukaze",
+    "id": 139,
+    "type": 1,
     "code": "Harukaze",
-    "type": 1
+    "nation": 0
   },
   "140": {
-    "id": 140,
-    "nation": 0,
     "name": "Hatakaze",
+    "id": 140,
+    "type": 1,
     "code": "Hatakaze",
-    "type": 1
+    "nation": 0
   },
   "141": {
-    "id": 141,
-    "nation": 0,
     "name": "Wakaba",
+    "id": 141,
+    "type": 1,
     "code": "Wakaba",
-    "type": 1
+    "nation": 0
   },
   "142": {
-    "id": 142,
-    "nation": 0,
     "name": "Urakaze",
+    "id": 142,
+    "type": 1,
     "code": "Urakaze",
-    "type": 1
+    "nation": 0
   },
   "143": {
-    "id": 143,
-    "nation": 0,
     "name": "Isokaze",
+    "id": 143,
+    "type": 1,
     "code": "Isokaze",
-    "type": 1
+    "nation": 0
   },
   "144": {
-    "id": 144,
-    "nation": 0,
     "name": "Ashigara",
+    "id": 144,
+    "type": 1,
     "code": "Ashigara",
-    "type": 1
+    "nation": 0
   },
   "145": {
-    "id": 145,
-    "nation": 0,
     "name": "Asashio",
+    "id": 145,
+    "type": 1,
     "code": "Asashio",
-    "type": 1
+    "nation": 0
   },
   "146": {
-    "id": 146,
-    "nation": 0,
     "name": "Ooshio",
+    "id": 146,
+    "type": 1,
     "code": "Ooshio",
-    "type": 1
+    "nation": 0
   },
   "147": {
-    "id": 147,
-    "nation": 0,
     "name": "Michishio",
+    "id": 147,
+    "type": 1,
     "code": "Michishio",
-    "type": 1
+    "nation": 0
   },
   "148": {
-    "id": 148,
-    "nation": 0,
     "name": "Arashio",
+    "id": 148,
+    "type": 1,
     "code": "Arashio",
-    "type": 1
+    "nation": 0
   },
   "149": {
-    "id": 149,
-    "nation": 0,
     "name": "Suzukaze",
+    "id": 149,
+    "type": 1,
     "code": "Suzukaze",
-    "type": 1
+    "nation": 0
   },
   "150": {
-    "id": 150,
-    "nation": 0,
     "name": "Umikaze",
+    "id": 150,
+    "type": 1,
     "code": "Umikaze",
-    "type": 1
+    "nation": 0
   },
   "151": {
-    "id": 151,
-    "nation": 0,
     "name": "Izumo",
+    "id": 151,
+    "type": 1,
     "code": "Izumo",
-    "type": 1
+    "nation": 0
   },
   "152": {
-    "id": 152,
-    "nation": 0,
     "name": "Ibuki",
+    "id": 152,
+    "type": 1,
     "code": "Ibuki",
-    "type": 1
+    "nation": 0
   },
   "153": {
-    "id": 153,
-    "nation": 0,
     "name": "Yuunagi",
+    "id": 153,
+    "type": 1,
     "code": "Yuunagi",
-    "type": 1
+    "nation": 0
   },
   "154": {
-    "id": 154,
-    "nation": 0,
     "name": "I-19",
+    "id": 154,
+    "type": 1,
     "code": "I-19",
-    "type": 1
+    "nation": 0
   },
   "155": {
-    "id": 155,
-    "nation": 0,
     "name": "I-26",
+    "id": 155,
+    "type": 1,
     "code": "I-26",
-    "type": 1
+    "nation": 0
   },
   "156": {
-    "id": 156,
-    "nation": 0,
     "name": "I-58",
+    "id": 156,
+    "type": 1,
     "code": "I-58",
-    "type": 1
+    "nation": 0
   },
   "157": {
-    "id": 157,
-    "nation": 0,
     "name": "Harutsuki",
+    "id": 157,
+    "type": 1,
     "code": "Harutsuki",
-    "type": 1
+    "nation": 0
   },
   "158": {
-    "id": 158,
-    "nation": 0,
     "name": "Kawakaze",
+    "id": 158,
+    "type": 1,
     "code": "Kawakaze",
-    "type": 1
+    "nation": 0
   },
   "159": {
-    "id": 159,
-    "nation": 0,
     "name": "Fumizuki",
+    "id": 159,
+    "type": 1,
     "code": "Fumizuki",
-    "type": 1
+    "nation": 0
   },
   "160": {
-    "id": 160,
-    "nation": 0,
     "name": "Nagatsuki",
+    "id": 160,
+    "type": 1,
     "code": "Nagatsuki",
-    "type": 1
+    "nation": 0
   },
   "161": {
-    "id": 161,
-    "nation": 0,
     "name": "Amagi",
+    "id": 161,
+    "type": 1,
     "code": "Amagi",
-    "type": 1
+    "nation": 0
   },
   "162": {
-    "id": 162,
-    "nation": 0,
     "name": "Makinami",
+    "id": 162,
+    "type": 1,
     "code": "Makinami",
-    "type": 1
+    "nation": 0
   },
   "163": {
-    "id": 163,
-    "nation": 0,
     "name": "I-13",
+    "id": 163,
+    "type": 1,
     "code": "I-13",
-    "type": 1
+    "nation": 0
   },
   "164": {
-    "id": 164,
-    "nation": 0,
     "name": "Kitakaze",
+    "id": 164,
+    "type": 1,
     "code": "Kitakaze",
-    "type": 1
+    "nation": 0
   },
   "165": {
-    "id": 165,
-    "nation": 0,
     "name": "Azuma",
+    "id": 165,
+    "type": 1,
     "code": "Azuma",
-    "type": 1
+    "nation": 0
   },
   "166": {
-    "id": 166,
-    "nation": 0,
     "name": "Type II Ayanami",
+    "id": 166,
+    "type": 1,
     "code": "Type II Ayanami",
-    "type": 1
+    "nation": 0
   },
   "167": {
-    "id": 167,
-    "nation": 0,
     "name": "Type I Fubuki",
+    "id": 167,
+    "type": 1,
     "code": "Type I Fubuki",
-    "type": 1
+    "nation": 0
   },
   "168": {
-    "id": 168,
-    "nation": 0,
     "name": "Type III Akatsuki",
+    "id": 168,
+    "type": 1,
     "code": "Type III Akatsuki",
-    "type": 1
+    "nation": 0
   },
   "169": {
-    "id": 169,
-    "nation": 0,
     "name": "Hiei-chan",
+    "id": 169,
+    "type": 1,
     "code": "Hiei-chan",
-    "type": 1
+    "nation": 0
   },
   "170": {
-    "id": 170,
-    "nation": 0,
     "name": "Akagi-chan",
+    "id": 170,
+    "type": 1,
     "code": "Akagi-chan",
-    "type": 1
+    "nation": 0
   },
   "171": {
-    "id": 171,
-    "nation": 0,
     "name": "AI-Type Kagerou Production",
+    "id": 171,
+    "type": 1,
     "code": "AI-Type Kagerou Production",
-    "type": 1
+    "nation": 0
   },
   "172": {
-    "id": 172,
-    "nation": 0,
     "name": "AI-Type Myoukou Production",
+    "id": 172,
+    "type": 1,
     "code": "AI-Type Myoukou Production",
-    "type": 1
+    "nation": 0
   },
   "173": {
-    "id": 173,
-    "nation": 0,
     "name": "AI-Type Fusou Production",
+    "id": 173,
+    "type": 1,
     "code": "AI-Type Fusou Production",
-    "type": 1
+    "nation": 0
   },
   "174": {
-    "id": 174,
-    "nation": 0,
     "name": "Kiyonami",
+    "id": 174,
+    "type": 1,
     "code": "Kiyonami",
-    "type": 1
+    "nation": 0
   },
   "175": {
-    "id": 175,
-    "nation": 0,
     "name": "Suruga",
+    "id": 175,
+    "type": 1,
     "code": "Suruga",
-    "type": 1
+    "nation": 0
   },
   "176": {
-    "id": 176,
-    "nation": 0,
     "name": "Akagi μ",
+    "id": 176,
+    "type": 1,
     "code": "Akagi μ",
-    "type": 1
+    "nation": 0
   },
   "177": {
-    "id": 177,
-    "nation": 0,
     "name": "Ise Production",
+    "id": 177,
+    "type": 1,
     "code": "Ise Production",
-    "type": 1
+    "nation": 0
   },
   "178": {
-    "id": 178,
-    "nation": 0,
     "name": "Fusou Production",
+    "id": 178,
+    "type": 1,
     "code": "Fusou Production",
-    "type": 1
+    "nation": 0
   },
   "179": {
-    "id": 179,
-    "nation": 0,
     "name": "Ryuuhou",
+    "id": 179,
+    "type": 1,
     "code": "Ryuuhou",
-    "type": 1
+    "nation": 0
   },
   "180": {
-    "id": 180,
-    "nation": 0,
     "name": "Kasumi",
+    "id": 180,
+    "type": 1,
     "code": "Kasumi",
-    "type": 1
+    "nation": 0
   },
   "181": {
-    "id": 181,
-    "nation": 0,
     "name": "Kinu",
+    "id": 181,
+    "type": 1,
     "code": "Kinu",
-    "type": 1
+    "nation": 0
   },
   "182": {
-    "id": 182,
-    "nation": 0,
     "name": "Shinano",
+    "id": 182,
+    "type": 1,
     "code": "Shinano",
-    "type": 1
+    "nation": 0
   },
   "183": {
-    "id": 183,
-    "nation": 0,
     "name": "Taigei",
+    "id": 183,
+    "type": 1,
     "code": "Taigei",
-    "type": 1
+    "nation": 0
   },
   "184": {
-    "id": 184,
-    "nation": 0,
     "name": "Uranami",
+    "id": 184,
+    "type": 1,
     "code": "Uranami",
-    "type": 1
+    "nation": 0
   },
   "185": {
-    "id": 185,
-    "nation": 0,
     "name": "Naganami",
+    "id": 185,
+    "type": 1,
     "code": "Naganami",
-    "type": 1
+    "nation": 0
   },
   "186": {
-    "id": 186,
-    "nation": 0,
     "name": "Fuyutsuki",
+    "id": 186,
+    "type": 1,
     "code": "Fuyutsuki",
-    "type": 1
+    "nation": 0
   },
   "187": {
-    "id": 187,
-    "nation": 0,
     "name": "Michitsuki",
+    "id": 187,
+    "type": 1,
     "code": "Michitsuki",
-    "type": 1
+    "nation": 0
   },
   "188": {
-    "id": 188,
-    "nation": 0,
     "name": "Kashino",
+    "id": 188,
+    "type": 1,
     "code": "Kashino",
-    "type": 1
+    "nation": 0
   },
   "189": {
-    "id": 189,
-    "nation": 0,
     "name": "Hatsuzuki",
+    "id": 189,
+    "type": 1,
     "code": "Hatsuzuki",
-    "type": 1
+    "nation": 0
   },
   "190": {
-    "id": 190,
-    "nation": 0,
     "name": "Taihou μ",
+    "id": 190,
+    "type": 1,
     "code": "Taihou μ",
-    "type": 1
+    "nation": 0
   },
   "191": {
-    "id": 191,
-    "nation": 0,
     "name": "Hiryuu META",
+    "id": 191,
+    "type": 1,
     "code": "Hiryuu META",
-    "type": 1
+    "nation": 0
   },
   "192": {
-    "id": 192,
-    "nation": 0,
     "name": "Oite",
+    "id": 192,
+    "type": 1,
     "code": "Oite",
-    "type": 1
+    "nation": 0
   },
   "193": {
-    "id": 193,
-    "nation": 0,
     "name": "Amagi-chan",
+    "id": 193,
+    "type": 1,
     "code": "Amagi-chan",
-    "type": 1
+    "nation": 0
   },
   "194": {
-    "id": 194,
-    "nation": 0,
     "name": "Ticonderoga",
+    "id": 194,
+    "type": 1,
     "code": "Ticonderoga",
-    "type": 1
+    "nation": 0
   },
   "195": {
-    "id": 195,
-    "nation": 0,
     "name": "San Francisco",
+    "id": 195,
+    "type": 1,
     "code": "San Francisco",
-    "type": 1
+    "nation": 0
   },
   "196": {
-    "id": 196,
-    "nation": 0,
     "name": "Archerfish",
+    "id": 196,
+    "type": 1,
     "code": "Archerfish",
-    "type": 1
+    "nation": 0
   },
   "197": {
-    "id": 197,
-    "nation": 0,
     "name": "Boise",
+    "id": 197,
+    "type": 1,
     "code": "Boise",
-    "type": 1
+    "nation": 0
   },
   "198": {
-    "id": 198,
-    "nation": 0,
     "name": "Morrison",
+    "id": 198,
+    "type": 1,
     "code": "Morrison",
-    "type": 1
+    "nation": 0
   },
   "199": {
-    "id": 199,
-    "nation": 0,
     "name": "New Jersey",
+    "id": 199,
+    "type": 1,
     "code": "New Jersey",
-    "type": 1
+    "nation": 0
   },
   "200": {
-    "id": 200,
-    "nation": 0,
     "name": "Ticonderoga",
+    "id": 200,
+    "type": 1,
     "code": "Ticonderoga",
-    "type": 1
+    "nation": 0
   },
   "201": {
-    "id": 201,
-    "nation": 0,
     "name": "Iowa",
+    "id": 201,
+    "type": 1,
     "code": "Iowa",
-    "type": 1
+    "nation": 0
   },
   "202": {
-    "id": 202,
-    "nation": 0,
     "name": "Balao",
+    "id": 202,
+    "type": 1,
     "code": "Balao",
-    "type": 1
+    "nation": 0
   },
   "203": {
-    "id": 203,
-    "nation": 0,
     "name": "Kazagumo",
+    "id": 203,
+    "type": 1,
     "code": "Kazagumo",
-    "type": 1
+    "nation": 0
   },
   "204": {
-    "id": 204,
-    "nation": 0,
     "name": "Hakuryuu",
+    "id": 204,
+    "type": 1,
     "code": "Hakuryuu",
-    "type": 1
+    "nation": 0
   },
   "205": {
-    "id": 205,
-    "nation": 0,
     "name": "Souryuu Meta",
+    "id": 205,
+    "type": 1,
     "code": "Souryuu Meta",
-    "type": 1
+    "nation": 0
   },
   "206": {
-    "id": 206,
-    "nation": 0,
     "name": "Yura",
+    "id": 206,
+    "type": 1,
     "code": "Yura",
-    "type": 1
+    "nation": 0
   },
   "207": {
-    "id": 207,
-    "nation": 0,
     "name": "Yamakaze",
+    "id": 207,
+    "type": 1,
     "code": "Yamakaze",
-    "type": 1
+    "nation": 0
   },
   "208": {
-    "id": 208,
-    "nation": 0,
     "name": "Katsuragi",
+    "id": 208,
+    "type": 1,
     "code": "Katsuragi",
-    "type": 1
+    "nation": 0
   },
   "209": {
-    "id": 209,
-    "nation": 0,
     "name": "Unryuu",
+    "id": 209,
+    "type": 1,
     "code": "Unryuu",
-    "type": 1
+    "nation": 0
   },
   "210": {
-    "id": 210,
-    "nation": 0,
     "name": "Fusou META",
+    "id": 210,
+    "type": 1,
     "code": "Fusou META",
-    "type": 1
+    "nation": 0
   },
   "211": {
-    "id": 211,
-    "nation": 0,
     "name": "Fusou (Retrofit)",
+    "id": 211,
+    "type": 1,
     "code": "Fusou (Retrofit)",
-    "type": 1
+    "nation": 0
   },
   "212": {
-    "id": 212,
-    "nation": 0,
     "name": "Mogami (Retrofit)",
+    "id": 212,
+    "type": 1,
     "code": "Mogami (Retrofit)",
-    "type": 1
+    "nation": 0
   },
   "213": {
-    "id": 213,
-    "nation": 0,
     "name": "Yuudachi (Retrofit)",
+    "id": 213,
+    "type": 1,
     "code": "Yuudachi (Retrofit)",
-    "type": 1
+    "nation": 0
   },
   "214": {
-    "id": 214,
-    "nation": 0,
     "name": "Mogami (Retrofit)",
+    "id": 214,
+    "type": 1,
     "code": "Mogami (Retrofit)",
-    "type": 1
+    "nation": 0
   },
   "215": {
-    "id": 215,
-    "nation": 0,
     "name": "Fusou (Retrofit)",
+    "id": 215,
+    "type": 1,
     "code": "Fusou (Retrofit)",
-    "type": 1
+    "nation": 0
   },
   "216": {
-    "id": 216,
-    "nation": 0,
     "name": "Yamashiro (Retrofit)",
+    "id": 216,
+    "type": 1,
     "code": "Yamashiro (Retrofit)",
-    "type": 1
+    "nation": 0
   },
   "217": {
-    "id": 217,
-    "nation": 0,
     "name": "Ise (Retrofit)",
+    "id": 217,
+    "type": 1,
     "code": "Ise (Retrofit)",
-    "type": 1
+    "nation": 0
   },
   "218": {
-    "id": 218,
-    "nation": 0,
     "name": "Hyuuga (Retrofit)",
+    "id": 218,
+    "type": 1,
     "code": "Hyuuga (Retrofit)",
-    "type": 1
+    "nation": 0
   },
   "219": {
-    "id": 219,
-    "nation": 0,
     "name": "Kasumi (Retrofit)",
+    "id": 219,
+    "type": 1,
     "code": "Kasumi (Retrofit)",
-    "type": 1
+    "nation": 0
   },
   "220": {
-    "id": 220,
-    "nation": 0,
     "name": "Hiyou META",
+    "id": 220,
+    "type": 1,
     "code": "Hiyou META",
-    "type": 1
+    "nation": 0
   },
   "221": {
-    "id": 221,
-    "nation": 0,
     "name": "Junyou META",
+    "id": 221,
+    "type": 1,
     "code": "Junyou META",
-    "type": 1
+    "nation": 0
   },
   "223": {
-    "id": 223,
-    "nation": 0,
     "name": "Yamashiro META",
+    "id": 223,
+    "type": 1,
     "code": "Yamashiro META",
-    "type": 1
+    "nation": 0
   },
   "224": {
-    "id": 224,
-    "nation": 0,
     "name": "Harbin",
+    "id": 224,
+    "type": 1,
     "code": "Harbin",
-    "type": 1
+    "nation": 0
   },
   "225": {
-    "id": 225,
-    "nation": 0,
     "name": "Wakatsuki",
+    "id": 225,
+    "type": 1,
     "code": "Wakatsuki",
-    "type": 1
+    "nation": 0
   },
   "226": {
-    "id": 226,
-    "nation": 0,
     "name": "Sakawa",
+    "id": 226,
+    "type": 1,
     "code": "Sakawa",
-    "type": 1
+    "nation": 0
   },
   "227": {
-    "id": 227,
-    "nation": 0,
     "name": "Noshiro μ",
+    "id": 227,
+    "type": 1,
     "code": "Noshiro μ",
-    "type": 1
+    "nation": 0
   },
   "228": {
-    "id": 228,
-    "nation": 0,
     "name": "Kongou μ",
+    "id": 228,
+    "type": 1,
     "code": "Kongou μ",
-    "type": 1
+    "nation": 0
   },
   "229": {
-    "id": 229,
-    "nation": 0,
     "name": "Kasumi META",
+    "id": 229,
+    "type": 1,
     "code": "Kasumi META",
-    "type": 1
+    "nation": 0
   },
   "235": {
-    "id": 235,
-    "nation": 0,
     "name": "皋月",
+    "id": 235,
+    "type": 1,
     "code": "槔",
-    "type": 1
+    "nation": 0
   },
   "236": {
-    "id": 236,
-    "nation": 0,
     "name": "弥生",
+    "id": 236,
+    "type": 1,
     "code": "葞",
-    "type": 1
+    "nation": 0
   },
   "230": {
-    "id": 230,
-    "nation": 0,
     "name": "Nagato META",
+    "id": 230,
+    "type": 1,
     "code": "Nagato META",
-    "type": 1
+    "nation": 0
   },
   "231": {
-    "id": 231,
-    "nation": 0,
     "name": "Watarase",
+    "id": 231,
+    "type": 1,
     "code": "Watarase",
-    "type": 1
+    "nation": 0
   },
   "232": {
-    "id": 232,
-    "nation": 0,
     "name": "Hiei META",
+    "id": 232,
+    "type": 1,
     "code": "Hiei META",
-    "type": 1
+    "nation": 0
   },
   "233": {
-    "id": 233,
-    "nation": 0,
     "name": "Ayase",
+    "id": 233,
+    "type": 1,
     "code": "Ayase",
-    "type": 1
+    "nation": 0
   },
   "234": {
-    "id": 234,
-    "nation": 0,
     "name": "Suzunami",
+    "id": 234,
+    "type": 1,
     "code": "Suzunami",
-    "type": 1
+    "nation": 0
   },
   "237": {
-    "id": 237,
-    "nation": 0,
     "name": "Houshou META",
+    "id": 237,
+    "type": 1,
     "code": "Houshou META",
-    "type": 1
+    "nation": 0
   },
   "238": {
-    "id": 238,
-    "nation": 0,
     "name": "Taihou META",
+    "id": 238,
+    "type": 1,
     "code": "Taihou META",
-    "type": 1
+    "nation": 0
   },
   "250": {
-    "id": 250,
-    "nation": 0,
     "name": "I-9",
+    "id": 250,
+    "type": 1,
     "code": "I-9",
-    "type": 1
+    "nation": 0
   },
   "251": {
-    "id": 251,
-    "nation": 0,
     "name": "I-16",
+    "id": 251,
+    "type": 1,
     "code": "I-16",
-    "type": 1
+    "nation": 0
   },
   "252": {
-    "id": 252,
-    "nation": 0,
     "name": "I-25",
+    "id": 252,
+    "type": 1,
     "code": "I-25",
-    "type": 1
+    "nation": 0
   },
   "253": {
-    "id": 253,
-    "nation": 0,
     "name": "I-54",
+    "id": 253,
+    "type": 1,
     "code": "I-54",
-    "type": 1
+    "nation": 0
   },
   "254": {
-    "id": 254,
-    "nation": 0,
     "name": "I-56",
+    "id": 254,
+    "type": 1,
     "code": "I-56",
-    "type": 1
+    "nation": 0
   },
   "255": {
-    "id": 255,
-    "nation": 0,
     "name": "I-60",
+    "id": 255,
+    "type": 1,
     "code": "I-60",
-    "type": 1
+    "nation": 0
   },
   "256": {
-    "id": 256,
-    "nation": 0,
     "name": "I-168",
+    "id": 256,
+    "type": 1,
     "code": "I-168",
-    "type": 1
+    "nation": 0
   },
   "257": {
-    "id": 257,
-    "nation": 0,
     "name": "I-490",
+    "id": 257,
+    "type": 1,
     "code": "I-490",
-    "type": 1
+    "nation": 0
   },
   "280": {
-    "id": 280,
-    "nation": 0,
     "name": "Type B1",
+    "id": 280,
+    "type": 1,
     "code": "Type B1",
-    "type": 1
+    "nation": 0
   },
   "281": {
-    "id": 281,
-    "nation": 0,
     "name": "Kaidai Type",
+    "id": 281,
+    "type": 1,
     "code": "Kaidai Type",
-    "type": 1
+    "nation": 0
   },
   "282": {
-    "id": 282,
-    "nation": 0,
     "name": "Type A Mod. 2",
+    "id": 282,
+    "type": 1,
     "code": "Type A Mod. 2",
-    "type": 1
+    "nation": 0
   },
   "283": {
-    "id": 283,
-    "nation": 0,
     "name": "Type B Mod. 2",
+    "id": 283,
+    "type": 1,
     "code": "Type B Mod. 2",
-    "type": 1
+    "nation": 0
   },
   "284": {
-    "id": 284,
-    "nation": 0,
     "name": "Kaidai Type VIa",
+    "id": 284,
+    "type": 1,
     "code": "Kaidai Type VIa",
-    "type": 1
+    "nation": 0
   },
   "285": {
-    "id": 285,
-    "nation": 0,
     "name": "I-Type",
+    "id": 285,
+    "type": 1,
     "code": "I-Type",
-    "type": 1
+    "nation": 0
   },
   "286": {
-    "id": 286,
-    "nation": 0,
     "name": "Mass-Produced Yuugumo Class MK 2",
+    "id": 286,
+    "type": 1,
     "code": "Mass-Produced Yuugumo Class MK 2",
-    "type": 1
+    "nation": 0
   },
   "287": {
-    "id": 287,
-    "nation": 0,
     "name": "Mass-Produced Sendai Class MK 2",
+    "id": 287,
+    "type": 1,
     "code": "Mass-Produced Sendai Class MK 2",
-    "type": 1
+    "nation": 0
   },
   "288": {
-    "id": 288,
-    "nation": 0,
     "name": "Mass-Produced Mogami Class MK 2",
+    "id": 288,
+    "type": 1,
     "code": "Mass-Produced Mogami Class MK 2",
-    "type": 1
+    "nation": 0
   },
   "289": {
-    "id": 289,
-    "nation": 0,
     "name": "Mass-Produced Fusou Class MK 2",
+    "id": 289,
+    "type": 1,
     "code": "Mass-Produced Fusou Class MK 2",
-    "type": 1
+    "nation": 0
   },
   "290": {
-    "id": 290,
-    "nation": 0,
     "name": "Mass-Produced Akagi Class MK 2",
+    "id": 290,
+    "type": 1,
     "code": "Mass-Produced Akagi Class MK 2",
-    "type": 1
+    "nation": 0
   },
   "291": {
-    "id": 291,
-    "nation": 0,
     "name": "Taihou-chan",
+    "id": 291,
+    "type": 1,
     "code": "Taihou-chan",
-    "type": 1
+    "nation": 0
   },
   "292": {
-    "id": 292,
-    "nation": 0,
     "name": "Shimanto",
+    "id": 292,
+    "type": 1,
     "code": "Shimanto",
-    "type": 1
+    "nation": 0
   },
   "293": {
-    "id": 293,
-    "nation": 0,
     "name": "Jintsuu META",
+    "id": 293,
+    "type": 1,
     "code": "Jintsuu META",
-    "type": 1
+    "nation": 0
   },
   "294": {
-    "id": 294,
-    "nation": 0,
     "name": "云仙",
+    "id": 294,
+    "type": 1,
     "code": "Unzen",
-    "type": 1
+    "nation": 0
   },
   "295": {
-    "id": 295,
-    "nation": 0,
     "name": "尾张",
+    "id": 295,
+    "type": 1,
     "code": "Owari",
-    "type": 1
+    "nation": 0
   },
   "297": {
-    "id": 297,
-    "nation": 0,
     "name": "名取",
+    "id": 297,
+    "type": 1,
     "code": "Beach Paradise",
-    "type": 1
+    "nation": 0
   },
   "298": {
-    "id": 298,
-    "nation": 0,
     "name": "朝凪",
+    "id": 298,
+    "type": 1,
     "code": "Asanagi",
-    "type": 1
+    "nation": 0
   },
   "299": {
-    "id": 299,
-    "nation": 0,
     "name": "Daisen",
+    "id": 299,
+    "type": 1,
     "code": "Daisen",
-    "type": 1
+    "nation": 0
   },
   "300": {
-    "id": 300,
-    "nation": 0,
     "name": "Kawakaze META",
+    "id": 300,
+    "type": 1,
     "code": "Kawakaze META",
-    "type": 1
+    "nation": 0
   },
   "301": {
-    "id": 301,
-    "nation": 0,
     "name": "Yuudachi META",
+    "id": 301,
+    "type": 1,
     "code": "Yuudachi META",
-    "type": 1
+    "nation": 0
   },
   "302": {
-    "id": 302,
-    "nation": 0,
     "name": "Hakuhou",
+    "id": 302,
+    "type": 1,
     "code": "Hakuhou",
-    "type": 1
+    "nation": 0
   },
   "303": {
-    "id": 303,
-    "nation": 0,
     "name": "I-404",
+    "id": 303,
+    "type": 1,
     "code": "I-404",
-    "type": 1
+    "nation": 0
   },
   "304": {
-    "id": 304,
-    "nation": 0,
     "name": "Oumi",
+    "id": 304,
+    "type": 1,
     "code": "Oumi",
-    "type": 1
+    "nation": 0
   },
   "305": {
-    "id": 305,
-    "nation": 0,
     "name": "Asama",
+    "id": 305,
+    "type": 1,
     "code": "Asama",
-    "type": 1
+    "nation": 0
   },
   "306": {
-    "id": 306,
-    "nation": 0,
     "name": "Minase",
+    "id": 306,
+    "type": 1,
     "code": "Minase",
-    "type": 1
+    "nation": 0
   },
   "307": {
-    "id": 307,
-    "nation": 0,
     "name": "Taekaze",
+    "id": 307,
+    "type": 1,
     "code": "Taekaze",
-    "type": 1
+    "nation": 0
   },
   "308": {
-    "id": 308,
-    "nation": 0,
     "name": "Sentoku Type",
+    "id": 308,
+    "type": 1,
     "code": "Sentoku Type",
-    "type": 1
+    "nation": 0
   },
   "309": {
-    "id": 309,
-    "nation": 0,
     "name": "Mass-Produced Kongou Class",
+    "id": 309,
+    "type": 1,
     "code": "Mass-Produced Kongou Class",
-    "type": 1
+    "nation": 0
   },
   "310": {
-    "id": 310,
-    "nation": 0,
     "name": "Fujinami",
+    "id": 310,
+    "type": 1,
     "code": "Fujinami",
-    "type": 1
+    "nation": 0
   },
   "311": {
-    "id": 311,
-    "nation": 0,
     "name": "Nayoro",
+    "id": 311,
+    "type": 1,
     "code": "Nayoro",
-    "type": 1
+    "nation": 0
   },
   "312": {
-    "id": 312,
-    "nation": 0,
     "name": "Kizu",
+    "id": 312,
+    "type": 1,
     "code": "Kizu",
-    "type": 1
+    "nation": 0
   },
   "313": {
-    "id": 313,
-    "nation": 0,
     "name": "Takahashi",
+    "id": 313,
+    "type": 1,
     "code": "Takahashi",
-    "type": 1
+    "nation": 0
   },
   "314": {
-    "id": 314,
-    "nation": 0,
     "name": "I-14",
+    "id": 314,
+    "type": 1,
     "code": "I-14",
-    "type": 1
+    "nation": 0
   },
   "315": {
-    "id": 315,
-    "nation": 0,
     "name": "Azuchi",
+    "id": 315,
+    "type": 1,
     "code": "Azuchi",
-    "type": 1
+    "nation": 0
   },
   "400": {
-    "id": 400,
-    "nation": 0,
     "name": "Z1",
+    "id": 400,
+    "type": 1,
     "code": "Z1",
-    "type": 1
+    "nation": 0
   },
   "401": {
-    "id": 401,
-    "nation": 0,
     "name": "Z2",
+    "id": 401,
+    "type": 1,
     "code": "Z2",
-    "type": 1
+    "nation": 0
   },
   "402": {
-    "id": 402,
-    "nation": 0,
     "name": "Z5",
+    "id": 402,
+    "type": 1,
     "code": "Z5",
-    "type": 1
+    "nation": 0
   },
   "403": {
-    "id": 403,
-    "nation": 0,
     "name": "Z17",
+    "id": 403,
+    "type": 1,
     "code": "Z17",
-    "type": 1
+    "nation": 0
   },
   "404": {
-    "id": 404,
-    "nation": 0,
     "name": "Z18",
+    "id": 404,
+    "type": 1,
     "code": "Z18",
-    "type": 1
+    "nation": 0
   },
   "405": {
-    "id": 405,
-    "nation": 0,
     "name": "Z19",
+    "id": 405,
+    "type": 1,
     "code": "Z19",
-    "type": 1
+    "nation": 0
   },
   "406": {
-    "id": 406,
-    "nation": 0,
     "name": "Z20",
+    "id": 406,
+    "type": 1,
     "code": "Z20",
-    "type": 1
+    "nation": 0
   },
   "407": {
-    "id": 407,
-    "nation": 0,
     "name": "Z21",
+    "id": 407,
+    "type": 1,
     "code": "Z21",
-    "type": 1
+    "nation": 0
   },
   "408": {
-    "id": 408,
-    "nation": 0,
     "name": "Z23",
+    "id": 408,
+    "type": 1,
     "code": "Z23",
-    "type": 1
+    "nation": 0
   },
   "409": {
-    "id": 409,
-    "nation": 0,
     "name": "Z25",
+    "id": 409,
+    "type": 1,
     "code": "Z25",
-    "type": 1
+    "nation": 0
   },
   "410": {
-    "id": 410,
-    "nation": 0,
     "name": "Z35",
+    "id": 410,
+    "type": 1,
     "code": "Z35",
-    "type": 1
+    "nation": 0
   },
   "411": {
-    "id": 411,
-    "nation": 0,
     "name": "Z36",
+    "id": 411,
+    "type": 1,
     "code": "Z36",
-    "type": 1
+    "nation": 0
   },
   "412": {
-    "id": 412,
-    "nation": 0,
     "name": "Z46",
+    "id": 412,
+    "type": 1,
     "code": "Z46",
-    "type": 1
+    "nation": 0
   },
   "413": {
-    "id": 413,
-    "nation": 0,
     "name": "U-47",
+    "id": 413,
+    "type": 1,
     "code": "U-47",
-    "type": 1
+    "nation": 0
   },
   "414": {
-    "id": 414,
-    "nation": 0,
     "name": "U-81",
+    "id": 414,
+    "type": 1,
     "code": "U-81",
-    "type": 1
+    "nation": 0
   },
   "415": {
-    "id": 415,
-    "nation": 0,
     "name": "U-557",
+    "id": 415,
+    "type": 1,
     "code": "U-557",
-    "type": 1
+    "nation": 0
   },
   "416": {
-    "id": 416,
-    "nation": 0,
     "name": "U-556",
+    "id": 416,
+    "type": 1,
     "code": "U-556",
-    "type": 1
+    "nation": 0
   },
   "417": {
-    "id": 417,
-    "nation": 0,
     "name": "U-73",
+    "id": 417,
+    "type": 1,
     "code": "U-73",
-    "type": 1
+    "nation": 0
   },
   "418": {
-    "id": 418,
-    "nation": 0,
     "name": "U-101",
+    "id": 418,
+    "type": 1,
     "code": "U-101",
-    "type": 1
+    "nation": 0
   },
   "419": {
-    "id": 419,
-    "nation": 0,
     "name": "U-522",
+    "id": 419,
+    "type": 1,
     "code": "U-522",
-    "type": 1
+    "nation": 0
   },
   "420": {
-    "id": 420,
-    "nation": 0,
     "name": "U-110",
+    "id": 420,
+    "type": 1,
     "code": "U-110",
-    "type": 1
+    "nation": 0
   },
   "421": {
-    "id": 421,
-    "nation": 0,
     "name": "Königsberg",
+    "id": 421,
+    "type": 1,
     "code": "Königsberg",
-    "type": 1
+    "nation": 0
   },
   "422": {
-    "id": 422,
-    "nation": 0,
     "name": "Karlsruhe",
+    "id": 422,
+    "type": 1,
     "code": "Karlsruhe",
-    "type": 1
+    "nation": 0
   },
   "423": {
-    "id": 423,
-    "nation": 0,
     "name": "Köln",
+    "id": 423,
+    "type": 1,
     "code": "Köln",
-    "type": 1
+    "nation": 0
   },
   "424": {
-    "id": 424,
-    "nation": 0,
     "name": "Leipzig",
+    "id": 424,
+    "type": 1,
     "code": "Leipzig",
-    "type": 1
+    "nation": 0
   },
   "425": {
-    "id": 425,
-    "nation": 0,
     "name": "Admiral Hipper",
+    "id": 425,
+    "type": 1,
     "code": "Admiral Hipper",
-    "type": 1
+    "nation": 0
   },
   "426": {
-    "id": 426,
-    "nation": 0,
     "name": "Hipper",
+    "id": 426,
+    "type": 1,
     "code": "Hipper",
-    "type": 1
+    "nation": 0
   },
   "427": {
-    "id": 427,
-    "nation": 0,
     "name": "Prinz Eugen",
+    "id": 427,
+    "type": 1,
     "code": "Prinz Eugen",
-    "type": 1
+    "nation": 0
   },
   "428": {
-    "id": 428,
-    "nation": 0,
     "name": "Eugen",
+    "id": 428,
+    "type": 1,
     "code": "Eugen",
-    "type": 1
+    "nation": 0
   },
   "429": {
-    "id": 429,
-    "nation": 0,
     "name": "Deutschland",
+    "id": 429,
+    "type": 1,
     "code": "Deutschland",
-    "type": 1
+    "nation": 0
   },
   "430": {
-    "id": 430,
-    "nation": 0,
     "name": "Admiral Graf Spee",
+    "id": 430,
+    "type": 1,
     "code": "Admiral Graf Spee",
-    "type": 1
+    "nation": 0
   },
   "431": {
-    "id": 431,
-    "nation": 0,
     "name": "Graf Spee",
+    "id": 431,
+    "type": 1,
     "code": "Graf Spee",
-    "type": 1
+    "nation": 0
   },
   "432": {
-    "id": 432,
-    "nation": 0,
     "name": "Spee",
+    "id": 432,
+    "type": 1,
     "code": "Spee",
-    "type": 1
+    "nation": 0
   },
   "433": {
-    "id": 433,
-    "nation": 0,
     "name": "Scharnhorst",
+    "id": 433,
+    "type": 1,
     "code": "Scharnhorst",
-    "type": 1
+    "nation": 0
   },
   "434": {
-    "id": 434,
-    "nation": 0,
     "name": "Gneisenau",
+    "id": 434,
+    "type": 1,
     "code": "Gneisenau",
-    "type": 1
+    "nation": 0
   },
   "435": {
-    "id": 435,
-    "nation": 0,
     "name": "Bismarck",
+    "id": 435,
+    "type": 1,
     "code": "Bismarck",
-    "type": 1
+    "nation": 0
   },
   "436": {
-    "id": 436,
-    "nation": 0,
     "name": "Tirpitz",
+    "id": 436,
+    "type": 1,
     "code": "Tirpitz",
-    "type": 1
+    "nation": 0
   },
   "437": {
-    "id": 437,
-    "nation": 0,
     "name": "Graf Zeppelin",
+    "id": 437,
+    "type": 1,
     "code": "Graf Zeppelin",
-    "type": 1
+    "nation": 0
   },
   "438": {
-    "id": 438,
-    "nation": 0,
     "name": "Zeppelin",
+    "id": 438,
+    "type": 1,
     "code": "Zeppelin",
-    "type": 1
+    "nation": 0
   },
   "439": {
-    "id": 439,
-    "nation": 0,
     "name": "Roon",
+    "id": 439,
+    "type": 1,
     "code": "Roon",
-    "type": 1
+    "nation": 0
   },
   "440": {
-    "id": 440,
-    "nation": 0,
     "name": "Friedrich der Grosse",
+    "id": 440,
+    "type": 1,
     "code": "Friedrich der Grosse",
-    "type": 1
+    "nation": 0
   },
   "441": {
-    "id": 441,
-    "nation": 0,
     "name": "Friedrich",
+    "id": 441,
+    "type": 1,
     "code": "Friedrich",
-    "type": 1
+    "nation": 0
   },
   "442": {
-    "id": 442,
-    "nation": 0,
     "name": "Z16",
+    "id": 442,
+    "type": 1,
     "code": "Z16",
-    "type": 1
+    "nation": 0
   },
   "443": {
-    "id": 443,
-    "nation": 0,
     "name": "Z24",
+    "id": 443,
+    "type": 1,
     "code": "Z24",
-    "type": 1
+    "nation": 0
   },
   "444": {
-    "id": 444,
-    "nation": 0,
     "name": "Z26",
+    "id": 444,
+    "type": 1,
     "code": "Z26",
-    "type": 1
+    "nation": 0
   },
   "445": {
-    "id": 445,
-    "nation": 0,
     "name": "Z28",
+    "id": 445,
+    "type": 1,
     "code": "Z28",
-    "type": 1
+    "nation": 0
   },
   "446": {
-    "id": 446,
-    "nation": 0,
     "name": "Nürnberg ",
+    "id": 446,
+    "type": 1,
     "code": "Nürnberg ",
-    "type": 1
+    "nation": 0
   },
   "447": {
-    "id": 447,
-    "nation": 0,
     "name": "Magdeburg",
+    "id": 447,
+    "type": 1,
     "code": "Magdeburg",
-    "type": 1
+    "nation": 0
   },
   "448": {
-    "id": 448,
-    "nation": 0,
     "name": "Emden",
+    "id": 448,
+    "type": 1,
     "code": "Emden",
-    "type": 1
+    "nation": 0
   },
   "449": {
-    "id": 449,
-    "nation": 0,
     "name": "Elbing",
+    "id": 449,
+    "type": 1,
     "code": "Elbing",
-    "type": 1
+    "nation": 0
   },
   "450": {
-    "id": 450,
-    "nation": 0,
     "name": "Blücher",
+    "id": 450,
+    "type": 1,
     "code": "Blücher",
-    "type": 1
+    "nation": 0
   },
   "451": {
-    "id": 451,
-    "nation": 0,
     "name": "Admiral Hipper μ",
+    "id": 451,
+    "type": 1,
     "code": "Admiral Hipper μ",
-    "type": 1
+    "nation": 0
   },
   "452": {
-    "id": 452,
-    "nation": 0,
     "name": "Roon μ ",
+    "id": 452,
+    "type": 1,
     "code": "Roon μ ",
-    "type": 1
+    "nation": 0
   },
   "453": {
-    "id": 453,
-    "nation": 0,
     "name": "Prinz Heinrich ",
+    "id": 453,
+    "type": 1,
     "code": "Prinz Heinrich ",
-    "type": 1
+    "nation": 0
   },
   "454": {
-    "id": 454,
-    "nation": 0,
     "name": "Heinrich ",
+    "id": 454,
+    "type": 1,
     "code": "Heinrich ",
-    "type": 1
+    "nation": 0
   },
   "455": {
-    "id": 455,
-    "nation": 0,
     "name": "Prinz Adalbert",
+    "id": 455,
+    "type": 1,
     "code": "Prinz Adalbert",
-    "type": 1
+    "nation": 0
   },
   "456": {
-    "id": 456,
-    "nation": 0,
     "name": "Adalbert",
+    "id": 456,
+    "type": 1,
     "code": "Adalbert",
-    "type": 1
+    "nation": 0
   },
   "457": {
-    "id": 457,
-    "nation": 4,
     "name": "York",
+    "id": 457,
+    "type": 1,
     "code": "York",
-    "type": 1
+    "nation": 4
   },
   "458": {
-    "id": 458,
-    "nation": 0,
     "name": "Little Prinz Eugen",
+    "id": 458,
+    "type": 1,
     "code": "Little Prinz Eugen",
-    "type": 1
+    "nation": 0
   },
   "459": {
-    "id": 459,
-    "nation": 0,
     "name": "Little Spee",
+    "id": 459,
+    "type": 1,
     "code": "Little Spee",
-    "type": 1
+    "nation": 0
   },
   "460": {
-    "id": 460,
-    "nation": 0,
     "name": "Seydlitz",
+    "id": 460,
+    "type": 1,
     "code": "Seydlitz",
-    "type": 1
+    "nation": 0
   },
   "461": {
-    "id": 461,
-    "nation": 0,
     "name": "Lützow",
+    "id": 461,
+    "type": 1,
     "code": "Lützow",
-    "type": 1
+    "nation": 0
   },
   "462": {
-    "id": 462,
-    "nation": 0,
     "name": "Brünhilde",
+    "id": 462,
+    "type": 1,
     "code": "Brünhilde",
-    "type": 1
+    "nation": 0
   },
   "463": {
-    "id": 463,
-    "nation": 0,
     "name": "Ulrich von Hutten",
+    "id": 463,
+    "type": 1,
     "code": "Ulrich von Hutten",
-    "type": 1
+    "nation": 0
   },
   "464": {
-    "id": 464,
-    "nation": 0,
     "name": "Hutten",
+    "id": 464,
+    "type": 1,
     "code": "Hutten",
-    "type": 1
+    "nation": 0
   },
   "465": {
-    "id": 465,
-    "nation": 0,
     "name": "Hutten",
+    "id": 465,
+    "type": 1,
     "code": "Hutten",
-    "type": 1
+    "nation": 0
   },
   "466": {
-    "id": 466,
-    "nation": 0,
     "name": "Thüringen",
+    "id": 466,
+    "type": 1,
     "code": "Thüringen",
-    "type": 1
+    "nation": 0
   },
   "467": {
-    "id": 467,
-    "nation": 0,
     "name": "Weser",
+    "id": 467,
+    "type": 1,
     "code": "Weser",
-    "type": 1
+    "nation": 0
   },
   "468": {
-    "id": 468,
-    "nation": 0,
     "name": "Elbe",
+    "id": 468,
+    "type": 1,
     "code": "Elbe",
-    "type": 1
+    "nation": 0
   },
   "469": {
-    "id": 469,
-    "nation": 0,
     "name": "Zeppy",
+    "id": 469,
+    "type": 1,
     "code": "Zeppy",
-    "type": 1
+    "nation": 0
   },
   "470": {
-    "id": 470,
-    "nation": 0,
     "name": "Peter Strasser",
+    "id": 470,
+    "type": 1,
     "code": "Peter Strasser",
-    "type": 1
+    "nation": 0
   },
   "471": {
-    "id": 471,
-    "nation": 0,
     "name": "Peter",
+    "id": 471,
+    "type": 1,
     "code": "Peter",
-    "type": 1
+    "nation": 0
   },
   "472": {
-    "id": 472,
-    "nation": 0,
     "name": "Strasser",
+    "id": 472,
+    "type": 1,
     "code": "Strasser",
-    "type": 1
+    "nation": 0
   },
   "473": {
-    "id": 473,
-    "nation": 0,
     "name": "U-96",
+    "id": 473,
+    "type": 1,
     "code": "U-96",
-    "type": 1
+    "nation": 0
   },
   "474": {
-    "id": 474,
-    "nation": 0,
     "name": "U-37",
+    "id": 474,
+    "type": 1,
     "code": "U-37",
-    "type": 1
+    "nation": 0
   },
   "475": {
-    "id": 475,
-    "nation": 0,
     "name": "U-410",
+    "id": 475,
+    "type": 1,
     "code": "U-410",
-    "type": 1
+    "nation": 0
   },
   "476": {
-    "id": 476,
-    "nation": 0,
     "name": "U-1206",
+    "id": 476,
+    "type": 1,
     "code": "U-1206",
-    "type": 1
+    "nation": 0
   },
   "477": {
-    "id": 477,
-    "nation": 0,
     "name": "Gneisenau META",
+    "id": 477,
+    "type": 1,
     "code": "Gneisenau META",
-    "type": 1
+    "nation": 0
   },
   "478": {
-    "id": 478,
-    "nation": 0,
     "name": "Scharnhorst META",
+    "id": 478,
+    "type": 1,
     "code": "Scharnhorst META",
-    "type": 1
+    "nation": 0
   },
   "479": {
-    "id": 479,
-    "nation": 0,
     "name": "Mainz",
+    "id": 479,
+    "type": 1,
     "code": "Mainz",
-    "type": 1
+    "nation": 0
   },
   "480": {
-    "id": 480,
-    "nation": 0,
     "name": "Ägir",
+    "id": 480,
+    "type": 1,
     "code": "Ägir",
-    "type": 1
+    "nation": 0
   },
   "481": {
-    "id": 481,
-    "nation": 0,
     "name": "August von Parseval",
+    "id": 481,
+    "type": 1,
     "code": "August von Parseval",
-    "type": 1
+    "nation": 0
   },
   "482": {
-    "id": 482,
-    "nation": 0,
     "name": "August",
+    "id": 482,
+    "type": 1,
     "code": "August",
-    "type": 1
+    "nation": 0
   },
   "483": {
-    "id": 483,
-    "nation": 0,
     "name": "Parseval",
+    "id": 483,
+    "type": 1,
     "code": "Parseval",
-    "type": 1
+    "nation": 0
   },
   "484": {
-    "id": 484,
-    "nation": 0,
     "name": "Prinz Rupprecht",
+    "id": 484,
+    "type": 1,
     "code": "Prinz Rupprecht",
-    "type": 1
+    "nation": 0
   },
   "485": {
-    "id": 485,
-    "nation": 0,
     "name": "Rupprecht",
+    "id": 485,
+    "type": 1,
     "code": "Rupprecht",
-    "type": 1
+    "nation": 0
   },
   "486": {
-    "id": 486,
-    "nation": 0,
     "name": "Odin",
+    "id": 486,
+    "type": 1,
     "code": "Odin",
-    "type": 1
+    "nation": 0
   },
   "487": {
-    "id": 487,
-    "nation": 0,
     "name": "德累斯顿",
+    "id": 487,
+    "type": 1,
     "code": "迪特林德",
-    "type": 1
+    "nation": 0
   },
   "488": {
-    "id": 488,
-    "nation": 0,
     "name": "皮劳",
+    "id": 488,
+    "type": 1,
     "code": "宝拉",
-    "type": 1
+    "nation": 0
   },
   "489": {
-    "id": 489,
-    "nation": 0,
     "name": "德弗林格尔",
+    "id": 489,
+    "type": 1,
     "code": "多萝泰娅",
-    "type": 1
+    "nation": 0
   },
   "490": {
-    "id": 490,
-    "nation": 0,
     "name": "赫尔戈兰",
+    "id": 490,
+    "type": 1,
     "code": "赫娜洛蕾",
-    "type": 1
+    "nation": 0
   },
   "491": {
-    "id": 491,
-    "nation": 0,
     "name": "亚德",
+    "id": 491,
+    "type": 1,
     "code": "阿黛尔",
-    "type": 1
+    "nation": 0
   },
   "492": {
-    "id": 492,
-    "nation": 0,
     "name": "舍尔海军上将",
+    "id": 492,
+    "type": 1,
     "code": "席勒",
-    "type": 1
+    "nation": 0
   },
   "493": {
-    "id": 493,
-    "nation": 0,
     "name": "舍尔",
+    "id": 493,
+    "type": 1,
     "code": "席勒",
-    "type": 1
+    "nation": 0
   },
   "494": {
-    "id": 494,
-    "nation": 0,
     "name": "Z47",
+    "id": 494,
+    "type": 1,
     "code": "Z47",
-    "type": 1
+    "nation": 0
   },
   "495": {
-    "id": 495,
-    "nation": 0,
     "name": "Z9",
+    "id": 495,
+    "type": 1,
     "code": "Z9",
-    "type": 1
+    "nation": 0
   },
   "496": {
-    "id": 496,
-    "nation": 0,
     "name": "Z11",
+    "id": 496,
+    "type": 1,
     "code": "Z11",
-    "type": 1
+    "nation": 0
   },
   "497": {
-    "id": 497,
-    "nation": 0,
     "name": "Z12",
+    "id": 497,
+    "type": 1,
     "code": "Z12",
-    "type": 1
+    "nation": 0
   },
   "498": {
-    "id": 498,
-    "nation": 0,
     "name": "Z13",
+    "id": 498,
+    "type": 1,
     "code": "Z13",
-    "type": 1
+    "nation": 0
   },
   "499": {
-    "id": 499,
-    "nation": 0,
     "name": "Z22",
+    "id": 499,
+    "type": 1,
     "code": "Z22",
-    "type": 1
+    "nation": 0
   },
   "500": {
-    "id": 500,
-    "nation": 0,
     "name": "Deutschland-class Production Model",
+    "id": 500,
+    "type": 1,
     "code": "Deutschland-class Production Model",
-    "type": 1
+    "nation": 0
   },
   "501": {
-    "id": 501,
-    "nation": 0,
     "name": "Königsberg-class Production Model",
+    "id": 501,
+    "type": 1,
     "code": "Königsberg-class Production Model",
-    "type": 1
+    "nation": 0
   },
   "502": {
-    "id": 502,
-    "nation": 0,
     "name": "Admiral Hipper-class Production Model",
+    "id": 502,
+    "type": 1,
     "code": "Admiral Hipper-class Production Model",
-    "type": 1
+    "nation": 0
   },
   "503": {
-    "id": 503,
-    "nation": 0,
     "name": "Scharnhorst-class Production Model",
+    "id": 503,
+    "type": 1,
     "code": "Scharnhorst-class Production Model",
-    "type": 1
+    "nation": 0
   },
   "504": {
-    "id": 504,
-    "nation": 0,
     "name": "Zeppelin-class Production Model",
+    "id": 504,
+    "type": 1,
     "code": "Zeppelin-class Production Model",
-    "type": 1
+    "nation": 0
   },
   "505": {
-    "id": 505,
-    "nation": 0,
     "name": "Mass-Produced Deutschland-classs Mod I",
+    "id": 505,
+    "type": 1,
     "code": "Mass-Produced Deutschland-classs Mod I",
-    "type": 1
+    "nation": 0
   },
   "506": {
-    "id": 506,
-    "nation": 0,
     "name": "Mass-Produced Königsberg-class Mod I",
+    "id": 506,
+    "type": 1,
     "code": "Mass-Produced Königsberg-class Mod I",
-    "type": 1
+    "nation": 0
   },
   "507": {
-    "id": 507,
-    "nation": 0,
     "name": "Mass-Produced Admiral Hipper-class Mod I",
+    "id": 507,
+    "type": 1,
     "code": "Mass-Produced Admiral Hipper-class Mod I",
-    "type": 1
+    "nation": 0
   },
   "508": {
-    "id": 508,
-    "nation": 0,
     "name": "Mass-Produced Scharnhorst-class Mod I",
+    "id": 508,
+    "type": 1,
     "code": "Mass-Produced Scharnhorst-class Mod I",
-    "type": 1
+    "nation": 0
   },
   "509": {
-    "id": 509,
-    "nation": 0,
     "name": "Mass-Produced Graf Zeppelin-class Mod I",
+    "id": 509,
+    "type": 1,
     "code": "Mass-Produced Graf Zeppelin-class Mod I",
-    "type": 1
+    "nation": 0
   },
   "510": {
-    "id": 510,
-    "nation": 0,
     "name": "Otto von Alvensleben",
+    "id": 510,
+    "type": 1,
     "code": "Otto von Alvensleben",
-    "type": 1
+    "nation": 0
   },
   "511": {
-    "id": 511,
-    "nation": 0,
     "name": "Otto",
+    "id": 511,
+    "type": 1,
     "code": "Otto",
-    "type": 1
+    "nation": 0
   },
   "512": {
-    "id": 512,
-    "nation": 0,
     "name": "Alvensleben",
+    "id": 512,
+    "type": 1,
     "code": "Alvensleben",
-    "type": 1
+    "nation": 0
   },
   "513": {
-    "id": 513,
-    "nation": 0,
     "name": "Alvensleben",
+    "id": 513,
+    "type": 1,
     "code": "Alvensleben",
-    "type": 1
+    "nation": 0
   },
   "514": {
-    "id": 514,
-    "nation": 0,
     "name": "Bismarck Zwei",
+    "id": 514,
+    "type": 1,
     "code": "Bismarck Zwei",
-    "type": 1
+    "nation": 0
   },
   "515": {
-    "id": 515,
-    "nation": 0,
     "name": "U-556 META",
+    "id": 515,
+    "type": 1,
     "code": "U-556 META",
-    "type": 1
+    "nation": 0
   },
   "516": {
-    "id": 516,
-    "nation": 0,
     "name": "Regensburg",
+    "id": 516,
+    "type": 1,
     "code": "Regensburg",
-    "type": 1
+    "nation": 0
   },
   "517": {
-    "id": 517,
-    "nation": 0,
     "name": "U-556 META?",
+    "id": 517,
+    "type": 1,
     "code": "U-556 META?",
-    "type": 1
+    "nation": 0
   },
   "518": {
-    "id": 518,
-    "nation": 0,
     "name": "Felix Schultz",
+    "id": 518,
+    "type": 1,
     "code": "Felix Schultz",
-    "type": 1
+    "nation": 0
   },
   "519": {
-    "id": 519,
-    "nation": 0,
     "name": "Felix Schultz",
+    "id": 519,
+    "type": 1,
     "code": "Felix Schultz",
-    "type": 1
+    "nation": 0
   },
   "520": {
-    "id": 520,
-    "nation": 0,
     "name": "Felix Schultz",
+    "id": 520,
+    "type": 1,
     "code": "Felix Schultz",
-    "type": 1
+    "nation": 0
   },
   "521": {
-    "id": 521,
-    "nation": 0,
     "name": "Hindenburg",
+    "id": 521,
+    "type": 1,
     "code": "Hindenburg",
-    "type": 1
+    "nation": 0
   },
   "522": {
-    "id": 522,
-    "nation": 0,
     "name": "Hatakaze META",
+    "id": 522,
+    "type": 1,
     "code": "Hatakaze META",
-    "type": 1
+    "nation": 0
   },
   "523": {
-    "id": 523,
-    "nation": 0,
     "name": "Jean Bart",
+    "id": 523,
+    "type": 1,
     "code": "Jean Bart",
-    "type": 1
+    "nation": 0
   },
   "524": {
-    "id": 524,
-    "nation": 0,
     "name": "San Diego",
+    "id": 524,
+    "type": 1,
     "code": "San Diego",
-    "type": 1
+    "nation": 0
   },
   "525": {
-    "id": 525,
-    "nation": 0,
     "name": "Ingraham",
+    "id": 525,
+    "type": 1,
     "code": "Ingraham",
-    "type": 1
+    "nation": 0
   },
   "526": {
-    "id": 526,
-    "nation": 0,
     "name": "Zara",
+    "id": 526,
+    "type": 1,
     "code": "Zara",
-    "type": 1
+    "nation": 0
   },
   "527": {
-    "id": 527,
-    "nation": 0,
     "name": "Li'l Sandy",
+    "id": 527,
+    "type": 1,
     "code": "Li'l Sandy",
-    "type": 1
+    "nation": 0
   },
   "528": {
-    "id": 528,
-    "nation": 0,
     "name": "San Diego Retrofit",
+    "id": 528,
+    "type": 1,
     "code": "San Diego Retrofit",
-    "type": 1
+    "nation": 0
   },
   "529": {
-    "id": 529,
-    "nation": 0,
     "name": "Sovetsky Soyuz",
+    "id": 529,
+    "type": 1,
     "code": "Sovetsky Soyuz",
-    "type": 1
+    "nation": 0
   },
   "530": {
-    "id": 530,
-    "nation": 0,
     "name": "Soyuz",
+    "id": 530,
+    "type": 1,
     "code": "Soyuz",
-    "type": 1
+    "nation": 0
   },
   "531": {
-    "id": 531,
-    "nation": 0,
     "name": "Friedrich Carl",
+    "id": 531,
+    "type": 1,
     "code": "Friedrich Carl",
-    "type": 1
+    "nation": 0
   },
   "532": {
-    "id": 532,
-    "nation": 0,
     "name": "Prinz Eugen μ",
+    "id": 532,
+    "type": 1,
     "code": "Prinz Eugen μ",
-    "type": 1
+    "nation": 0
   },
   "533": {
-    "id": 533,
-    "nation": 0,
     "name": "Boise μ",
+    "id": 533,
+    "type": 1,
     "code": "Boise μ",
-    "type": 1
+    "nation": 0
   },
   "534": {
-    "id": 534,
-    "nation": 0,
     "name": "Shinano-chan",
+    "id": 534,
+    "type": 1,
     "code": "Shinano-chan",
-    "type": 1
+    "nation": 0
   },
   "535": {
-    "id": 535,
-    "nation": 0,
     "name": "Little Friedrich",
+    "id": 535,
+    "type": 1,
     "code": "Little Friedrich",
-    "type": 1
+    "nation": 0
   },
   "536": {
-    "id": 536,
-    "nation": 0,
     "name": "U-31",
+    "id": 536,
+    "type": 1,
     "code": "U-31",
-    "type": 1
+    "nation": 0
   },
   "537": {
-    "id": 537,
-    "nation": 0,
     "name": "Z43",
+    "id": 537,
+    "type": 1,
     "code": "Z43",
-    "type": 1
+    "nation": 0
   },
   "538": {
-    "id": 538,
-    "nation": 0,
     "name": "Z9",
+    "id": 538,
+    "type": 1,
     "code": "Z9",
-    "type": 1
+    "nation": 0
   },
   "539": {
-    "id": 539,
-    "nation": 0,
     "name": "Z11",
+    "id": 539,
+    "type": 1,
     "code": "Z11",
-    "type": 1
+    "nation": 0
   },
   "540": {
-    "id": 540,
-    "nation": 0,
     "name": "Z52",
+    "id": 540,
+    "type": 1,
     "code": "Z52",
-    "type": 1
+    "nation": 0
   },
   "541": {
-    "id": 541,
-    "nation": 0,
     "name": "Duisburg",
+    "id": 541,
+    "type": 1,
     "code": "Duisburg",
-    "type": 1
+    "nation": 0
   },
   "542": {
-    "id": 542,
-    "nation": 0,
     "name": "Fritz Rumey",
+    "id": 542,
+    "type": 1,
     "code": "Fritz Rumey",
-    "type": 1
+    "nation": 0
   },
   "543": {
-    "id": 543,
-    "nation": 0,
     "name": "Admiral Hipper META",
+    "id": 543,
+    "type": 1,
     "code": "Admiral Hipper META",
-    "type": 1
+    "nation": 0
   },
   "544": {
-    "id": 544,
-    "nation": 0,
     "name": "Little Ägir",
+    "id": 544,
+    "type": 1,
     "code": "Little Ägir",
-    "type": 1
+    "nation": 0
   },
   "545": {
-    "id": 545,
-    "nation": 0,
     "name": "U-552",
+    "id": 545,
+    "type": 1,
     "code": "U-552",
-    "type": 1
+    "nation": 0
   },
   "546": {
-    "id": 546,
-    "nation": 0,
     "name": "Admiral Zenker",
+    "id": 546,
+    "type": 1,
     "code": "Zenker",
-    "type": 1
+    "nation": 0
   },
   "547": {
-    "id": 547,
-    "nation": 0,
     "name": "Zenker",
+    "id": 547,
+    "type": 1,
     "code": "Zenker",
-    "type": 1
+    "nation": 0
   },
   "548": {
-    "id": 548,
-    "nation": 0,
     "name": "U-552",
+    "id": 548,
+    "type": 1,
     "code": "U-552",
-    "type": 1
+    "nation": 0
   },
   "549": {
-    "id": 549,
-    "nation": 0,
     "name": "U-37",
+    "id": 549,
+    "type": 1,
     "code": "U-37",
-    "type": 1
+    "nation": 0
   },
   "550": {
-    "id": 550,
-    "nation": 0,
     "name": "Mecklenburg",
+    "id": 550,
+    "type": 1,
     "code": "Mecklenburg",
-    "type": 1
+    "nation": 0
   },
   "551": {
-    "id": 551,
-    "nation": 0,
     "name": "Boise META",
+    "id": 551,
+    "type": 1,
     "code": "Boise META",
-    "type": 1
+    "nation": 0
   },
   "552": {
-    "id": 552,
-    "nation": 0,
     "name": "Regensburg META",
+    "id": 552,
+    "type": 1,
     "code": "Regensburg META",
-    "type": 1
+    "nation": 0
   },
   "553": {
-    "id": 553,
-    "nation": 0,
     "name": "Köln META",
+    "id": 553,
+    "type": 1,
     "code": "Köln META",
-    "type": 1
+    "nation": 0
   },
   "563": {
-    "id": 563,
-    "nation": 0,
     "name": "Unzen-chan",
+    "id": 563,
+    "type": 1,
     "code": "Unzen-chan",
-    "type": 1
+    "nation": 0
   },
   "554": {
-    "id": 554,
-    "nation": 0,
     "name": "Musashi-chan",
+    "id": 554,
+    "type": 1,
     "code": "Musashi-chan",
-    "type": 1
+    "nation": 0
   },
   "555": {
-    "id": 555,
-    "nation": 0,
     "name": "Königsberg META",
+    "id": 555,
+    "type": 1,
     "code": "Königsberg META",
-    "type": 1
+    "nation": 0
   },
   "556": {
-    "id": 556,
-    "nation": 0,
     "name": "Elbe META",
+    "id": 556,
+    "type": 1,
     "code": "Elbe META",
-    "type": 1
+    "nation": 0
   },
   "557": {
-    "id": 557,
-    "nation": 0,
     "name": "Götz von Berlichingen",
+    "id": 557,
+    "type": 1,
     "code": "Götz von Berlichingen",
-    "type": 1
+    "nation": 0
   },
   "558": {
-    "id": 558,
-    "nation": 0,
     "name": "U-2501",
+    "id": 558,
+    "type": 1,
     "code": "U-2501",
-    "type": 1
+    "nation": 0
   },
   "559": {
-    "id": 559,
-    "nation": 0,
     "name": "Prinz Moritz",
+    "id": 559,
+    "type": 1,
     "code": "Prinz Moritz",
-    "type": 1
+    "nation": 0
   },
   "560": {
-    "id": 560,
-    "nation": 0,
     "name": "Z14",
+    "id": 560,
+    "type": 1,
     "code": "Z14",
-    "type": 1
+    "nation": 0
   },
   "561": {
-    "id": 561,
-    "nation": 0,
     "name": "Z15",
+    "id": 561,
+    "type": 1,
     "code": "Z15",
-    "type": 1
+    "nation": 0
   },
   "562": {
-    "id": 562,
-    "nation": 0,
     "name": "Götz",
+    "id": 562,
+    "type": 1,
     "code": "Götz",
-    "type": 1
+    "nation": 0
   },
   "564": {
-    "id": 564,
-    "nation": 0,
     "name": "Götz von Berlichingen",
+    "id": 564,
+    "type": 1,
     "code": "Götz von Berlichingen",
-    "type": 1
+    "nation": 0
   },
   "565": {
-    "id": 565,
-    "nation": 0,
     "name": "Max Immelmann",
+    "id": 565,
+    "type": 1,
     "code": "Max Immelmann",
-    "type": 1
+    "nation": 0
   },
   "566": {
-    "id": 566,
-    "nation": 0,
     "name": "Ancient Dragon of Steel, Immortal Monarch of the Welkin",
+    "id": 566,
+    "type": 1,
     "code": "Ancient Dragon of Steel, Immortal Monarch of the Welkin",
-    "type": 1
+    "nation": 0
   },
   "567": {
-    "id": 567,
-    "nation": 0,
     "name": "Nürnberg META",
+    "id": 567,
+    "type": 1,
     "code": "Nürnberg META",
-    "type": 1
+    "nation": 0
   },
   "570": {
-    "id": 570,
-    "nation": 0,
     "name": "Max",
+    "id": 570,
+    "type": 1,
     "code": "Max",
-    "type": 1
+    "nation": 0
   },
   "571": {
-    "id": 571,
-    "nation": 0,
     "name": "Immelmann",
+    "id": 571,
+    "type": 1,
     "code": "Immelmann",
-    "type": 1
+    "nation": 0
   },
   "572": {
-    "id": 572,
-    "nation": 0,
     "name": "Z46·META",
+    "id": 572,
+    "type": 1,
     "code": "希露·META",
-    "type": 1
+    "nation": 0
   },
   "10000": {
-    "id": 10000,
-    "nation": 0,
     "name": "Type 0 Fighter Model 52",
+    "id": 10000,
+    "type": 2,
     "code": "Type 0 Fighter Model 52",
-    "type": 2
+    "nation": 0
   },
   "10001": {
-    "id": 10001,
-    "nation": 0,
     "name": "Tenzan",
+    "id": 10001,
+    "type": 2,
     "code": "Tenzan",
-    "type": 2
+    "nation": 0
   },
   "10002": {
-    "id": 10002,
-    "nation": 0,
     "name": "F6F Hellcat",
+    "id": 10002,
+    "type": 2,
     "code": "F6F Hellcat",
-    "type": 2
+    "nation": 0
   },
   "10003": {
-    "id": 10003,
-    "nation": 0,
     "name": "SB2C Helldiver",
+    "id": 10003,
+    "type": 2,
     "code": "SB2C Helldiver",
-    "type": 2
+    "nation": 0
   },
   "10004": {
-    "id": 10004,
-    "nation": 0,
     "name": "Aichi E16A Zuiun",
+    "id": 10004,
+    "type": 2,
     "code": "Aichi E16A Zuiun",
-    "type": 2
+    "nation": 0
   },
   "10005": {
-    "id": 10005,
-    "nation": 0,
     "name": "Seafang",
+    "id": 10005,
+    "type": 2,
     "code": "Seafang",
-    "type": 2
+    "nation": 0
   },
   "10006": {
-    "id": 10006,
-    "nation": 0,
     "name": "F6F Hellcat (HVAR-Mounted)",
+    "id": 10006,
+    "type": 2,
     "code": "F6F Hellcat (HVAR-Mounted)",
-    "type": 2
+    "nation": 0
   },
   "10007": {
-    "id": 10007,
-    "nation": 0,
     "name": "Tenzan Kai",
+    "id": 10007,
+    "type": 2,
     "code": "Tenzan Kai",
-    "type": 2
+    "nation": 0
   }
 }
